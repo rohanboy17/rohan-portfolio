@@ -55,21 +55,21 @@ export function siteNav(): NavItem[] {
     },
     {
       label: "About",
-      href: "/#about",
+      href: "/about",
       sections: [
         {
           title: "About me",
           links: [
-            { href: "/#about", label: "About", hint: "Background and how I work" },
-            { href: "/#skills", label: "Skills", hint: "Tech stack and tools" },
-            { href: "/#experience", label: "Experience", hint: "Work history and education" },
-            { href: "/#github", label: "GitHub activity", hint: "Live coding activity" },
+            { href: "/about", label: "About me", hint: "Background and how I work" },
+            { href: "/about#skills", label: "Skills", hint: "Tech stack and tools" },
+            { href: "/about#experience", label: "Experience", hint: "Work history and education" },
+            { href: "/about#github", label: "GitHub activity", hint: "Live coding activity" },
             ...(profile.resumeUrl ? [{ href: profile.resumeUrl, label: "Resume (PDF)", hint: "Download my CV" }] : []),
           ],
         },
       ],
     },
     { label: "Pricing", href: "/pricing" },
-    { label: "Contact", href: "/#contact" },
+    { label: "Contact", href: "/contact" },
   ];
 }

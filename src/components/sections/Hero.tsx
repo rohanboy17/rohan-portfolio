@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, Download, MapPin } from "lucide-react";
+import { ArrowRight, MapPin } from "lucide-react";
 import { profile } from "@/content/profile";
 import ClayStage from "@/components/3d/ClayStage";
 import Clip3D from "@/components/ui/Clip3D";
@@ -38,29 +38,23 @@ export default function Hero() {
           <p className="mt-5 max-w-xl text-balance text-lg leading-relaxed text-white/85 sm:text-xl">{profile.headline}</p>
           <p className="mt-3 max-w-xl text-pretty leading-relaxed text-muted">{profile.intro}</p>
 
+          {/* Sales first: the quote is the main action; the resume lives on /about. */}
           <div className="mt-8 grid w-full max-w-sm grid-cols-2 gap-3 sm:flex sm:w-auto sm:max-w-none">
             <Link
-              href="/#projects"
-              className="btn-clay inline-flex items-center justify-center gap-2 rounded-full bg-lilac px-5 py-3.5 font-semibold text-ink sm:px-6"
+              prefetch={false}
+              href="/contact"
+              className="btn-clay inline-flex min-h-12 items-center justify-center gap-2 whitespace-nowrap rounded-full bg-lilac px-5 py-3.5 font-semibold text-ink sm:px-6"
             >
-              View work <ArrowRight size={18} />
+              <span className="sm:hidden">Free quote</span>
+              <span className="hidden sm:inline">Get a free quote</span>
+              <ArrowRight size={18} />
             </Link>
-            {profile.resumeUrl ? (
-              <a
-                href={profile.resumeUrl}
-                download
-                className="clay inline-flex items-center justify-center gap-2 rounded-full px-5 py-3.5 font-semibold transition hover:bg-white/10 sm:px-6"
-              >
-                <Download size={18} /> Resume
-              </a>
-            ) : (
-              <Link
-                href="/#contact"
-                className="clay inline-flex items-center justify-center gap-2 rounded-full px-5 py-3.5 font-semibold transition hover:bg-white/10 sm:px-6"
-              >
-                Let&apos;s talk
-              </Link>
-            )}
+            <Link
+              href="/#projects"
+              className="clay inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-5 py-3.5 font-semibold transition hover:bg-white/10 sm:px-6"
+            >
+              View work
+            </Link>
           </div>
 
           <div className="mt-7 flex flex-col items-center gap-4 text-sm text-muted sm:flex-row lg:items-center">

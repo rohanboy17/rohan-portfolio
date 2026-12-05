@@ -27,7 +27,7 @@ export default function IndustriesHub() {
     <div className="px-4 pb-24 pt-28 sm:px-6 sm:pt-36">
       <JsonLd data={breadcrumbs([["Industries", "/industries"]])} />
       <div className="mx-auto max-w-6xl">
-        <Link prefetch={false} href="/work" className="inline-flex items-center gap-2 text-sm text-muted transition hover:text-white">
+        <Link prefetch={false} href="/work" className="inline-flex min-h-11 items-center gap-2 text-sm text-muted transition hover:text-white">
           <ArrowLeft size={16} /> Search all work
         </Link>
 

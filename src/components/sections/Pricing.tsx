@@ -359,7 +359,7 @@ function PlanActions({ plan: p }: { plan: Plan }) {
       >
         <SocialIcon icon="whatsapp" size={16} /> {p.cta}
       </a>
-      <Link prefetch={false} href="/#contact" className="inline-flex items-center justify-center gap-1.5 rounded-full px-5 py-2 text-sm text-muted transition hover:text-white">
+      <Link prefetch={false} href="/contact" className="inline-flex items-center justify-center gap-1.5 rounded-full px-5 py-2 text-sm text-muted transition hover:text-white">
         Ask a question <ArrowRight size={14} />
       </Link>
     </div>

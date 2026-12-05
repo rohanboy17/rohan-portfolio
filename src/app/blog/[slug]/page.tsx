@@ -83,7 +83,7 @@ export default async function ArticlePage({ params }: Params) {
         ]}
       />
       <div className="mx-auto max-w-3xl">
-        <Link prefetch={false} href="/blog" className="inline-flex items-center gap-2 text-sm text-muted transition hover:text-white">
+        <Link prefetch={false} href="/blog" className="inline-flex min-h-11 items-center gap-2 text-sm text-muted transition hover:text-white">
           <ArrowLeft size={16} /> All build stories
         </Link>
 
@@ -92,7 +92,7 @@ export default async function ArticlePage({ params }: Params) {
           <h1 className="mt-3 text-balance font-display text-3xl font-semibold leading-tight tracking-tight sm:text-5xl">{a.title}</h1>
           <p className="mt-4 text-sm text-muted">
             By{" "}
-            <Link prefetch={false} href="/#about" className="text-white/85 hover:underline">
+            <Link prefetch={false} href="/about" className="text-white/85 hover:underline">
               {profile.name}
             </Link>{" "}
             · <time dateTime={a.published}>{formatDate(a.published)}</time> · {readingMinutes(a)} min read

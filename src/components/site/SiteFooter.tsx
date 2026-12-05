@@ -47,7 +47,7 @@ export default function SiteFooter() {
               </p>
             ) : null}
             <div className="mt-6 flex flex-wrap justify-center gap-2 sm:justify-start">
-              <Link prefetch={false} href="/#contact" className="btn-clay inline-flex items-center gap-1.5 rounded-full bg-lilac px-5 py-2.5 text-sm font-semibold text-ink">
+              <Link prefetch={false} href="/contact" className="btn-clay inline-flex items-center gap-1.5 rounded-full bg-lilac px-5 py-2.5 text-sm font-semibold text-ink">
                 Get a quote <ArrowUpRight size={15} />
               </Link>
               {profile.resumeUrl ? (
@@ -92,10 +92,10 @@ export default function SiteFooter() {
             {footerColumns().map((col) => (
               <div key={col.title}>
                 <p className="text-xs font-semibold uppercase tracking-[0.28em] text-muted">{col.title}</p>
-                <ul className="mt-5 space-y-3">
+                <ul className="mt-3 space-y-0.5">
                   {col.links.map((l) => (
                     <li key={l.href + l.label}>
-                      <Link prefetch={false} href={l.href} className="text-sm text-white/80 transition hover:text-lilac">
+                      <Link prefetch={false} href={l.href} className="inline-flex min-h-10 items-center text-sm text-white/80 transition hover:text-lilac">
                         {l.label}
                       </Link>
                     </li>

@@ -135,7 +135,7 @@ export function CompactCard({ project, className, priority = false }: { project:
           <Clip3D name={project.clip} size={28} className="h-6 w-6 shrink-0" />
         </div>
         <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-muted">{project.tagline}</p>
-        <p className={clsx("mt-1 line-clamp-1 text-[11px] font-medium", a.text)}>{project.stack.slice(0, 3).join(" · ")}</p>
+        <p className={clsx("mt-1 line-clamp-1 text-xs font-medium", a.text)}>{project.stack.slice(0, 3).join(" · ")}</p>
         <div className="mt-auto flex flex-wrap gap-1.5 pt-2.5">
           {project.liveUrl ? (
             <a

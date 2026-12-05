@@ -5,6 +5,9 @@
  *
  * Body blocks: a string is a paragraph; `{ list: [...] }` is a bullet list.
  */
+import { batch1a } from "./stories/batch-1a";
+import { batch1b } from "./stories/batch-1b";
+
 export type ArticleBlock = string | { list: string[] };
 
 export type Article = {
@@ -28,7 +31,7 @@ export type Article = {
   takeaway: string;
 };
 
-export const articles: Article[] = [
+const coreArticles: Article[] = [
   {
     slug: "multi-vendor-marketplace-nextjs-postgresql",
     title: "How I built a multi-vendor marketplace with Next.js and PostgreSQL",
@@ -597,6 +600,9 @@ export const articles: Article[] = [
       "For parts, spares and any catalogue where buyers know exactly what they need, design for search first: part numbers, compatibility and a quick cart. That's what turns visits into orders.",
   },
 ];
+
+/** Every build story: the originals plus one per project, added in batches (src/content/stories). */
+export const articles: Article[] = [...coreArticles, ...batch1a, ...batch1b];
 
 export const articleBySlug = (slug: string) => articles.find((a) => a.slug === slug);
 export const articlesForProject = (projectSlug: string) => articles.filter((a) => a.project === projectSlug);

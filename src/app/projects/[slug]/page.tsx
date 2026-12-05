@@ -30,11 +30,11 @@ function getProject(slug: string) {
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const project = getProject((await params).slug);
   if (!project) return {};
-  // Put what the project is in the title, where search engines weigh it most. Fall back to the
-  // shorter category when the tagline would make the title far longer than results pages show.
+  // Put what the project is in the title, where search engines weigh it most. No "· Rohan Mondal"
+  // suffix here, so the tagline fits; fall back to the shorter category when it still wouldn't.
   const withTagline = `${project.title} — ${project.tagline}`;
   return {
-    title: withTagline.length <= 70 ? withTagline : `${project.title} — ${project.category}`,
+    title: { absolute: withTagline.length <= 70 ? withTagline : `${project.title} — ${project.category}` },
     description: metaDescription(`${project.tagline}. ${project.solution}`),
     alternates: { canonical: `/projects/${project.slug}` },
     ...shareMetadata({
@@ -87,7 +87,7 @@ export default async function ProjectPage({ params }: Params) {
         ]}
       />
       <div className="mx-auto max-w-5xl">
-        <Link prefetch={false} href="/#projects" className="inline-flex items-center gap-2 text-sm text-muted transition hover:text-white">
+        <Link prefetch={false} href="/work" className="inline-flex min-h-11 items-center gap-2 text-sm text-muted transition hover:text-white">
           <ArrowLeft size={16} /> All projects
         </Link>
 

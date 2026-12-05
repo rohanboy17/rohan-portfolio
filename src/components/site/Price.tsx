@@ -30,7 +30,7 @@ export default async function Price({ usd, strike = true }: { usd: number; strik
 export function OfferBadge({ className = "" }: { className?: string }) {
   if (!offerActive()) return null;
   return (
-    <span className={`inline-flex w-fit items-center rounded-full bg-peach/15 px-2.5 py-0.5 text-[11px] font-semibold text-peach ${className}`}>
+    <span className={`inline-flex w-fit items-center rounded-full bg-peach/15 px-2.5 py-0.5 text-xs font-semibold text-peach ${className}`}>
       {launchOffer.percent}% off · limited time
     </span>
   );

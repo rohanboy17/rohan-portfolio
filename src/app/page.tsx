@@ -4,27 +4,26 @@ import Services from "@/components/sections/Services";
 import ClientProof from "@/components/sections/ClientProof";
 import LatestArticles from "@/components/sections/LatestArticles";
 import About from "@/components/sections/About";
-import Skills from "@/components/sections/Skills";
 import Projects from "@/components/sections/Projects";
-import Experience from "@/components/sections/Experience";
-import GitHubActivity from "@/components/sections/GitHubActivity";
 import Contact from "@/components/sections/Contact";
 
-// Re-render at most once a day so the GitHub section and the "years building" stat stay current.
+// Re-render at most once a day so the "years building" stat stays current.
 export const revalidate = 86400;
 
+/**
+ * The sales landing page: proof first (stats, clients, featured work), then services, a short intro
+ * and the quote form.
+ * Skills, experience and GitHub activity live on /about; the full form and FAQ on /contact.
+ */
 export default function Home() {
   return (
     <>
       <Hero />
       <Stats />
-      <Services />
       <ClientProof />
-      <About />
-      <Skills />
       <Projects />
-      <Experience />
-      <GitHubActivity />
+      <Services />
+      <About teaser />
       <LatestArticles />
       <Contact />
     </>

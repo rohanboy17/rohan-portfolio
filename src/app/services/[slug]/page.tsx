@@ -72,7 +72,7 @@ export default async function ServicePage({ params }: Params) {
         ]}
       />
       <div className="mx-auto max-w-6xl">
-        <Link prefetch={false} href="/services" className="inline-flex items-center gap-2 text-sm text-muted transition hover:text-white">
+        <Link prefetch={false} href="/services" className="inline-flex min-h-11 items-center gap-2 text-sm text-muted transition hover:text-white">
           <ArrowLeft size={16} /> All services
         </Link>
 
@@ -88,7 +88,7 @@ export default async function ServicePage({ params }: Params) {
 
         <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row">
           <Link prefetch={false}
-            href="/#contact"
+            href="/contact"
             className="btn-clay inline-flex items-center gap-2 rounded-full bg-lilac px-6 py-3 font-semibold text-ink"
           >
             Get a free quote <ArrowRight size={18} />

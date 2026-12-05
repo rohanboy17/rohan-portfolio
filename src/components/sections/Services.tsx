@@ -44,7 +44,7 @@ export default function Services() {
           })}
           <Item className="h-full">
             <Link prefetch={false}
-              href="/#contact"
+              href="/contact"
               className="group flex h-full flex-col items-center justify-center gap-3 rounded-[28px] border border-dashed border-lilac/40 bg-lilac/5 p-6 text-center transition hover:bg-lilac/10"
             >
               <p className="font-display text-lg font-semibold sm:text-xl">Have something else in mind?</p>

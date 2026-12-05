@@ -94,6 +94,9 @@ export const profile = {
   /** Real clients for the "Trusted by" strip (project slug + where the client is based). */
   trustedBy: [
     { project: "containers-unlimited", country: "USA" },
+    { project: "atc-shipping-containers", country: "UK" },
+    { project: "sauna-shop", country: "UK" },
+    { project: "container-galerie", country: "Germany" },
     { project: "euro-agro-fertilizers", country: "Netherlands" },
     { project: "newco", country: "Canada" },
     { project: "hashtag-tourism", country: "UAE" },
@@ -152,7 +155,7 @@ export const profile = {
   about: [
     "I'm a Computer Science graduate (B.Sc, 2023) and GATE 2023 CS qualifier from West Bengal, India. Since then I've shipped {projectsShipped} production websites and web apps for startups, B2B brands and e-commerce businesses.",
     "I work end-to-end: Next.js and React on the front, Node, Prisma and PostgreSQL on the back, and Vercel, Docker and CI to ship it. I care about speed, accessibility and the small details that make software feel premium.",
-    "I work directly with founders and businesses in India, the US, Canada, the UAE, Europe, Africa and Asia — one developer from first call to launch, no agency hand-offs. I'm also open to full-time roles on product teams.",
+    "I work directly with founders and businesses in the US, the UK, Germany, Canada, the UAE, the rest of Europe, Africa, Asia and India — one developer from first call to launch, no agency hand-offs. I'm also open to full-time roles on product teams.",
   ],
 
   /** `primary` ones also appear in the hero; every account appears in Contact and the footer. */
@@ -431,6 +434,251 @@ export const profile = {
           },
         ],
       },
+    },
+    {
+      slug: "atc-shipping-containers",
+      title: "ATC Shipping Containers",
+      tagline: "UK shipping-container store with delivered prices and postcode checks",
+      category: "WordPress / WooCommerce",
+      industry: "logistics",
+      sector: "containers",
+      keywords: ["shipping containers UK", "container depot", "postcode delivery", "one-trip containers"],
+      clip: "truck",
+      accent: "butter",
+      problem:
+        "A UK container depot sells new, one-trip and used containers, and buyers wanted to know two things fast: what a container costs delivered to them, and whether the size fits.",
+      solution:
+        "Built the WooCommerce store on a WordPress block theme with a custom redesign plugin: size and condition filters, VAT-inclusive delivered prices, postcode delivery checks, and product photos that always show the whole unit.",
+      highlights: [
+        "Postcode delivery check and VAT-inclusive prices on every container",
+        "460-product catalogue imported, with SEO-rewritten titles and descriptions",
+        "Premium redesign shipped as versioned releases, from 1.2 to 3.2",
+      ],
+      stack: ["WordPress", "WooCommerce", "PHP", "JavaScript", "Elementor", "Custom plugin"],
+      liveUrl: "https://atcshippingcontainer.uk",
+      featured: true,
+    },
+    {
+      slug: "container-galerie",
+      title: "Container Galerie",
+      tagline: "Motion-rich German container shop built from scratch in PHP",
+      category: "E-commerce website",
+      industry: "logistics",
+      sector: "containers",
+      keywords: ["Seecontainer kaufen", "Lagercontainer", "German online shop", "GSAP"],
+      clip: "package",
+      accent: "sky",
+      problem:
+        "A German container seller rejected its first redesign. It wanted a bold, image-rich shop that feels alive and premium, where buying a 10, 20 or 40 ft container is easy.",
+      solution:
+        "Built a new storefront with no WordPress and no database: instant shop filters, a size visualiser, a postcode delivery check on an animated map of Germany, a cart with a 19% VAT breakdown, and a 3-step quote form.",
+      highlights: [
+        "Size visualiser draws containers to scale next to a person and a car",
+        "Instant filters, live search, wishlist, compare and quick view",
+        "GSAP, ScrollTrigger and Lenis motion that switches off for reduced-motion visitors",
+      ],
+      stack: ["PHP 8", "JavaScript", "GSAP", "Lenis", "Swiper", "CSS", "Vercel"],
+      liveUrl: "https://container-galerie-storefront.vercel.app",
+    },
+    {
+      slug: "sauna-shop",
+      title: "Sauna Shop Ltd",
+      tagline: "UK sauna and spa store with a 10,000-record catalogue",
+      category: "WordPress / WooCommerce",
+      industry: "retail",
+      sector: "home",
+      keywords: ["sauna shop", "hot tubs", "spa equipment", "UK online store", "WooCommerce import"],
+      clip: "fire",
+      accent: "peach",
+      problem:
+        "A UK sauna retailer needed thousands of products moved into WooCommerce intact, and a store the team could edit without touching code.",
+      solution:
+        "Imported and audited the full catalogue, built an editable homepage, header and footer through a custom visual-editor plugin, and wrote the About page and store policies.",
+      highlights: [
+        "3,584 products and 6,677 variants imported: 10,261 records, all audited",
+        "Gallery repair for 1,002 products, with categories, prices and stock reconciled",
+        "Every homepage section, menu and notice editable from WordPress",
+      ],
+      stack: ["WordPress", "WooCommerce", "PHP", "Python", "Custom block plugin"],
+      liveUrl: "https://saunashopltd.co.uk",
+      featured: true,
+    },
+    {
+      slug: "watch-project-21",
+      title: "Watch Project 21",
+      tagline: "Multi-seller marketplace for fine watches",
+      category: "WordPress / WooCommerce",
+      industry: "retail",
+      sector: "marketplaces",
+      keywords: ["watch marketplace", "multi-vendor", "Dokan", "independent watch sellers", "escrow"],
+      clip: "star",
+      accent: "lilac",
+      problem:
+        "A watch marketplace had to bring 36 independent sellers and more than 10,000 listings online, each with full photo galleries, before it could launch.",
+      solution:
+        "Audited the site, set up the seller accounts, built a bulk importer, and shipped a launch-tools plugin that checks every listing before it goes public.",
+      highlights: [
+        "10,571 listings and 77,296 images imported to 36 sellers, with zero import errors",
+        "Launch-tools plugin with review holds and safety checks before publishing",
+        "Mobile shop and gallery fixes, checked at phone width",
+      ],
+      stack: ["WordPress", "WooCommerce", "Dokan", "PHP", "Python"],
+      liveUrl: "https://watch-project21.com",
+    },
+    {
+      slug: "odms",
+      title: "ODMS",
+      tagline: "B2B fashion, bridal and uniform supply store",
+      category: "WordPress / WooCommerce",
+      industry: "retail",
+      sector: "fashion",
+      keywords: ["B2B fashion", "bridal wear", "uniforms in bulk", "dropshipping catalogue", "WooCommerce"],
+      clip: "bags",
+      accent: "pink",
+      problem:
+        "A supplier of evening wear, bridal, shoes, bags and bulk uniforms needed one store that sells to retail buyers and B2B accounts in several countries.",
+      solution:
+        "Built the WooCommerce catalogue and imported products from several supplier spreadsheets, including dropshipping hubs for beauty products and medical scrubs.",
+      highlights: [
+        "1,000+ products imported from mixed supplier spreadsheets",
+        "Separate catalogue hubs for beauty products and medical scrubs",
+        "B2B bulk-order pages alongside the retail store",
+      ],
+      stack: ["WordPress", "WooCommerce", "PHP", "CSV import"],
+      liveUrl: "https://odmsl.com",
+    },
+    {
+      slug: "schengen-simplified",
+      title: "Schengen Simplified",
+      tagline: "France visa landing page for a visa consultancy",
+      category: "WordPress",
+      industry: "travel-hospitality",
+      sector: "travel-agencies",
+      keywords: ["France visa", "Schengen visa", "visa consultant", "Elementor landing page"],
+      clip: "globe",
+      accent: "butter",
+      problem:
+        "A visa consultancy needed a France visa page that looks premium and walks applicants through the Schengen process clearly.",
+      solution:
+        "Designed and built a black-and-gold Elementor landing page with visa details, documents, a government-fee breakdown, process, reviews and FAQs, and a sticky pay-now bar that keeps the next step in view.",
+      highlights: [
+        "Sticky pay-now and eligibility bar, plus section tabs for fast scanning",
+        "Generated from a structured content file, yet fully editable in Elementor",
+        "Luxury black-and-gold design with light scroll effects",
+      ],
+      stack: ["WordPress", "Elementor", "JavaScript", "CSS"],
+      liveUrl: "https://desiresoftsolution.com/sgvisa/france-visa-new/",
+    },
+    {
+      slug: "business-review-live",
+      title: "Business Review Live",
+      tagline: "Speed, security and accessibility fixes for a business news site",
+      category: "WordPress",
+      industry: "education-media",
+      sector: "news",
+      keywords: ["WordPress audit", "site speed", "WordPress security", "accessibility", "news website"],
+      clip: "chart",
+      accent: "mint",
+      problem:
+        "A business news site built by another team was slow and had outdated plugins and accessibility gaps. The owner needed an audit and fixes that wouldn't break it.",
+      solution:
+        "Ran a 56-point audit, then fixed it step by step: local fonts, image preloads, plugin and security updates and accessibility, with before-and-after checks.",
+      highlights: [
+        "News page speed score raised from 82 to 95 on desktop",
+        "100 accessibility score on the checked mobile and desktop pages",
+        "Security updates and plugin review with full backups first",
+      ],
+      stack: ["WordPress", "PHP", "Lighthouse", "Wordfence"],
+      liveUrl: "https://businessreviewlive.com",
+    },
+    {
+      slug: "mediplus-berlin",
+      title: "Mediplus Berlin",
+      tagline: "Link audit and clean-up for a German online pharmacy",
+      category: "WordPress",
+      industry: "healthcare",
+      sector: "pharmacy",
+      keywords: ["online pharmacy", "Apotheke", "broken links", "WordPress audit", "Elementor"],
+      clip: "health",
+      accent: "mint",
+      problem:
+        "An online pharmacy in Berlin had dead links across its information pages, which hurt both visitors and search rankings.",
+      solution:
+        "Audited 30 pages and posts (462 links, 72 unique URLs) and removed every dead link in Elementor, then checked each changed page live.",
+      highlights: [
+        "72 dead links removed across 10 pages and posts",
+        "Every source page confirmed live, with no 404s",
+        "Changes made in Elementor, so the client can keep editing",
+      ],
+      stack: ["WordPress", "Elementor", "Python"],
+      liveUrl: "https://mediplus-berlin.de",
+    },
+    {
+      slug: "gigresource-dashboard",
+      title: "GigResource Dashboard",
+      tagline: "Client dashboard redesign for an events gig platform",
+      category: "Dashboard UI",
+      industry: "technology",
+      sector: "gig",
+      keywords: ["dashboard redesign", "SaaS UI", "design system", "React prototype", "UX"],
+      clip: "chart",
+      accent: "lilac",
+      problem:
+        "An events gig platform's client dashboard had grown cluttered across 160+ screens, so bookings, requests and agreements were hard to find.",
+      solution:
+        "Redesigned it as a working React prototype with a token-based design system, responsive sidebar modes and before-and-after boards for every screen.",
+      highlights: [
+        "163 screens redesigned with before-and-after comparisons",
+        "Design tokens, role themes and component state boards",
+        "Responsive from a wide desktop down to mobile",
+      ],
+      stack: ["React", "TypeScript", "Vite", "CSS custom properties"],
+      liveUrl: "https://gigresource-dashboard-redesign.vercel.app",
+    },
+    {
+      slug: "vedic-kaya",
+      title: "Vedic Kaya",
+      tagline: "Custom Shopify theme for an Ayurvedic wellness brand",
+      category: "Shopify",
+      industry: "retail",
+      sector: "beauty",
+      keywords: ["Ayurveda", "wellness store", "Shopify theme", "Figma to Shopify", "herbal products"],
+      clip: "sparkles",
+      accent: "mint",
+      problem:
+        "An Ayurvedic wellness brand had a Figma design and needed it built as a Shopify theme the team could edit without a developer.",
+      solution:
+        "Built a custom theme from the Figma file, with sections for bundles, collections, reviews and product cards, each with its own desktop and mobile controls.",
+      highlights: [
+        "Pixel-matched to the Figma design on desktop and mobile",
+        "Every section editable in Shopify's theme editor, without code",
+        "Store-management guide written for the client",
+      ],
+      stack: ["Shopify", "Liquid", "JavaScript", "CSS"],
+      poster: "/projects/vedic-kaya.jpg",
+      mediaLabel: "Shopify theme · in client review",
+    },
+    {
+      slug: "scene-and-song",
+      title: "Scene & Song",
+      tagline: "Bollywood party game for the living-room TV",
+      category: "Full-stack web app",
+      industry: "technology",
+      sector: "gaming",
+      keywords: ["party game", "Bollywood quiz", "second screen", "PHP game"],
+      clip: "party",
+      accent: "pink",
+      problem:
+        "Party quizzes usually mean everyone crowds around one phone. I wanted a game where the TV shows the clue and the host runs it from their phone.",
+      solution:
+        "Built a shared-screen game: the host makes a room, opens a receiver link on the TV, and plays rounds of emoji movie clues and fill-in-the-lyrics.",
+      highlights: [
+        "Host phone and TV receiver linked by a shareable room link",
+        "Custom rounds: add your own emoji clues and lyric passages",
+        "Server-rendered PHP with lightweight vanilla JavaScript",
+      ],
+      stack: ["PHP 8.3", "JavaScript", "CSS", "Vercel"],
+      liveUrl: "https://scene-and-song.vercel.app",
     },
     {
       slug: "yunjing-technology",
@@ -1366,6 +1614,21 @@ export const profile = {
       liveUrl: "https://aestetika-replica.vercel.app",
     },
     {
+      slug: "filmyquotes-replica",
+      title: "FilmyQuotes",
+      tagline: "PHP rebuild of a Bollywood dialogues and lyrics site",
+      category: "UI replica",
+      industry: "education-media",
+      sector: "news",
+      clip: "game",
+      accent: "butter",
+      problem: "Practice brief: rebuild FilmyQuotes, a large Hindi film dialogue and lyrics directory, in plain PHP with its layout and navigation intact.",
+      solution: "A server-rendered PHP build with movie, star and song directories, search, quizzes, light and dark themes, and a mobile drawer.",
+      highlights: ["Movies by year and A–Z, stars by role, song pages", "Search, quizzes and dark mode"],
+      stack: ["PHP", "Bootstrap", "JavaScript"],
+      liveUrl: "https://filmyquotes-php.vercel.app",
+    },
+    {
       slug: "novaedge-replica",
       title: "Novaedge",
       tagline: "Replica of the Ewebot SEO-agency WordPress theme",
@@ -1410,17 +1673,6 @@ export const profile = {
         "Shipped {projectsShipped} websites, storefronts and web apps for startups, B2B manufacturers and e-commerce brands.",
         "Built payment flows with Razorpay, role-based auth, and PostgreSQL/Prisma data models.",
         "Delivered on Next.js, React, Shopify and WooCommerce, deployed on Vercel with CI.",
-      ],
-    },
-    {
-      title: "Full-Stack Web Developer",
-      org: "Rupashi Enterprise",
-      period: "6 months",
-      location: "India",
-      clip: "briefcase",
-      points: [
-        "Built the company's B2B dynamic website end to end with React, Express and PHP.",
-        "Handled deployment and hosting; the site is live at rupashienterprise.vercel.app.",
       ],
     },
   ] satisfies TimelineItem[] as TimelineItem[],
@@ -1556,7 +1808,7 @@ export const categories: Category[] = [
     tagline: "Full-stack products with auth, payments, dashboards and APIs — taken from idea to production.",
     clip: "rocket",
     accent: "lilac",
-    match: ["Full-stack SaaS", "Full-stack SaaS + Android", "Full-stack web app", "Mobile + full-stack", "Full-stack website", "Trading software", "Automation"],
+    match: ["Full-stack SaaS", "Dashboard UI", "Full-stack SaaS + Android", "Full-stack web app", "Mobile + full-stack", "Full-stack website", "Trading software", "Automation"],
   },
   {
     slug: "ecommerce",
@@ -1792,6 +2044,7 @@ export const industries: Industry[] = [
       { slug: "spa", title: "Spa & wellness", keywords: ["spa", "massage", "wellness", "salon", "beauty parlour"] },
       { slug: "fitness", title: "Fitness", keywords: ["fitness", "gym", "yoga", "wearable", "workout", "trainer"] },
       { slug: "dental", title: "Dental", keywords: ["dental", "dentist", "teeth", "orthodontist"] },
+      { slug: "pharmacy", title: "Pharmacies", keywords: ["pharmacy", "apotheke", "chemist", "medicines", "drugstore", "online pharmacy"] },
     ],
   },
   {
@@ -1973,7 +2226,7 @@ export const services: Service[] = [
     accent: "peach",
     intro: [
       "Your website is often the first conversation a customer has with your business. I design and build fast, mobile-first websites that explain what you do clearly, load in under two seconds and make it easy to get in touch.",
-      "I've built sites for manufacturers, exporters, brands, travel companies and non-profits in India, the US, Canada, the UAE, Europe, Morocco and China, including multilingual sites for international buyers.",
+      "I've built sites for manufacturers, exporters, brands, travel companies and non-profits in the US, the UK, Germany, Canada, the UAE, the rest of Europe, Morocco, China and India, including multilingual sites for international buyers.",
     ],
     idealFor: [
       "Businesses that need a new site or a redesign of an outdated one",
@@ -2238,7 +2491,7 @@ export const workProcess = [
 /** Reasons to hire, shown on the services hub. */
 export const whyHire = [
   { title: "Work directly with the developer", body: "No account managers or hand-offs. You talk to the person building your product." },
-  { title: "Clients worldwide", body: "Projects delivered for businesses in India, the US, Canada, the UAE, the Netherlands, Morocco and China." },
+  { title: "Clients worldwide", body: "Projects delivered for businesses in the US, the UK, Germany, Canada, the UAE, the Netherlands, Morocco, China and India." },
   { title: "Your time zone", body: "Based in India (IST), with overlap for UK/EU working hours and async updates for the US and Australia." },
   { title: "You own everything", body: "Code, domains and hosting stay in your accounts. No lock-in." },
 ];
@@ -2251,7 +2504,7 @@ export const generalFaqs = [
   },
   {
     q: "Do you work with international clients?",
-    a: "Yes. I work with clients worldwide and have delivered projects for businesses in the US, Canada, the UAE, the Netherlands, Morocco, China and across India. I communicate in English, Hindi and Bengali.",
+    a: "Yes. I work with clients worldwide and have delivered projects for businesses in the US, the UK, Germany, Canada, the UAE, the Netherlands, Morocco, China and across India. I communicate in English, Hindi and Bengali.",
   },
   {
     q: "How do payments work?",

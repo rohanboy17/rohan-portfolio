@@ -144,7 +144,7 @@ export default function SiteHeader({
         <div className="flex items-center gap-2">
           <SearchLauncher />
           <Link prefetch={false}
-            href="/#contact"
+            href="/contact"
             className="btn-clay hidden rounded-full bg-lilac px-5 py-2 text-sm font-semibold text-ink sm:inline-flex"
           >
             Get a quote
@@ -243,7 +243,7 @@ export default function SiteHeader({
         </nav>
         <div className="relative mt-6 grid shrink-0 gap-3">
           <Link prefetch={false}
-            href="/#contact"
+            href="/contact"
             onClick={closeAll}
             tabIndex={open ? 0 : -1}
             className="btn-clay flex justify-center rounded-full bg-lilac px-6 py-4 font-semibold text-ink"

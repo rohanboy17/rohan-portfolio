@@ -30,7 +30,7 @@ export default function ServicesPage() {
     <div className="px-4 pb-24 pt-28 sm:px-6 sm:pt-36">
       <JsonLd data={[breadcrumbs([["Services", "/services"]]), faqPage(generalFaqs)]} />
       <div className="mx-auto max-w-6xl">
-        <Link prefetch={false} href="/" className="inline-flex items-center gap-2 text-sm text-muted transition hover:text-white">
+        <Link prefetch={false} href="/" className="inline-flex min-h-11 items-center gap-2 text-sm text-muted transition hover:text-white">
           <ArrowLeft size={16} /> Back to home
         </Link>
 

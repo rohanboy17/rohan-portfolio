@@ -19,7 +19,7 @@ export default function QuoteCta({
       <p className="relative mx-auto mt-3 max-w-lg text-pretty text-muted sm:text-lg">{body}</p>
       <div className="relative mt-7 flex flex-col items-center justify-center gap-3 sm:flex-row">
         <Link
-          href="/#contact"
+          href="/contact"
           className="btn-clay inline-flex items-center gap-2 rounded-full bg-lilac px-6 py-3.5 font-semibold text-ink"
         >
           Get a free quote <ArrowRight size={18} />

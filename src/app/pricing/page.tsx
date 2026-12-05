@@ -61,7 +61,7 @@ export default async function PricingPage() {
         ]}
       />
       <div className="mx-auto max-w-6xl">
-        <Link prefetch={false} href="/" className="inline-flex items-center gap-2 text-sm text-muted transition hover:text-white">
+        <Link prefetch={false} href="/" className="inline-flex min-h-11 items-center gap-2 text-sm text-muted transition hover:text-white">
           <ArrowLeft size={16} /> Back to home
         </Link>
 

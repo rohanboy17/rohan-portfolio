@@ -245,5 +245,49 @@
   "star-jewelry": {
     "poster": "/projects/star-jewelry.jpg",
     "video": "/videos/star-jewelry.mp4"
+  },
+  "atc-shipping-containers": {
+    "poster": "/projects/atc-shipping-containers.jpg",
+    "video": "/videos/atc-shipping-containers.mp4"
+  },
+  "container-galerie": {
+    "poster": "/projects/container-galerie.jpg",
+    "video": "/videos/container-galerie.mp4"
+  },
+  "sauna-shop": {
+    "poster": "/projects/sauna-shop.jpg",
+    "video": "/videos/sauna-shop.mp4"
+  },
+  "watch-project-21": {
+    "poster": "/projects/watch-project-21.jpg",
+    "video": "/videos/watch-project-21.mp4"
+  },
+  "odms": {
+    "poster": "/projects/odms.jpg",
+    "video": "/videos/odms.mp4"
+  },
+  "schengen-simplified": {
+    "poster": "/projects/schengen-simplified.jpg",
+    "video": "/videos/schengen-simplified.mp4"
+  },
+  "business-review-live": {
+    "poster": "/projects/business-review-live.jpg",
+    "video": "/videos/business-review-live.mp4"
+  },
+  "mediplus-berlin": {
+    "poster": "/projects/mediplus-berlin.jpg",
+    "video": "/videos/mediplus-berlin.mp4"
+  },
+  "gigresource-dashboard": {
+    "poster": "/projects/gigresource-dashboard.jpg",
+    "video": "/videos/gigresource-dashboard.mp4"
+  },
+  "scene-and-song": {
+    "poster": "/projects/scene-and-song.jpg",
+    "video": "/videos/scene-and-song.mp4"
+  },
+  "filmyquotes-replica": {
+    "poster": "/projects/filmyquotes-replica.jpg",
+    "video": "/videos/filmyquotes-replica.mp4"
   }
 }
