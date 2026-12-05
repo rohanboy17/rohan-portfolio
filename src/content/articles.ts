@@ -9,6 +9,8 @@ import { batch1a } from "./stories/batch-1a";
 import { batch1b } from "./stories/batch-1b";
 import { batch2a } from "./stories/batch-2a";
 import { batch2b } from "./stories/batch-2b";
+import { batch3a } from "./stories/batch-3a";
+import { batch3b } from "./stories/batch-3b";
 
 export type ArticleBlock = string | { list: string[] };
 
@@ -604,7 +606,7 @@ const coreArticles: Article[] = [
 ];
 
 /** Every build story: the originals plus one per project, added in batches (src/content/stories). */
-export const articles: Article[] = [...coreArticles, ...batch1a, ...batch1b, ...batch2a, ...batch2b];
+export const articles: Article[] = [...coreArticles, ...batch1a, ...batch1b, ...batch2a, ...batch2b, ...batch3a, ...batch3b];
 
 export const articleBySlug = (slug: string) => articles.find((a) => a.slug === slug);
 export const articlesForProject = (projectSlug: string) => articles.filter((a) => a.project === projectSlug);
