@@ -344,6 +344,6 @@ export const batch1a: Article[] = [
       },
     ],
     takeaway:
-      "Small quality problems add up: dead links, empty buttons and leftovers from a theme demo make a site feel unfinished. A focused clean-up is fast and affordable. Mediplus Berlin is at mediplus-berlin.de.",
+      "Small quality problems add up: dead links, empty buttons and leftovers from a theme demo make a site feel unfinished. A focused clean-up is fast and affordable.",
   },
 ];

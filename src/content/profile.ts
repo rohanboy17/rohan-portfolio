@@ -611,7 +611,9 @@ export const profile = {
         "Changes made in Elementor, so the client can keep editing",
       ],
       stack: ["WordPress", "Elementor", "Python"],
-      liveUrl: "https://mediplus-berlin.de",
+      // Link withdrawn 5 Dec 2026: mediplus-berlin.de now lists controlled drugs (cocaine, opioids,
+      // ketamine) in its menu, which the portfolio must not link to.
+      mediaLabel: "Client site · link withdrawn",
     },
     {
       slug: "gigresource-dashboard",
@@ -793,7 +795,9 @@ export const profile = {
       solution: "A refined WordPress site — 'The sculpture of scent' — with product families and a concept-to-delivery story.",
       highlights: ["Custom studio theme + plugin", "Concept-to-delivery journey"],
       stack: ["WordPress", "PHP", "Custom theme & plugin"],
-      liveUrl: "http://43.157.62.224", // live server (IP only)
+      // Checked 5 Dec 2026: the live server (http://43.157.62.224) no longer responds, and no other site for the
+      // business was found. Restore liveUrl and re-run `npm run record:demos -- tg-packaging` once it is back.
+      mediaLabel: "Client server · temporarily offline",
     },
     {
       slug: "zhenyang-electric",
@@ -1009,7 +1013,9 @@ export const profile = {
         "A custom WordPress theme with English and Chinese homepages built from native blocks, a migrated product catalogue in the correct category order, and a custom-cable enquiry form.",
       highlights: ["English and Chinese homepages the client edits in WordPress", "Full product-catalogue migration"],
       stack: ["WordPress", "Custom theme", "Block editor", "PHP"],
-      liveUrl: "http://43.165.1.204", // live server (IP only)
+      // Checked 5 Dec 2026: the live server (http://43.165.1.204) no longer responds, and no other site for the
+      // business was found. Restore liveUrl and re-run `npm run record:demos -- novacable` once it is back.
+      mediaLabel: "Client server · temporarily offline",
     },
     {
       slug: "hashtag-tourism",
@@ -1024,7 +1030,9 @@ export const profile = {
       solution: "Redesigned it as a full travel-agency site with tour packages, trip planning and quote-based booking, after a written audit and redesign plan.",
       highlights: ["Tour packages with quote-based booking", "Audit and redesign plan before the build"],
       stack: ["WordPress", "Elementor", "WooCommerce", "PHP"],
-      liveUrl: "https://hashtagme.tourxplore.com",
+      // The redesign preview at hashtagme.tourxplore.com went offline (checked 5 Dec 2026); this is the
+      // business's current live site.
+      liveUrl: "https://hashtagworldtourism.com",
     },
     {
       slug: "tbd-drone",
@@ -1054,7 +1062,9 @@ export const profile = {
       solution: "A WooCommerce store with a 'design a bracelet' builder and a customer-creations showcase.",
       highlights: ["Custom bracelet builder", "Customer-creations gallery"],
       stack: ["WordPress", "WooCommerce", "PHP"],
-      liveUrl: "http://162.62.233.115", // live server (IP only)
+      // Checked 5 Dec 2026: the old server (http://162.62.233.115) now hosts an unrelated parts store,
+      // and no new Herzite site was found. Add the new address here when the client shares it.
+      mediaLabel: "Client site · moving to a new address",
     },
     {
       slug: "topfeel",
@@ -1084,7 +1094,9 @@ export const profile = {
       solution: "A WordPress + Elementor site with a filterable product catalogue, a fixed product-page structure (features, specs, custom solutions, FAQ, quote) and a built-in inquiry form.",
       highlights: ["Search-to-reveal product catalogue", "Consistent technical product pages with quote CTA"],
       stack: ["WordPress", "Elementor Pro", "PHP"],
-      liveUrl: "http://43.157.90.14", // live server (IP only)
+      // Checked 5 Dec 2026: the live server (http://43.157.90.14) no longer responds, and no other site for the
+      // business was found. Restore liveUrl and re-run `npm run record:demos -- newco` once it is back.
+      mediaLabel: "Client server · temporarily offline",
     },
     {
       slug: "global-wine-bottles",
@@ -1295,7 +1307,9 @@ export const profile = {
       solution: "An image-led WordPress + Elementor site with an always-running project carousel and refined typography, polished through ten rounds of client feedback.",
       highlights: ["English / Chinese language switch", "Image-first project showcase"],
       stack: ["WordPress", "Elementor", "PHP", "CSS"],
-      liveUrl: "http://43.157.21.180", // live server (IP only)
+      // Checked 5 Dec 2026: the live server (http://43.157.21.180) no longer responds, and no other site for the
+      // business was found. Restore liveUrl and re-run `npm run record:demos -- hype-associates` once it is back.
+      mediaLabel: "Client server · temporarily offline",
     },
     {
       slug: "xinke-tea",
