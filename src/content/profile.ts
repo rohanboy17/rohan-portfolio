@@ -127,13 +127,13 @@ export const profile = {
 
   headline: "I design and build websites and mobile apps that win you customers.",
   intro:
-    "Freelance full-stack developer for businesses worldwide — fast business websites, online stores, custom web apps and Android/iOS apps, taken from idea to launch.",
+    "Freelance full-stack developer in Kolkata, India, working with businesses worldwide — fast business websites, online stores, custom web apps and Android/iOS apps, taken from idea to launch.",
 
   /** Search-engine title and description for the homepage. */
   seo: {
-    title: "Rohan Mondal — Freelance Web & Mobile App Developer",
+    title: "Freelance Web Developer in India (Kolkata) | Rohan Mondal",
     description:
-      "Freelance web & mobile app developer in India building websites, online stores, web apps and Android/iOS apps for businesses worldwide. Get a free quote.",
+      "Freelance web developer in Kolkata, India: business websites, Shopify & WooCommerce stores, web apps and Android/iOS apps for clients worldwide. Free demo.",
     keywords: [
       "freelance web developer",
       "hire web developer",
@@ -146,6 +146,11 @@ export const profile = {
       "e-commerce website development",
       "web developer India",
       "web developer Kolkata",
+      "website designer Kolkata",
+      "freelance web developer India",
+      "Shopify developer India",
+      "WooCommerce developer",
+      "website development cost India",
       "app developer West Bengal",
     ],
     /** Google Search Console HTML-tag token (the `content` value only). */
@@ -1900,6 +1905,8 @@ export type Industry = {
   accent: Accent;
   /** SEO intro for the industry page. */
   intro: string;
+  /** Search title for the industry page (60 characters max); defaults to "{short} Website & App Development — Rohan Mondal". */
+  metaTitle?: string;
   /** "What I build for this industry" bullets. */
   builds: string[];
   keywords: string[];
@@ -1910,6 +1917,7 @@ export const industries: Industry[] = [
   {
     slug: "retail",
     title: "Retail & E-commerce",
+    metaTitle: "E-commerce Website Development for Retail Brands",
     short: "Retail",
     label: "online store",
     clip: "cart",
@@ -1939,6 +1947,7 @@ export const industries: Industry[] = [
   {
     slug: "manufacturing",
     title: "Manufacturing & Industrial",
+    metaTitle: "Website Design for Manufacturers & Exporters — B2B Sites",
     short: "Manufacturing",
     label: "manufacturing",
     clip: "factory",
@@ -1966,6 +1975,7 @@ export const industries: Industry[] = [
   {
     slug: "construction-property",
     title: "Construction, Interiors & Property",
+    metaTitle: "Construction & Real Estate Website Design",
     short: "Construction & Property",
     label: "construction",
     clip: "tools",
@@ -1990,6 +2000,7 @@ export const industries: Industry[] = [
   {
     slug: "logistics",
     title: "Logistics & Shipping",
+    metaTitle: "Logistics & Shipping Company Website Design",
     short: "Logistics",
     label: "logistics",
     clip: "truck",
@@ -2032,6 +2043,7 @@ export const industries: Industry[] = [
   {
     slug: "healthcare",
     title: "Healthcare & Wellness",
+    metaTitle: "Website Design for Clinics, Doctors & Healthcare",
     short: "Healthcare",
     label: "healthcare",
     clip: "health",
@@ -2056,6 +2068,7 @@ export const industries: Industry[] = [
   {
     slug: "travel-hospitality",
     title: "Travel & Hospitality",
+    metaTitle: "Travel & Tour Website Design — Booking-Ready Sites",
     short: "Travel & Hospitality",
     label: "travel",
     clip: "globe",
@@ -2224,9 +2237,9 @@ export const services: Service[] = [
     slug: "website-development",
     title: "Website Development",
     heading: "Website design & development for businesses",
-    metaTitle: "Website Design & Development — Freelance Web Developer",
+    metaTitle: "Website Design & Development Services in India — Freelance",
     metaDescription:
-      "Fast, SEO-ready business websites by freelance developer Rohan Mondal. Next.js, React and WordPress sites for companies worldwide. Get a free quote.",
+      "Website design and development services from a freelance developer in India: fast, SEO-ready business sites for companies worldwide. Free homepage demo.",
     tagline: "Fast, premium websites that turn visitors into enquiries.",
     clip: "globe",
     accent: "peach",
@@ -2278,7 +2291,7 @@ export const services: Service[] = [
     slug: "mobile-app-development",
     title: "Mobile App Development",
     heading: "Mobile app development for Android & iOS",
-    metaTitle: "Mobile App Developer — React Native Android & iOS App Development",
+    metaTitle: "Hire a Mobile App Developer in India — Android & iOS Apps",
     metaDescription:
       "Hire a freelance mobile app developer for Android and iOS: cross-platform React Native apps with backends, push notifications and admin panels. Free quote.",
     tagline: "Cross-platform apps with the backend and admin panel to run them.",
@@ -2332,9 +2345,9 @@ export const services: Service[] = [
     slug: "ecommerce-development",
     title: "E-commerce Development",
     heading: "E-commerce website development: Shopify, WooCommerce & custom stores",
-    metaTitle: "E-commerce Developer — Shopify, WooCommerce & Next.js Stores",
+    metaTitle: "Shopify & WooCommerce Developer in India — Online Stores",
     metaDescription:
-      "Online stores that sell: Shopify and WooCommerce development, custom Next.js marketplaces, payments, B2B checkout and redesigns. Get a free quote.",
+      "Freelance Shopify and WooCommerce developer in India: online stores, custom Next.js marketplaces, payments, B2B checkout and redesigns. Get a free quote.",
     tagline: "Online stores built to sell, on Shopify, WooCommerce or a custom stack.",
     clip: "cart",
     accent: "mint",
@@ -2386,7 +2399,7 @@ export const services: Service[] = [
     slug: "web-app-development",
     title: "Web App & SaaS Development",
     heading: "Custom web app & SaaS development",
-    metaTitle: "Custom Web App & SaaS Developer — Next.js, Node.js, PostgreSQL",
+    metaTitle: "Custom Web App & SaaS Development — Hire a Next.js Developer",
     metaDescription:
       "Custom web apps, SaaS platforms, dashboards and portals built end to end: auth, payments, APIs and databases. Hire a freelance full-stack developer.",
     tagline: "Custom software for the work spreadsheets and off-the-shelf tools can't handle.",
@@ -2440,9 +2453,9 @@ export const services: Service[] = [
     slug: "wordpress-development",
     title: "WordPress Development",
     heading: "WordPress development: custom themes & plugins",
-    metaTitle: "WordPress Developer — Custom Themes, Plugins & WooCommerce",
+    metaTitle: "Freelance WordPress Developer in India — Themes & Plugins",
     metaDescription:
-      "Freelance WordPress developer for custom block themes, plugins, WooCommerce, speed fixes and redesigns. Sites your team can edit without breaking. Free quote.",
+      "Freelance WordPress developer in India for custom themes, plugins, WooCommerce, speed fixes and redesigns. Sites your team can edit safely. Free quote.",
     tagline: "Custom themes and plugins your team can edit without breaking anything.",
     clip: "tools",
     accent: "butter",

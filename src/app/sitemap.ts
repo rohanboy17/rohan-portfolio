@@ -6,7 +6,7 @@ import { articles } from "@/content/articles";
  * The date the site's content last changed. Bump it whenever pages change, so `lastmod` stays
  * honest: Google ignores lastmod values that change on every build.
  */
-const CONTENT_UPDATED = new Date("2026-12-05");
+const CONTENT_UPDATED = new Date("2026-12-08");
 
 /** Newest date of the build stories about a project, else the site date. */
 function projectUpdated(slug: string): Date {
@@ -25,6 +25,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     at("/services", 0.95),
     ...services.map((s) => at(`/services/${s.slug}`, 0.9)),
     at("/pricing", 0.95),
+    at("/web-developer-kolkata", 0.9),
     at("/contact", 0.9),
     at("/about", 0.8),
     at("/work", 0.8),

@@ -15,7 +15,7 @@ import Price from "@/components/site/Price";
 import JsonLd, { breadcrumbs, faqPage } from "@/components/site/JsonLd";
 import { shareMetadata } from "@/lib/seo";
 
-const title = "Web & Mobile App Development Services";
+const title = "Website & App Development Services in India";
 const description = `Hire ${profile.name}, a freelance full-stack developer, for websites, mobile apps, e-commerce stores, web apps and WordPress, worldwide. Free quote.`;
 
 export const metadata: Metadata = {

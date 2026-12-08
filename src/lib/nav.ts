@@ -24,7 +24,10 @@ export function siteNav(): NavItem[] {
       sections: [
         {
           title: "What I build",
-          links: services.map((s) => ({ href: `/services/${s.slug}`, label: s.title, hint: s.tagline })),
+          links: [
+            ...services.map((s) => ({ href: `/services/${s.slug}`, label: s.title, hint: s.tagline })),
+            { href: "/web-developer-kolkata", label: "Web developer in Kolkata", hint: "Local work, prices in rupees" },
+          ],
         },
       ],
       more: { href: "/services", label: "All services, process & FAQ" },

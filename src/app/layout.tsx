@@ -86,7 +86,14 @@ const siteJsonLd = [
     telephone: profile.phoneHref.replace("tel:", ""),
     founder: { "@id": `${profile.siteUrl}/#person` },
     address: { "@type": "PostalAddress", addressRegion: "West Bengal", addressCountry: "IN" },
-    areaServed: "Worldwide",
+    // Local searches (Kolkata, West Bengal) first; the work itself is done for clients anywhere.
+    areaServed: [
+      { "@type": "City", name: "Kolkata" },
+      { "@type": "City", name: "Howrah" },
+      { "@type": "AdministrativeArea", name: "West Bengal" },
+      { "@type": "Country", name: "India" },
+      "Worldwide",
+    ],
     priceRange,
     availableLanguage: profile.spokenLanguages,
     sameAs,

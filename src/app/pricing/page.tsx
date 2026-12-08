@@ -13,7 +13,7 @@ import { shareMetadata } from "@/lib/seo";
 
 // Built from the plan data so the title and description always match the cards.
 const usdOf = (slug: string) => formatUsd([...plans, ...suites].find((p) => p.slug === slug)!.usd);
-const title = `Website & App Development Prices — Websites from ${usdOf("launch")}`;
+const title = `Website Development Cost in India 2026 — Sites from ${usdOf("launch")}`;
 const description = `Websites from ${usdOf("launch")}, stores ${usdOf("store")}, apps from ${usdOf("app")}, secure web + app suites from ${usdOf("secure-starter")}. ${launchOffer.percent}% off every plan until 31 Dec 2026. Free demo first.`;
 
 export const metadata: Metadata = {

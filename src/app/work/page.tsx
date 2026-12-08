@@ -10,7 +10,7 @@ import { Item, Stagger } from "@/components/site/MotionPrimitives";
 import { CompactCard } from "@/components/site/ProjectCard";
 import WorkExplorer, { type ExplorerIndustry } from "@/components/site/WorkExplorer";
 
-const title = "Find a project by industry";
+const title = "Web Developer Portfolio: Projects by Industry";
 const description = `Search ${profile.name}'s ${profile.projects.length} projects by industry, sector or need — retail, manufacturing, healthcare, travel, SaaS and more.`;
 
 export const metadata: Metadata = {

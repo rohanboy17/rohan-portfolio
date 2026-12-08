@@ -32,7 +32,7 @@ export default function Hero() {
               Hi, I&apos;m {profile.firstName}
               <Clip3D name="wave" size={72} priority float tilt={-12} className="h-11 w-11 sm:h-16 sm:w-16" />
             </span>
-            <span className="text-gradient mt-1 block">{profile.heroTitle}</span>
+            <span className="text-gradient mt-1 block">Freelance {profile.heroTitle}</span>
           </h1>
 
           <p className="mt-5 max-w-xl text-balance text-lg leading-relaxed text-white/85 sm:text-xl">{profile.headline}</p>

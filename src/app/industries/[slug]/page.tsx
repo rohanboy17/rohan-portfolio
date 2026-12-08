@@ -28,7 +28,7 @@ const clientWork = (slug: IndustrySlug) => projectsInIndustry(slug).filter((p) =
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const ind = getIndustry((await params).slug);
   if (!ind) return {};
-  const title = `${ind.short} Website & App Development — ${profile.name}`;
+  const title = ind.metaTitle ?? `${ind.short} Website & App Development — ${profile.name}`;
   const description = metaDescription(ind.intro);
   const path = `/industries/${ind.slug}`;
   return {
