@@ -26,7 +26,7 @@ export function siteNav(): NavItem[] {
           title: "What I build",
           links: [
             ...services.map((s) => ({ href: `/services/${s.slug}`, label: s.title, hint: s.tagline })),
-            { href: "/web-developer-kolkata", label: "Web developer in Kolkata", hint: "Local work, prices in rupees" },
+            { href: "/web-developer-kolkata", label: "Web developer in Kolkata", hint: "Local work, quotes in rupees" },
           ],
         },
       ],
@@ -72,7 +72,6 @@ export function siteNav(): NavItem[] {
         },
       ],
     },
-    { label: "Pricing", href: "/pricing" },
     { label: "Contact", href: "/contact" },
   ];
 }

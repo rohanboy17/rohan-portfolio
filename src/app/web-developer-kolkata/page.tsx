@@ -3,15 +3,13 @@ import Link from "next/link";
 import { ArrowRight, Check } from "lucide-react";
 import { profile, services } from "@/content/profile";
 import { articles } from "@/content/articles";
-import { plans, formatInr, launchOffer, offerActive, offerPrice, everyPlan } from "@/content/pricing";
-import { inrPerUsd, inrFromUsd } from "@/lib/fx";
+import { plans, everyPlan } from "@/content/pricing";
 import Clip3D from "@/components/ui/Clip3D";
 import SectionHeading from "@/components/ui/SectionHeading";
 import { CompactCard, MiniCard } from "@/components/site/ProjectCard";
 import { Item, Reveal, Stagger } from "@/components/site/MotionPrimitives";
 import Faq from "@/components/site/Faq";
 import QuoteCta from "@/components/site/QuoteCta";
-import { OfferBadge } from "@/components/site/Price";
 import JsonLd, { breadcrumbs, faqPage } from "@/components/site/JsonLd";
 import { shareMetadata } from "@/lib/seo";
 
@@ -20,7 +18,7 @@ import { shareMetadata } from "@/lib/seo";
 const path = "/web-developer-kolkata";
 const title = "Freelance Web Developer & Website Designer in Kolkata";
 const description =
-  "Website designer and developer for Kolkata businesses: fast business sites, Shopify & WooCommerce stores and apps, priced in rupees. Free homepage demo.";
+  "Website designer and developer for Kolkata businesses: fast business sites, Shopify & WooCommerce stores and apps, with fixed quotes in rupees. Free homepage demo.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -34,12 +32,8 @@ const localSlugs = ["neuron", "vzyble", "the-kolkata-news", "rupashi-enterprise"
 const areas = ["Kolkata", "Salt Lake & New Town", "Howrah", "South 24 Parganas", "North 24 Parganas", "Hooghly", "Durgapur & Asansol", "Siliguri"];
 const planSlugs = ["launch", "business", "store", "app"];
 
-export default async function KolkataPage() {
-  const rate = await inrPerUsd();
-  const onOffer = offerActive();
-  const inr = (usd: number) => formatInr(inrFromUsd(onOffer ? offerPrice(usd) : usd, rate));
+export default function KolkataPage() {
   const plan = (slug: string) => plans.find((p) => p.slug === slug)!;
-  const offerNote = onOffer ? ` These are the ${launchOffer.percent}% launch-offer prices, valid until ${launchOffer.endsLabel}.` : "";
 
   const projects = localSlugs.map((s) => profile.projects.find((p) => p.slug === s)).filter((p) => p !== undefined);
   const stories = localSlugs
@@ -49,7 +43,7 @@ export default async function KolkataPage() {
   const faqs = [
     {
       q: "How much does a website cost in Kolkata?",
-      a: `A Launch website (up to 5 pages) is ${inr(plan("launch").usd)} and a Business website (up to 15 pages, with Google SEO setup and listings) is ${inr(plan("business").usd)}, one-time, with a free domain and hosting for the first year. Online stores start at ${inr(plan("store").usd)} and apps at ${inr(plan("app").usd)}.${offerNote} You see a free homepage demo before you pay anything.`,
+      a: "It depends on the pages and features you need, so every project gets a fixed, one-time quote in rupees within 24 hours. Websites include a free domain and hosting for the first year, and you see a free homepage demo before you pay anything.",
     },
     {
       q: "Have you built websites for Kolkata businesses?",
@@ -69,7 +63,7 @@ export default async function KolkataPage() {
     },
     {
       q: "How do I pay?",
-      a: `${everyPlan.find((e) => e.title === "Pay in parts")!.body} Prices on this page are shown in rupees at the day's exchange rate.`,
+      a: `${everyPlan.find((e) => e.title === "Pay in parts")!.body} Quotes for Indian clients are in rupees.`,
     },
   ];
 
@@ -106,7 +100,7 @@ export default async function KolkataPage() {
             </h1>
             <p className="mx-auto mt-4 max-w-xl text-pretty text-lg text-muted sm:mx-0">
               I&apos;m {profile.name}, a website designer and full-stack developer from West Bengal. I build fast business
-              websites, Shopify and WooCommerce stores, web apps and Android/iOS apps for Kolkata businesses, priced in
+              websites, Shopify and WooCommerce stores, web apps and Android/iOS apps for Kolkata businesses, quoted in
               rupees, with one developer from the first call to launch.
             </p>
             <div className="mt-7 flex flex-col items-center gap-3 sm:flex-row">
@@ -158,40 +152,28 @@ export default async function KolkataPage() {
         </section>
 
         <section className="mt-20">
-          <SectionHeading eyebrow="Prices in rupees" title="Website prices for Kolkata businesses." />
-          <div className="mt-4 flex justify-center sm:justify-start">
-            <OfferBadge />
-          </div>
+          <SectionHeading
+            eyebrow="Packages"
+            title="Websites for Kolkata businesses."
+            description="Tell me what you need and get a fixed quote in rupees within 24 hours, with a free homepage demo before you pay."
+          />
           <Stagger className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {planSlugs.map((slug) => {
               const p = plan(slug);
               return (
                 <Item key={slug} className="h-full">
-                  <div className="clay flex h-full flex-col rounded-[28px] p-6">
+                  <Link prefetch={false} href="/contact" className="clay group flex h-full flex-col rounded-[28px] p-6 transition hover:border-lilac/40">
                     <h3 className="font-display text-xl font-semibold">{p.name}</h3>
                     <p className="mt-1 text-sm text-muted">{p.forWho}</p>
-                    <p className="mt-auto pt-5 font-display text-3xl font-semibold tracking-tight">
-                      {p.from ? <span className="text-sm font-normal text-muted">from </span> : null}
-                      {onOffer ? (
-                        <>
-                          <s className="text-[0.55em] font-normal text-muted">{formatInr(inrFromUsd(p.usd, rate))}</s>{" "}
-                        </>
-                      ) : null}
-                      {inr(p.usd)}
-                    </p>
-                    <p className="mt-1 text-xs text-muted">{p.priceNote}</p>
-                  </div>
+                    {p.delivery ? <p className="mt-4 text-xs text-white/75">{p.delivery}</p> : null}
+                    <span className="mt-auto inline-flex items-center gap-1.5 pt-5 text-sm font-semibold text-lilac">
+                      Get a quote <ArrowRight size={14} className="transition group-hover:translate-x-0.5" />
+                    </span>
+                  </Link>
                 </Item>
               );
             })}
           </Stagger>
-          <p className="mt-6 text-center text-sm text-muted sm:text-left">
-            Full plan details, care plans and web + app suites are on the{" "}
-            <Link prefetch={false} href="/pricing" className="text-lilac underline underline-offset-2">
-              pricing page
-            </Link>
-            .
-          </p>
         </section>
 
         <section className="mt-20 grid gap-6 lg:grid-cols-2">

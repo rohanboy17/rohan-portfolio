@@ -12,8 +12,6 @@ import { Item, Reveal, Stagger } from "@/components/site/MotionPrimitives";
 import ProcessSteps from "@/components/site/ProcessSteps";
 import Faq from "@/components/site/Faq";
 import QuoteCta from "@/components/site/QuoteCta";
-import Price, { OfferBadge } from "@/components/site/Price";
-import CurrencySwitch from "@/components/site/CurrencySwitch";
 import JsonLd, { breadcrumbs, faqPage } from "@/components/site/JsonLd";
 import { shareMetadata } from "@/lib/seo";
 
@@ -150,38 +148,29 @@ export default async function ServicePage({ params }: Params) {
 
         <section id="plans" className="mt-20 scroll-mt-28">
           <SectionHeading
-            eyebrow="Pricing"
-            title="Plans for this service."
-            description="Clear prices, with free support after launch on every build. Open a plan to see everything it includes."
+            eyebrow="Packages"
+            title="Ways to start."
+            description="Every project gets a fixed quote within 24 hours, with free support after launch on every build."
           />
-          <div className="mt-6 flex justify-center sm:justify-start">
-            <CurrencySwitch />
-          </div>
-          <Stagger className={clsx("mt-6 grid gap-3 sm:grid-cols-2 sm:gap-4", plans.length >= 4 ? "lg:grid-cols-4" : "lg:grid-cols-3")}>
+          <Stagger className={clsx("mt-8 grid gap-3 sm:grid-cols-2 sm:gap-4", plans.length >= 4 ? "lg:grid-cols-4" : "lg:grid-cols-3")}>
             {plans.map((p) => (
               <Item key={p.slug} className="h-full">
                 <Link
                   prefetch={false}
-                  href={`/pricing#plan-${p.slug}`}
+                  href="/contact"
                   className={clsx(
                     "clay group flex h-full flex-col rounded-3xl p-5 transition hover:border-lilac/40 sm:p-6",
                     p.popular && "border-lilac/60 ring-1 ring-lilac/40",
                   )}
                 >
                   <h3 className="font-display text-lg font-semibold">{p.name}</h3>
-                  <p className="mt-3 flex items-baseline gap-1.5">
-                    {p.from ? <span className="text-sm text-muted">from</span> : null}
-                    <span className="font-display text-3xl font-semibold tracking-tight">
-                      <Price usd={p.usd} />
-                    </span>
-                  </p>
-                  <p className="mt-1 flex flex-wrap items-center gap-2 text-xs text-muted">
-                    {p.priceNote} <OfferBadge />
-                  </p>
-                  <p className="mt-3 line-clamp-3 text-pretty text-sm leading-relaxed text-muted">{p.forWho}</p>
-                  {p.freeSupport ? <p className="mt-3 text-xs font-medium text-mint">{p.freeSupport} free support</p> : null}
-                  <span className="mt-auto inline-flex items-center gap-1.5 pt-4 text-sm font-semibold text-lilac">
-                    See what&apos;s included <ArrowRight size={14} className="transition group-hover:translate-x-0.5" />
+                  <p className="mt-2 line-clamp-3 text-pretty text-sm leading-relaxed text-muted">{p.forWho}</p>
+                  <ul className="mt-4 space-y-1.5 text-xs text-white/75">
+                    {p.delivery ? <li>{p.delivery}</li> : null}
+                    {p.freeSupport ? <li>{p.freeSupport} free support</li> : null}
+                  </ul>
+                  <span className="mt-auto inline-flex items-center gap-1.5 pt-5 text-sm font-semibold text-lilac">
+                    Get a quote <ArrowRight size={14} className="transition group-hover:translate-x-0.5" />
                   </span>
                 </Link>
               </Item>

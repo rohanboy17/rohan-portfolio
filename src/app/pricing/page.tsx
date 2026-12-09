@@ -21,6 +21,9 @@ export const metadata: Metadata = {
   description,
   alternates: { canonical: "/pricing" },
   ...shareMetadata({ title, description, path: "/pricing" }),
+  // Unlisted: reachable by its exact link (shared with clients), but not linked anywhere on the
+  // site, not in the sitemap, and kept out of search results. The site itself only offers quotes.
+  robots: { index: false, follow: false },
 };
 
 export default async function PricingPage() {

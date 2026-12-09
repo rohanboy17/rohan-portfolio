@@ -24,7 +24,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     at("", 1),
     at("/services", 0.95),
     ...services.map((s) => at(`/services/${s.slug}`, 0.9)),
-    at("/pricing", 0.95),
     at("/web-developer-kolkata", 0.9),
     at("/contact", 0.9),
     at("/about", 0.8),

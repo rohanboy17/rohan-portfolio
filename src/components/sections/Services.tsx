@@ -2,8 +2,6 @@ import Link from "next/link";
 import clsx from "clsx";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { services } from "@/content/profile";
-import { plans } from "@/content/pricing";
-import Price from "@/components/site/Price";
 import { accentStyles } from "@/components/ui/accent";
 import Clip3D from "@/components/ui/Clip3D";
 import SectionHeading from "@/components/ui/SectionHeading";
@@ -59,8 +57,8 @@ export default function Services() {
             <Link prefetch={false} href="/services" className="font-semibold text-lilac hover:underline">
               See all services, process &amp; FAQs →
             </Link>
-            <Link prefetch={false} href="/pricing" className="font-semibold text-lilac hover:underline">
-              Plans &amp; pricing, from <Price usd={plans[0].usd} strike={false} /> →
+            <Link prefetch={false} href="/contact" className="font-semibold text-lilac hover:underline">
+              Get a free quote within 24 hours →
             </Link>
           </p>
         </Reveal>

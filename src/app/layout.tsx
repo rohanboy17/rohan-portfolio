@@ -2,7 +2,6 @@ import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
 import { profile, services } from "@/content/profile";
-import { plans, suites, ongoingPlans, formatUsd } from "@/content/pricing";
 import JsonLd from "@/components/site/JsonLd";
 import { siteNav } from "@/lib/nav";
 import RevealObserver from "@/components/site/RevealObserver";
@@ -48,10 +47,6 @@ export const viewport: Viewport = {
 
 const sameAs = profile.socials.filter((s) => s.href.startsWith("http")).map((s) => s.href);
 
-// Cheapest to dearest regular plan price on /pricing, e.g. "$12 – $7,499", shown by search engines
-// for the business. Prices are set in dollars; rupees follow the day's rate.
-const usdPrices = [...plans, ...suites, ...ongoingPlans].map((p) => p.usd);
-const priceRange = `${formatUsd(Math.min(...usdPrices))} – ${formatUsd(Math.max(...usdPrices))}`;
 
 const siteJsonLd = [
   {
@@ -92,7 +87,6 @@ const siteJsonLd = [
       { "@type": "Country", name: "India" },
       "Worldwide",
     ],
-    priceRange,
     availableLanguage: profile.spokenLanguages,
     sameAs,
     hasOfferCatalog: {

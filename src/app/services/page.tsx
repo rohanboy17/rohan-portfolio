@@ -3,7 +3,6 @@ import Link from "next/link";
 import clsx from "clsx";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 import { profile, services, whyHire, generalFaqs } from "@/content/profile";
-import { plans } from "@/content/pricing";
 import { accentStyles } from "@/components/ui/accent";
 import Clip3D from "@/components/ui/Clip3D";
 import SectionHeading from "@/components/ui/SectionHeading";
@@ -11,7 +10,6 @@ import { Item, Stagger } from "@/components/site/MotionPrimitives";
 import ProcessSteps from "@/components/site/ProcessSteps";
 import Faq from "@/components/site/Faq";
 import QuoteCta from "@/components/site/QuoteCta";
-import Price from "@/components/site/Price";
 import JsonLd, { breadcrumbs, faqPage } from "@/components/site/JsonLd";
 import { shareMetadata } from "@/lib/seo";
 
@@ -70,8 +68,8 @@ export default function ServicesPage() {
           })}
         </Stagger>
         <p className="mt-6 text-center text-sm sm:text-left">
-          <Link prefetch={false} href="/pricing" className="font-semibold text-lilac hover:underline">
-            See plans &amp; pricing, from <Price usd={plans[0].usd} strike={false} /> →
+          <Link prefetch={false} href="/contact" className="font-semibold text-lilac hover:underline">
+            Get a free quote within 24 hours →
           </Link>
         </p>
 
