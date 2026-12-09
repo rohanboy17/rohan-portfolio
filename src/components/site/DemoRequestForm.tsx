@@ -32,6 +32,7 @@ export default function DemoRequestForm({ business, email }: { business: string;
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ ...data, kind: "demo", reason: need, startedAt: startedAt.current ?? undefined }),
+      signal: AbortSignal.timeout(15_000),
     }).catch(() => null);
 
     if (res?.ok) {

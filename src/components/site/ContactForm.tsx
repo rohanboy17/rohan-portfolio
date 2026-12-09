@@ -51,6 +51,8 @@ export default function ContactForm({ email }: { email: string }) {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ ...payload, startedAt: startedAtRef.current ?? undefined }),
+      // Never leave a visitor on "Sending…": after 15s show the email-me-directly fallback.
+      signal: AbortSignal.timeout(15_000),
     }).catch(() => null);
 
     if (res?.ok) {

@@ -100,9 +100,6 @@ export async function POST(req: Request) {
     );
   }
 
-  const { Resend } = await import("resend");
-  const resend = new Resend(apiKey);
-
   const subject = isDemo
     ? `Free demo request: ${industry} ${(body.reason || "website").toLowerCase()} — ${name}`
     : `Portfolio: ${body.reason || "New message"} from ${name}`;
@@ -121,25 +118,35 @@ export async function POST(req: Request) {
     .filter(Boolean)
     .join("\n");
 
+  // One direct call to Resend's REST API. The SDK pulled in its email-rendering dependencies
+  // on every cold start and made a send take ~10s; a plain fetch needs nothing extra.
+  // A rejected email (unverified sender, blocked recipient, bad key) comes back as a non-2xx
+  // response, so the visitor sees the "email me directly" fallback instead of a false "Thanks!".
+  let failure: { name: string; message: string } | null = null;
   try {
-    await resend.emails.send({
-      from,
-      to,
-      replyTo: email,
-      subject,
-      text,
+    const res = await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: { Authorization: `Bearer ${apiKey}`, "Content-Type": "application/json" },
+      body: JSON.stringify({ from, to, reply_to: email, subject, text }),
+      signal: AbortSignal.timeout(8_000),
     });
+    const data = (await res.json().catch(() => ({}))) as { id?: string; name?: string; message?: string };
+    if (!res.ok || !data.id) {
+      failure = { name: data.name ?? `http_${res.status}`, message: data.message ?? "Resend returned no email id" };
+    } else {
+      console.info("[contact] sent", data.id);
+    }
   } catch (error) {
-    console.error("[contact] resend send failed", error);
-    const detail =
-      process.env.NODE_ENV !== "production"
-        ? error instanceof Error
-          ? error.message
-          : String(error)
-        : undefined;
+    failure = {
+      name: error instanceof Error && error.name === "TimeoutError" ? "timeout" : "exception",
+      message: error instanceof Error ? error.message : String(error),
+    };
+  }
 
+  if (failure) {
+    console.error("[contact] resend send failed", failure);
     return NextResponse.json(
-      { ok: false, error: "email_send_failed", detail },
+      { ok: false, error: "email_send_failed", reason: failure.name },
       { status: 502 },
     );
   }
