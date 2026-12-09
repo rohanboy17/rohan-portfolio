@@ -30,7 +30,7 @@ export default function Hero() {
           <h1 className="mt-6 font-display text-[2.6rem] font-semibold leading-[1.04] tracking-tight sm:text-6xl lg:text-7xl">
             <span className="flex items-center justify-center gap-3 lg:justify-start">
               Hi, I&apos;m {profile.firstName}
-              <Clip3D name="wave" size={72} priority float tilt={-12} className="h-11 w-11 sm:h-16 sm:w-16" />
+              <Clip3D name="wave" size={72} priority tilt={-12} className="h-11 w-11 sm:h-16 sm:w-16" />
             </span>
             <span className="text-gradient mt-1 block">Freelance {profile.heroTitle}</span>
           </h1>
@@ -68,7 +68,7 @@ export default function Hero() {
 
         <div className="relative mx-auto w-full max-w-[340px] sm:max-w-[460px] lg:max-w-[560px]">
           <ClayStage />
-          <div role="list" aria-label="Main tech stack" className="clay absolute -bottom-1 left-1/2 flex -translate-x-1/2 items-center gap-2.5 rounded-full bg-ink/60 px-4 py-2.5 backdrop-blur-md sm:gap-3 sm:px-5 sm:py-3">
+          <div role="list" aria-label="Main tech stack" className="clay absolute -bottom-1 left-1/2 flex -translate-x-1/2 items-center gap-2.5 rounded-full bg-ink/85 px-4 py-2.5 sm:gap-3 sm:px-5 sm:py-3">
             {HERO_STACK.map(([slug, label]) => (
               <span role="listitem" key={slug}>
                 <BrandIcon slug={slug} label={label} size={16} className="text-white/80" />

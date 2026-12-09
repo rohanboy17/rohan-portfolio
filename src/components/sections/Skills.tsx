@@ -3,7 +3,7 @@ import { profile } from "@/content/profile";
 import SectionHeading from "@/components/ui/SectionHeading";
 import Clip3D from "@/components/ui/Clip3D";
 import BrandIcon from "@/components/ui/BrandIcon";
-import TiltSpotlightCard from "@/components/ui/TiltSpotlightCard";
+import HoverCard from "@/components/ui/HoverCard";
 import { accentStyles } from "@/components/ui/accent";
 import { Item, Stagger } from "@/components/site/MotionPrimitives";
 
@@ -37,7 +37,7 @@ export default function Skills() {
                 )}
               >
                 <Item className="h-full">
-                  <TiltSpotlightCard className="h-full">
+                  <HoverCard className="h-full">
                     <div className="flex h-full flex-col p-5 sm:p-6">
                       <div className="flex items-start justify-between">
                         <div>
@@ -46,7 +46,7 @@ export default function Skills() {
                           </p>
                           <h3 className="mt-2 font-display text-xl font-semibold sm:text-2xl">{group.title}</h3>
                         </div>
-                        <Clip3D name={group.clip} size={64} float delay={i * 0.5} className="h-12 w-12 sm:h-16 sm:w-16" />
+                        <Clip3D name={group.clip} size={64} className="h-12 w-12 sm:h-16 sm:w-16" />
                       </div>
                       <ul className="mt-5 flex flex-wrap gap-2 sm:mt-6">
                         {group.items.map((s) => (
@@ -64,7 +64,7 @@ export default function Skills() {
                         ))}
                       </ul>
                     </div>
-                  </TiltSpotlightCard>
+                  </HoverCard>
                 </Item>
               </div>
             );

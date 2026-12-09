@@ -44,7 +44,8 @@ export default function Clip3D({
         float && "animate-float",
         className,
       )}
-      style={{ animationDelay: `${delay}s`, ["--r" as string]: `${tilt}deg` }}
+      // Floating art tilts inside the keyframes; still art just rests at the tilt.
+      style={float ? { animationDelay: `${delay}s`, ["--r" as string]: `${tilt}deg` } : tilt ? { rotate: `${tilt}deg` } : undefined}
     />
   );
 }

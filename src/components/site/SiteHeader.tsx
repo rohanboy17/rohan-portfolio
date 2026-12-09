@@ -85,7 +85,7 @@ export default function SiteHeader({
       <div
         className={clsx(
           "mx-auto flex h-14 max-w-6xl items-center justify-between rounded-full pl-4 pr-2 transition-[background-color,border-color,box-shadow] duration-300 sm:pl-5",
-          scrolled || menu ? "clay solid-when-lite bg-ink/75 backdrop-blur-xl" : "border border-transparent",
+          scrolled || menu ? "clay solid-surface" : "border border-transparent",
         )}
       >
         <Link prefetch={false} href="/" className="flex items-center gap-2 font-display text-lg font-semibold tracking-tight" aria-label={`${name} — home`}>
@@ -168,7 +168,7 @@ export default function SiteHeader({
         aria-modal="true"
         aria-label="Menu"
         className={clsx(
-          "fixed inset-0 z-[60] flex flex-col bg-ink/95 px-5 pb-8 pt-4 backdrop-blur-2xl transition-[opacity,visibility] duration-300 md:hidden",
+          "fixed inset-0 z-[60] flex flex-col bg-ink px-5 pb-8 pt-4 transition-[opacity,visibility] duration-300 md:hidden",
           open ? "visible opacity-100" : "invisible opacity-0",
         )}
       >

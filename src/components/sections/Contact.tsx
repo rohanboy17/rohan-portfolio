@@ -26,8 +26,8 @@ export default function Contact({ inPage = false }: { inPage?: boolean }) {
                 ) : (
                   <>
                     <div className="flex gap-2">
-                      <Clip3D name="mail" size={64} float className="h-14 w-14 sm:h-16 sm:w-16" />
-                      <Clip3D name="party" size={56} float delay={0.8} tilt={10} className="h-12 w-12 sm:h-14 sm:w-14" />
+                      <Clip3D name="mail" size={64} className="h-14 w-14 sm:h-16 sm:w-16" />
+                      <Clip3D name="party" size={56} tilt={10} className="h-12 w-12 sm:h-14 sm:w-14" />
                     </div>
                     <p className="mt-5 text-xs font-semibold uppercase tracking-[0.28em] text-lilac">Contact</p>
                     <h2 className="mt-3 text-balance font-display text-3xl font-semibold tracking-tight sm:text-5xl">
@@ -62,7 +62,7 @@ export default function Contact({ inPage = false }: { inPage?: boolean }) {
               </div>
             </Reveal>
             <Reveal delay={0.08} className={inPage ? "order-first min-w-0 lg:order-none" : "min-w-0"}>
-              <div className="rounded-[24px] border border-line bg-ink/60 p-4 backdrop-blur-md sm:rounded-[28px] sm:p-7">
+              <div className="rounded-[24px] border border-line bg-ink/80 p-4 sm:rounded-[28px] sm:p-7">
                 <ContactForm email={profile.email} />
               </div>
             </Reveal>

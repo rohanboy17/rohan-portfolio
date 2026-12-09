@@ -35,11 +35,11 @@ export default function About({ teaser = false }: { teaser?: boolean }) {
                   />
                 ) : (
                   <div className="grid h-full place-items-center">
-                    <Clip3D name="dev" size={200} float alt={profile.name} />
+                    <Clip3D name="dev" size={200} alt={profile.name} />
                   </div>
                 )}
-                <Clip3D name="coffee" size={64} float delay={1} className="absolute -bottom-4 -left-5 h-14 w-14" />
-                <Clip3D name="sparkles" size={52} float delay={0.4} className="absolute -right-4 -top-4 h-12 w-12" />
+                <Clip3D name="coffee" size={64} className="absolute -bottom-4 -left-5 h-14 w-14" />
+                <Clip3D name="sparkles" size={52} className="absolute -right-4 -top-4 h-12 w-12" />
               </div>
               <div className="relative mt-6 text-center">
                 <p className="font-display text-2xl font-semibold">{profile.name}</p>

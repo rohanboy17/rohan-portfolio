@@ -70,7 +70,7 @@ export default function Credentials({ inTab = false }: { inTab?: boolean }) {
                     <div aria-hidden className={clsx("absolute inset-3 rounded-full opacity-40 blur-2xl", a.bg)} />
                     <div aria-hidden className="absolute inset-0 rounded-full border border-white/10 bg-white/[0.03]" />
                     <div aria-hidden className={clsx("absolute inset-3 rounded-full border", a.border)} />
-                    <Clip3D name={c.clip} size={96} float className="relative h-20 w-20 sm:h-24 sm:w-24" />
+                    <Clip3D name={c.clip} size={96} className="relative h-20 w-20 sm:h-24 sm:w-24" />
                   </div>
 
                   {/* Title + status */}

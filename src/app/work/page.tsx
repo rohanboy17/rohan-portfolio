@@ -105,7 +105,7 @@ export default function WorkHub() {
                         <p className={clsx("text-xs font-semibold uppercase tracking-[0.22em]", a.text)}>{c.count} projects</p>
                         <h3 className="mt-2 font-display text-2xl font-semibold sm:text-3xl">{c.title}</h3>
                       </div>
-                      <Clip3D name={c.clip} size={72} float className="h-14 w-14 sm:h-16 sm:w-16" />
+                      <Clip3D name={c.clip} size={72} className="h-14 w-14 sm:h-16 sm:w-16" />
                     </div>
                     <p className="relative mt-3 text-pretty text-muted">{c.tagline}</p>
                     <div className="relative mt-5 flex flex-wrap gap-1.5">

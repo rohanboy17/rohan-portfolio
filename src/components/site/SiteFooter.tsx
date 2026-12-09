@@ -112,8 +112,8 @@ export default function SiteFooter() {
             {profile.firstName.toUpperCase()}
           </p>
           <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-ink to-transparent" />
-          <Clip3D name="rocket" size={96} float tilt={12} className="absolute right-[6%] top-0 h-14 w-14 sm:h-24 sm:w-24" />
-          <Clip3D name="sparkles" size={72} float delay={1} className="absolute left-[8%] top-1/4 h-10 w-10 sm:h-16 sm:w-16" />
+          <Clip3D name="rocket" size={96} tilt={12} className="absolute right-[6%] top-0 h-14 w-14 sm:h-24 sm:w-24" />
+          <Clip3D name="sparkles" size={72} className="absolute left-[8%] top-1/4 h-10 w-10 sm:h-16 sm:w-16" />
         </div>
 
         <div className="relative flex flex-col items-center gap-4 border-t border-line pb-24 pt-6 text-center sm:pb-6 text-xs text-muted sm:flex-row sm:justify-between sm:text-left">
