@@ -1,8 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, MapPin } from "lucide-react";
 import { profile } from "@/content/profile";
-import ClayStage from "@/components/3d/ClayStage";
-import Clip3D from "@/components/ui/Clip3D";
+import HeroShowcase from "./HeroShowcase";
 import SocialRow from "@/components/ui/SocialRow";
 import BrandIcon from "@/components/ui/BrandIcon";
 import { HERO_STACK } from "@/lib/icons";
@@ -27,11 +26,8 @@ export default function Hero() {
             </p>
           ) : null}
 
-          <h1 className="mt-6 font-display text-[2.6rem] font-semibold leading-[1.04] tracking-tight sm:text-6xl lg:text-7xl">
-            <span className="flex items-center justify-center gap-3 lg:justify-start">
-              Hi, I&apos;m {profile.firstName}
-              <Clip3D name="wave" size={72} priority tilt={-12} className="h-11 w-11 sm:h-16 sm:w-16" />
-            </span>
+          <h1 className="mt-6 font-display text-[2.6rem] font-medium leading-[1.04] tracking-[-0.03em] sm:text-6xl lg:text-7xl">
+            <span className="block">Hi, I&apos;m {profile.firstName}.</span>
             <span className="text-gradient mt-1 block">Freelance {profile.heroTitle}</span>
           </h1>
 
@@ -43,7 +39,7 @@ export default function Hero() {
             <Link
               prefetch={false}
               href="/contact"
-              className="btn-clay inline-flex min-h-12 items-center justify-center gap-2 whitespace-nowrap rounded-full bg-lilac px-5 py-3.5 font-semibold text-ink sm:px-6"
+              className="btn-primary inline-flex min-h-12 items-center justify-center gap-2 whitespace-nowrap rounded-full px-5 py-3.5 font-semibold text-ink sm:px-6"
             >
               <span className="sm:hidden">Free quote</span>
               <span className="hidden sm:inline">Get a free quote</span>
@@ -66,9 +62,9 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className="relative mx-auto w-full max-w-[340px] sm:max-w-[460px] lg:max-w-[560px]">
-          <ClayStage />
-          <div role="list" aria-label="Main tech stack" className="clay absolute -bottom-1 left-1/2 flex -translate-x-1/2 items-center gap-2.5 rounded-full bg-ink/85 px-4 py-2.5 sm:gap-3 sm:px-5 sm:py-3">
+        <div className="relative mx-auto mt-6 w-full max-w-[400px] sm:max-w-[500px] lg:mt-0 lg:max-w-[560px]">
+          <HeroShowcase />
+          <div role="list" aria-label="Main tech stack" className="clay solid-surface absolute -bottom-3 left-1/2 flex -translate-x-1/2 items-center gap-2.5 rounded-full px-4 py-2.5 sm:gap-3 sm:px-5 sm:py-3">
             {HERO_STACK.map(([slug, label]) => (
               <span role="listitem" key={slug}>
                 <BrandIcon slug={slug} label={label} size={16} className="text-white/80" />

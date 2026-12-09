@@ -29,7 +29,7 @@ export default function CategoryPills({ active, className }: { active?: string; 
               on ? clsx(a.border, a.soft, a.text) : "border-line bg-white/5 text-muted hover:text-white",
             )}
           >
-            <Clip3D name={c.clip} size={18} className="h-4 w-4" />
+            <Clip3D bare name={c.clip} size={18} className="h-4 w-4" />
             {c.short}
             <span className={clsx("rounded-full px-1.5 text-xs", on ? a.soft : "bg-white/10")}>{c.count}</span>
           </Link>

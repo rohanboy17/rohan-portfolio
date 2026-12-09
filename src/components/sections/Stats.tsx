@@ -1,28 +1,31 @@
-import { getStats, type Clip } from "@/content/profile";
+import { getStats } from "@/content/profile";
 import MetricCounter from "@/components/site/MetricCounter";
-import Clip3D from "@/components/ui/Clip3D";
-import { Item, Stagger } from "@/components/site/MotionPrimitives";
+import { Reveal } from "@/components/site/MotionPrimitives";
 
-const CLIPS: Clip[] = ["coffee", "rocket", "globe", "tools"];
-
+/** One quiet panel split by hairlines: big figures, small labels. */
 export default function Stats() {
   return (
     <section aria-label="Quick stats" className="px-4 sm:px-6">
-      <Stagger className="mx-auto grid max-w-6xl grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
-        {getStats().map((s, i) => (
-          <Item key={s.label}>
-            <div className="clay flex h-full flex-col items-center gap-2 rounded-[24px] p-4 text-center sm:flex-row sm:gap-4 sm:rounded-[28px] sm:p-6 sm:text-left">
-              <Clip3D name={CLIPS[i % CLIPS.length]} size={52} className="h-10 w-10 sm:h-12 sm:w-12" />
-              <div>
-                <p className="font-display text-3xl font-semibold sm:text-4xl">
-                  <MetricCounter value={s.value} />
-                </p>
-                <p className="mt-1 text-xs leading-snug text-muted sm:text-sm">{s.label}</p>
-              </div>
+      <Reveal className="mx-auto max-w-6xl">
+        <dl className="clay grid grid-cols-2 overflow-hidden rounded-[24px] lg:grid-cols-4">
+          {getStats().map((s, i) => (
+            <div
+              key={s.label}
+              className={[
+                "flex flex-col gap-1.5 px-5 py-6 sm:px-8 sm:py-8",
+                i % 2 === 1 ? "border-l border-white/[0.07]" : "",
+                i >= 2 ? "border-t border-white/[0.07] lg:border-t-0" : "",
+                i === 2 ? "lg:border-l" : "",
+              ].join(" ")}
+            >
+              <dt className="order-2 text-xs leading-snug text-muted sm:text-sm">{s.label}</dt>
+              <dd className="order-1 font-display text-4xl font-medium tracking-[-0.03em] text-white sm:text-5xl">
+                <MetricCounter value={s.value} />
+              </dd>
             </div>
-          </Item>
-        ))}
-      </Stagger>
+          ))}
+        </dl>
+      </Reveal>
     </section>
   );
 }

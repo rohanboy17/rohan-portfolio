@@ -47,7 +47,7 @@ export default function WorkHub() {
 
         <header className="mx-auto mt-8 max-w-2xl text-center sm:mx-0 sm:text-left">
           <p className="text-xs font-semibold uppercase tracking-[0.28em] text-lilac">The work</p>
-          <h1 className="mt-3 text-balance font-display text-4xl font-semibold tracking-tight sm:text-6xl">
+          <h1 className="mt-3 text-balance font-display text-4xl font-medium tracking-[-0.03em] sm:text-6xl">
             {total} projects. Find yours.
           </h1>
           <p className="mt-4 text-pretty text-lg text-muted">
@@ -97,9 +97,8 @@ export default function WorkHub() {
                 <Item key={c.slug} className="h-full sm:odd:last:col-span-2">
                   <Link prefetch={false}
                     href={`/work/${c.slug}`}
-                    className="clay group relative flex h-full flex-col overflow-hidden rounded-[32px] p-6 transition hover:-translate-y-1 sm:p-8"
+                    className="clay group relative flex h-full flex-col overflow-hidden rounded-[32px] p-6 transition hover:-translate-y-0.5 sm:p-8"
                   >
-                    <div aria-hidden className={clsx("absolute -right-16 -top-16 h-44 w-44 rounded-full opacity-25 blur-3xl transition group-hover:opacity-50", a.bg)} />
                     <div className="relative flex items-start justify-between gap-4">
                       <div>
                         <p className={clsx("text-xs font-semibold uppercase tracking-[0.22em]", a.text)}>{c.count} projects</p>

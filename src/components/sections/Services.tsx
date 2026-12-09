@@ -17,7 +17,6 @@ export default function Services() {
           eyebrow="Services"
           title="What I can build for your business."
           description="Websites, online stores, web apps and mobile apps — designed, built and launched by one developer, for clients anywhere in the world."
-          clip="briefcase"
         />
 
         <Stagger className="swipe-sm mt-10 grid gap-3 sm:mt-12 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
@@ -27,10 +26,9 @@ export default function Services() {
               <Item key={s.slug} className="h-full">
                 <Link prefetch={false}
                   href={`/services/${s.slug}`}
-                  className="clay group relative flex h-full items-start gap-4 overflow-hidden rounded-[28px] p-5 transition hover:-translate-y-1 sm:flex-col sm:p-6"
+                  className="clay group relative flex h-full items-start gap-4 overflow-hidden rounded-[28px] p-5 transition hover:-translate-y-0.5 sm:flex-col sm:p-6"
                 >
-                  <div aria-hidden className={clsx("absolute -right-14 -top-14 h-40 w-40 rounded-full opacity-20 blur-3xl transition group-hover:opacity-45", a.bg)} />
-                  <Clip3D name={s.clip} size={56} className="relative h-11 w-11 shrink-0 transition duration-500 group-hover:-rotate-6 group-hover:scale-110 sm:h-12 sm:w-12" />
+                  <Clip3D name={s.clip} size={56} className="relative h-11 w-11 shrink-0 transition-colors duration-200 group-hover:border-lilac/40 group-hover:text-white sm:h-12 sm:w-12" />
                   <div className="relative">
                     <h3 className="font-display text-lg font-semibold sm:text-xl">{s.title}</h3>
                     <p className="mt-1.5 text-pretty text-sm leading-relaxed text-muted">{s.tagline}</p>
@@ -49,7 +47,7 @@ export default function Services() {
             >
               <p className="font-display text-lg font-semibold sm:text-xl">Have something else in mind?</p>
               <p className="text-sm text-muted">Tell me about it — free quote within 24 hours.</p>
-              <span className="btn-clay mt-1 inline-flex items-center gap-2 rounded-full bg-lilac px-5 py-2.5 text-sm font-semibold text-ink">
+              <span className="btn-primary mt-1 inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold text-ink">
                 Get a free quote <ArrowRight size={16} />
               </span>
             </Link>

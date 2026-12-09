@@ -64,10 +64,10 @@ export default function ContactPage() {
             <ArrowLeft size={16} /> Back to home
           </Link>
           <header className="mt-6 flex flex-col items-center gap-5 text-center sm:flex-row-reverse sm:items-end sm:justify-between sm:text-left">
-            <Clip3D name="mail" size={120} eager className="h-20 w-20 shrink-0 sm:h-28 sm:w-28" />
+            <Clip3D name="mail" size={120} className="h-14 w-14 sm:h-16 sm:w-16" />
             <div className="max-w-3xl">
               <p className="text-xs font-semibold uppercase tracking-[0.28em] text-lilac">Contact</p>
-              <h1 className="mt-3 text-balance font-display text-4xl font-semibold tracking-tight sm:text-6xl">
+              <h1 className="mt-3 text-balance font-display text-4xl font-medium tracking-[-0.03em] sm:text-6xl">
                 Get a free quote for your website or app.
               </h1>
               <p className="mx-auto mt-4 max-w-xl text-pretty text-lg text-muted sm:mx-0">
@@ -84,13 +84,13 @@ export default function ContactPage() {
       <div className="px-4 pb-24 sm:px-6">
         <div className="mx-auto max-w-6xl">
           <section>
-            <SectionHeading eyebrow="What happens next" title="From first message to launch." clip="rocket" />
+            <SectionHeading eyebrow="What happens next" title="From first message to launch." />
             <div className="mt-10">
               <ProcessSteps />
             </div>
           </section>
           <section className="mt-20">
-            <SectionHeading eyebrow="FAQ" title="Before you get in touch." clip="bulb" />
+            <SectionHeading eyebrow="FAQ" title="Before you get in touch." />
             <div className="mt-10">
               <Faq items={contactFaqs} />
             </div>

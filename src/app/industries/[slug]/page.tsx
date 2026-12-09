@@ -77,10 +77,10 @@ export default async function IndustryPage({ params }: Params) {
 
         {/* Centered on mobile (clip above title), left-aligned from sm up — matches the homepage sections */}
         <header className="mt-8 flex flex-col items-center gap-5 text-center sm:flex-row-reverse sm:items-end sm:justify-between sm:text-left">
-          <Clip3D name={ind.clip} size={120} eager className="h-20 w-20 shrink-0 sm:h-28 sm:w-28" />
+          <Clip3D name={ind.clip} size={120} className="h-14 w-14 sm:h-16 sm:w-16" />
           <div className="max-w-3xl">
             <p className={clsx("text-xs font-semibold uppercase tracking-[0.28em]", a.text)}>{projects.length} projects</p>
-            <h1 className="mt-3 text-balance font-display text-4xl font-semibold tracking-tight sm:text-6xl">
+            <h1 className="mt-3 text-balance font-display text-4xl font-medium tracking-[-0.03em] sm:text-6xl">
               {`${ind.title} websites & apps`}
             </h1>
             <p className="mx-auto mt-4 max-w-xl text-pretty text-lg text-muted sm:mx-0">{ind.intro}</p>
@@ -116,7 +116,7 @@ export default async function IndustryPage({ params }: Params) {
         </Stagger>
 
         <section className="mt-20">
-          <SectionHeading eyebrow="What I build" title={`For ${ind.short.toLowerCase()} businesses.`} clip="package" />
+          <SectionHeading eyebrow="What I build" title={`For ${ind.short.toLowerCase()} businesses.`} />
           <div className="mt-10 grid gap-6 lg:grid-cols-[1.2fr_0.8fr]">
             <Reveal>
               <ul className="clay space-y-3 rounded-[28px] p-6 sm:p-8">

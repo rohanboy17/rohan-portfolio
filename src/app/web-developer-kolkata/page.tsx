@@ -98,10 +98,10 @@ export default async function KolkataPage() {
       />
       <div className="mx-auto max-w-6xl">
         <header className="flex flex-col items-center gap-5 text-center sm:flex-row-reverse sm:items-end sm:justify-between sm:text-left">
-          <Clip3D name="globe" size={120} eager className="h-20 w-20 shrink-0 sm:h-28 sm:w-28" />
+          <Clip3D name="globe" size={120} className="h-14 w-14 sm:h-16 sm:w-16" />
           <div className="max-w-3xl">
             <p className="text-xs font-semibold uppercase tracking-[0.28em] text-lilac">Kolkata · West Bengal</p>
-            <h1 className="mt-3 text-balance font-display text-4xl font-semibold tracking-tight sm:text-6xl">
+            <h1 className="mt-3 text-balance font-display text-4xl font-medium tracking-[-0.03em] sm:text-6xl">
               Freelance web developer in Kolkata
             </h1>
             <p className="mx-auto mt-4 max-w-xl text-pretty text-lg text-muted sm:mx-0">
@@ -113,7 +113,7 @@ export default async function KolkataPage() {
               <Link
                 prefetch={false}
                 href="/contact"
-                className="btn-clay inline-flex min-h-12 items-center gap-2 rounded-full bg-lilac px-6 py-3.5 font-semibold text-ink"
+                className="btn-primary inline-flex min-h-12 items-center gap-2 rounded-full px-6 py-3.5 font-semibold text-ink"
               >
                 Get a free homepage demo <ArrowRight size={18} />
               </Link>
@@ -130,7 +130,7 @@ export default async function KolkataPage() {
         </header>
 
         <section className="mt-20">
-          <SectionHeading eyebrow="Local work" title="Websites built for Kolkata and Indian businesses." clip="star" />
+          <SectionHeading eyebrow="Local work" title="Websites built for Kolkata and Indian businesses." />
           <Stagger className="mt-10 grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
             {projects.map((p) => (
               <Item key={p.slug} className="h-full">
@@ -158,7 +158,7 @@ export default async function KolkataPage() {
         </section>
 
         <section className="mt-20">
-          <SectionHeading eyebrow="Prices in rupees" title="Website prices for Kolkata businesses." clip="money" />
+          <SectionHeading eyebrow="Prices in rupees" title="Website prices for Kolkata businesses." />
           <div className="mt-4 flex justify-center sm:justify-start">
             <OfferBadge />
           </div>
@@ -232,7 +232,7 @@ export default async function KolkataPage() {
         </section>
 
         <section className="mt-20">
-          <SectionHeading eyebrow="FAQ" title="Questions Kolkata clients ask." clip="bulb" />
+          <SectionHeading eyebrow="FAQ" title="Questions Kolkata clients ask." />
           <div className="mt-10">
             <Faq items={faqs} />
           </div>

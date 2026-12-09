@@ -71,10 +71,10 @@ export default async function CategoryPage({ params }: Params) {
 
         {/* Centered on mobile (clip above title), left-aligned from sm up — matches the homepage sections */}
         <header className="mt-8 flex flex-col items-center gap-5 text-center sm:flex-row-reverse sm:items-end sm:justify-between sm:text-left">
-          <Clip3D name={category.clip} size={120} eager className="h-20 w-20 shrink-0 sm:h-28 sm:w-28" />
+          <Clip3D name={category.clip} size={120} className="h-14 w-14 sm:h-16 sm:w-16" />
           <div className="max-w-2xl">
             <p className="text-xs font-semibold uppercase tracking-[0.28em] text-lilac">{projects.length} projects</p>
-            <h1 className="mt-3 text-balance font-display text-4xl font-semibold tracking-tight sm:text-6xl">{category.title}</h1>
+            <h1 className="mt-3 text-balance font-display text-4xl font-medium tracking-[-0.03em] sm:text-6xl">{category.title}</h1>
             <p className="mx-auto mt-4 max-w-md text-pretty text-lg text-muted sm:mx-0 sm:max-w-none">{category.tagline}</p>
           </div>
         </header>
@@ -102,7 +102,7 @@ export default async function CategoryPage({ params }: Params) {
           </p>
           <Link prefetch={false}
             href="/contact"
-            className="btn-clay mt-6 inline-flex items-center gap-2 rounded-full bg-lilac px-6 py-3 font-semibold text-ink"
+            className="btn-primary mt-6 inline-flex items-center gap-2 rounded-full px-6 py-3 font-semibold text-ink"
           >
             Get a free quote
           </Link>

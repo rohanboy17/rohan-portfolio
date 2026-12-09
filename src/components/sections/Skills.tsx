@@ -21,7 +21,6 @@ export default function Skills() {
           eyebrow="Tech stack"
           title="The tools I ship with."
           description="Modern, typed and production-tested — chosen to make products fast to build and fast to use."
-          clip="tools"
         />
 
         <Stagger className="swipe-sm mt-10 grid gap-3 sm:mt-12 sm:grid-cols-2 sm:gap-4 lg:grid-cols-6">

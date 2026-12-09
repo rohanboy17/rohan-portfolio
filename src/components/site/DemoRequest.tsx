@@ -54,7 +54,7 @@ export default function DemoRequest({
             <button
               type="button"
               onClick={() => setOpen(true)}
-              className="btn-clay inline-flex items-center justify-center gap-2 rounded-full bg-lilac px-6 py-3 font-semibold text-ink"
+              className="btn-primary inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-semibold text-ink"
             >
               Request free demo
             </button>

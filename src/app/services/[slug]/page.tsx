@@ -78,10 +78,10 @@ export default async function ServicePage({ params }: Params) {
 
         {/* Centered on mobile (clip above title), left-aligned from sm up — matches the homepage sections */}
         <header className="mt-8 flex flex-col items-center gap-5 text-center sm:flex-row-reverse sm:items-end sm:justify-between sm:text-left">
-          <Clip3D name={service.clip} size={120} eager className="h-20 w-20 shrink-0 sm:h-28 sm:w-28" />
+          <Clip3D name={service.clip} size={120} className="h-14 w-14 sm:h-16 sm:w-16" />
           <div className="max-w-3xl">
             <p className={clsx("text-xs font-semibold uppercase tracking-[0.28em]", a.text)}>{service.title}</p>
-            <h1 className="mt-3 text-balance font-display text-4xl font-semibold tracking-tight sm:text-6xl">{service.heading}</h1>
+            <h1 className="mt-3 text-balance font-display text-4xl font-medium tracking-[-0.03em] sm:text-6xl">{service.heading}</h1>
             <p className="mx-auto mt-4 max-w-xl text-pretty text-lg text-white/85 sm:mx-0">{service.tagline}</p>
           </div>
         </header>
@@ -89,7 +89,7 @@ export default async function ServicePage({ params }: Params) {
         <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row">
           <Link prefetch={false}
             href="/contact"
-            className="btn-clay inline-flex items-center gap-2 rounded-full bg-lilac px-6 py-3 font-semibold text-ink"
+            className="btn-primary inline-flex items-center gap-2 rounded-full px-6 py-3 font-semibold text-ink"
           >
             Get a free quote <ArrowRight size={18} />
           </Link>
@@ -125,7 +125,7 @@ export default async function ServicePage({ params }: Params) {
         </div>
 
         <section className="mt-20">
-          <SectionHeading eyebrow="What you get" title="Everything you need to launch." clip="package" />
+          <SectionHeading eyebrow="What you get" title="Everything you need to launch." />
           <Stagger className="swipe-sm mt-10 grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
             {service.deliverables.map((d) => (
               <Item key={d.title} className="h-full">
@@ -153,7 +153,6 @@ export default async function ServicePage({ params }: Params) {
             eyebrow="Pricing"
             title="Plans for this service."
             description="Clear prices, with free support after launch on every build. Open a plan to see everything it includes."
-            clip="money"
           />
           <div className="mt-6 flex justify-center sm:justify-start">
             <CurrencySwitch />
@@ -195,7 +194,6 @@ export default async function ServicePage({ params }: Params) {
             eyebrow="Proof"
             title="Projects I've delivered."
             description="Real builds, live in production — open any one for the full case study."
-            clip="trophy"
           />
           {/* Phones: compact rows. sm and up: full preview cards in a grid. */}
           <Stagger className="mt-10 grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
@@ -209,14 +207,14 @@ export default async function ServicePage({ params }: Params) {
         </section>
 
         <section className="mt-20">
-          <SectionHeading eyebrow="How it works" title="From first call to launch." clip="target" />
+          <SectionHeading eyebrow="How it works" title="From first call to launch." />
           <div className="mt-10">
             <ProcessSteps />
           </div>
         </section>
 
         <section className="mt-20">
-          <SectionHeading eyebrow="FAQ" title={`${service.title}: common questions`} clip="bulb" />
+          <SectionHeading eyebrow="FAQ" title={`${service.title}: common questions`} />
           <div className="mt-10">
             <Faq items={service.faqs} />
           </div>
@@ -233,7 +231,7 @@ export default async function ServicePage({ params }: Params) {
                   href={`/services/${s.slug}`}
                   className="inline-flex items-center gap-2 rounded-full border border-line bg-white/5 px-4 py-2 text-sm font-medium text-muted transition hover:text-white"
                 >
-                  <Clip3D name={s.clip} size={18} className="h-4 w-4" />
+                  <Clip3D bare name={s.clip} size={18} className="h-4 w-4" />
                   {s.title}
                 </Link>
               </li>

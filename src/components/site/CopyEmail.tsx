@@ -25,7 +25,7 @@ export default function CopyEmail({ email }: { email: string }) {
         type="button"
         onClick={copy}
         aria-label={copied ? "Email copied" : "Copy email"}
-        className="btn-clay inline-flex shrink-0 items-center gap-1.5 rounded-full bg-lilac px-4 py-2.5 text-sm font-semibold text-ink"
+        className="btn-primary inline-flex shrink-0 items-center gap-1.5 rounded-full px-4 py-2.5 text-sm font-semibold text-ink"
       >
         {copied ? <Check size={15} /> : <Copy size={15} />}
         <span aria-live="polite">{copied ? "Copied" : "Copy"}</span>

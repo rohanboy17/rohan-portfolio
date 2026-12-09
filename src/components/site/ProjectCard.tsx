@@ -19,7 +19,7 @@ export function ProjectLinks({ project, compact = false }: { project: Project; c
           href={project.liveUrl}
           target="_blank"
           rel="noreferrer"
-          className={clsx(pill, "btn-clay bg-white text-ink [--glow:rgb(255_255_255/0.25)]")}
+          className={clsx(pill, "btn-primary text-ink")}
         >
           Live <ExternalLink size={14} />
         </a>
@@ -51,9 +51,9 @@ function PosterFrame({ project, priority = false }: { project: Project; priority
   return (
     <div className={clsx("overflow-hidden rounded-[24px] border bg-ink", a.border)}>
       <div className="flex items-center gap-2 border-b border-line bg-white/[0.03] px-4 py-2.5">
-        <span className="h-2.5 w-2.5 rounded-full bg-pink/80" />
-        <span className="h-2.5 w-2.5 rounded-full bg-butter/80" />
-        <span className="h-2.5 w-2.5 rounded-full bg-mint/80" />
+        <span className="h-2.5 w-2.5 rounded-full bg-white/15" />
+        <span className="h-2.5 w-2.5 rounded-full bg-white/15" />
+        <span className="h-2.5 w-2.5 rounded-full bg-white/15" />
         <span className="ml-3 truncate rounded-full bg-white/5 px-3 py-0.5 text-xs text-muted">{host}</span>
       </div>
       <div className="relative aspect-[16/10] overflow-hidden">
@@ -88,15 +88,13 @@ export function MiniCard({
   lite?: boolean;
   priority?: boolean;
 }) {
-  const a = accentStyles[project.accent];
   return (
-    <article className={clsx("clay group relative flex h-full flex-col overflow-hidden rounded-[28px] p-3 transition hover:-translate-y-1", className)}>
-      <div aria-hidden className={clsx("absolute -right-10 -top-10 h-32 w-32 rounded-full opacity-20 blur-2xl transition group-hover:opacity-40", a.bg)} />
+    <article className={clsx("clay group relative flex h-full flex-col overflow-hidden rounded-[28px] p-3 transition hover:-translate-y-0.5", className)}>
       {lite ? <PosterFrame project={project} priority={priority} /> : <ProjectMedia project={mediaProps(project)} priority={priority} />}
       <div className="relative flex flex-1 flex-col px-2 pb-2 pt-4">
         <div className="flex items-center justify-between gap-3">
           <h3 className="font-display text-lg font-semibold">{project.title}</h3>
-          <Clip3D name={project.clip} size={40} className="h-9 w-9 shrink-0 transition duration-500 group-hover:-rotate-6 group-hover:scale-110" />
+          <Clip3D name={project.clip} size={40} className="h-9 w-9 shrink-0 transition-colors duration-200 group-hover:border-lilac/40 group-hover:text-white" />
         </div>
         <p className="mt-1 text-sm text-muted">{project.tagline}</p>
         <p className="mt-3 text-xs text-white/60">{project.stack.join(" · ")}</p>
@@ -132,7 +130,7 @@ export function CompactCard({ project, className, priority = false }: { project:
       <div className="flex min-w-0 flex-1 flex-col py-0.5 pr-0.5">
         <div className="flex items-start justify-between gap-2">
           <h3 className="line-clamp-2 font-display text-[15px] font-semibold leading-snug">{project.title}</h3>
-          <Clip3D name={project.clip} size={28} className="h-6 w-6 shrink-0" />
+          <Clip3D bare name={project.clip} size={28} className="h-6 w-6 shrink-0" />
         </div>
         <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-muted">{project.tagline}</p>
         <p className={clsx("mt-1 line-clamp-1 text-xs font-medium", a.text)}>{project.stack.slice(0, 3).join(" · ")}</p>

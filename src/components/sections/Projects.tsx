@@ -17,7 +17,6 @@ function FeaturedCard({ project, index }: { project: Project; index: number }) {
 
   return (
     <article className="clay relative h-full overflow-hidden rounded-[32px] p-3 sm:rounded-[36px] sm:p-6">
-        <div aria-hidden className={clsx("absolute -right-16 -top-24 h-64 w-64 rounded-full opacity-30 blur-3xl", a.bg)} />
         <div className="relative grid items-center gap-5 lg:grid-cols-2 lg:gap-10">
           <ProjectMedia project={mediaProps(project)} priority={index === 0} />
           <div className="min-w-0 px-2 pb-3 sm:px-2 lg:px-0 lg:pb-2">
@@ -27,7 +26,7 @@ function FeaturedCard({ project, index }: { project: Project; index: number }) {
                 {String(index + 1).padStart(2, "0")} · {project.category}
               </p>
             </div>
-            <h3 className="mt-4 font-display text-2xl font-semibold tracking-tight sm:text-4xl">{project.title}</h3>
+            <h3 className="mt-4 font-display text-2xl font-medium tracking-[-0.03em] sm:text-4xl">{project.title}</h3>
             <p className="mt-2 text-white/85 sm:text-lg">{project.tagline}</p>
 
             {/* The full story lives on the case-study page; phones get the short version */}
@@ -88,7 +87,6 @@ export default function Projects() {
           eyebrow="Selected work"
           title="Real products, live in production."
           description={`SaaS platforms, marketplaces and e-commerce stores — chosen from ${projectsShipped} builds, each designed, built and shipped by me.`}
-          clip="rocket"
         />
 
         {/* Browse by business category */}
@@ -134,7 +132,7 @@ export default function Projects() {
               <div className="mt-10 flex justify-center">
                 <Link prefetch={false}
                   href="/work"
-                  className="btn-clay inline-flex items-center gap-2 rounded-full bg-lilac px-6 py-3 font-semibold text-ink"
+                  className="btn-primary inline-flex items-center gap-2 rounded-full px-6 py-3 font-semibold text-ink"
                 >
                   Search all {profile.projects.length} projects <ArrowRight size={18} />
                 </Link>

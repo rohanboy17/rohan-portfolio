@@ -42,20 +42,12 @@ export default function Credentials({ inTab = false }: { inTab?: boolean }) {
               {/* 1px gradient border in the credential's accent colour */}
               <Tag
                 {...(c.href ? { href: c.href, target: "_blank", rel: "noreferrer" } : {})}
-                className="group relative block h-full overflow-hidden rounded-[30px] p-px transition duration-500 hover:-translate-y-1"
+                className="group relative block h-full overflow-hidden rounded-[30px] p-px transition-transform duration-300 hover:-translate-y-0.5"
                 style={{
-                  background: `linear-gradient(135deg, ${a.hex}aa, rgba(255,255,255,0.08) 42%, rgba(255,255,255,0.04) 60%, ${a.hex}55)`,
+                  background: `linear-gradient(135deg, ${a.hex}66, rgba(255,255,255,0.08) 40%, rgba(255,255,255,0.04) 70%, ${a.hex}33)`,
                 }}
               >
                 <div className="relative flex h-full flex-col items-center overflow-hidden rounded-[29px] bg-[#11111b] p-6 text-center sm:items-start sm:p-8 sm:text-left">
-                  {/* Accent glow + faint grid texture */}
-                  <div aria-hidden className={clsx("absolute -right-16 -top-20 h-56 w-56 rounded-full opacity-25 blur-3xl transition duration-700 group-hover:opacity-45", a.bg)} />
-                  <div aria-hidden className="grid-fade pointer-events-none absolute inset-0 opacity-60" />
-                  {/* Shine sweep on hover */}
-                  <div
-                    aria-hidden
-                    className="pointer-events-none absolute inset-y-0 -left-1/2 w-1/2 -skew-x-12 bg-gradient-to-r from-transparent via-white/10 to-transparent opacity-0 transition-all duration-1000 group-hover:left-[120%] group-hover:opacity-100"
-                  />
 
                   {/* Top row: kind + badge */}
                   <div className="relative flex w-full items-center justify-between gap-3">
@@ -67,10 +59,9 @@ export default function Credentials({ inTab = false }: { inTab?: boolean }) {
 
                   {/* Medal */}
                   <div className="relative mt-6 grid h-28 w-28 place-items-center sm:h-32 sm:w-32">
-                    <div aria-hidden className={clsx("absolute inset-3 rounded-full opacity-40 blur-2xl", a.bg)} />
                     <div aria-hidden className="absolute inset-0 rounded-full border border-white/10 bg-white/[0.03]" />
                     <div aria-hidden className={clsx("absolute inset-3 rounded-full border", a.border)} />
-                    <Clip3D name={c.clip} size={96} className="relative h-20 w-20 sm:h-24 sm:w-24" />
+                    <Clip3D bare name={c.clip} className="relative h-10 w-10 text-lilac sm:h-12 sm:w-12" />
                   </div>
 
                   {/* Title + status */}

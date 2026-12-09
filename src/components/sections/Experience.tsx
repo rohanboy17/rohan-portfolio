@@ -7,7 +7,7 @@ import Tabs from "@/components/site/Tabs";
 
 function Timeline({ items }: { items: TimelineItem[] }) {
   return (
-    <ol className="relative space-y-6 before:absolute before:bottom-4 before:left-6 before:top-4 sm:before:left-7 before:w-px before:bg-gradient-to-b before:from-lilac/60 before:via-pink/30 before:to-transparent">
+    <ol className="relative space-y-6 before:absolute before:bottom-4 before:left-6 before:top-4 sm:before:left-7 before:w-px before:bg-gradient-to-b before:from-lilac/50 before:to-transparent">
       {items.map((item, i) => (
         <li key={`${item.title}-${item.org}`} className="relative pl-16 sm:pl-20">
           <Reveal delay={i * 0.06}>
@@ -51,7 +51,7 @@ export default function Experience() {
   return (
     <section id="experience" className="px-4 py-16 sm:px-6 sm:py-24">
       <div className="mx-auto max-w-6xl">
-        <SectionHeading eyebrow="Journey" title="Experience & education." clip="briefcase" />
+        <SectionHeading eyebrow="Journey" title="Experience & education." />
         <Tabs labels={tabs.map((t) => t.label)} className="mx-auto mt-10 max-w-4xl sm:mt-12">
           {tabs.map((t) => (
             <div key={t.label}>{t.panel}</div>

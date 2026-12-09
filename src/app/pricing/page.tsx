@@ -67,7 +67,7 @@ export default async function PricingPage() {
 
         <header className="mx-auto mt-8 max-w-3xl text-center sm:mx-0 sm:text-left">
           <p className="text-xs font-semibold uppercase tracking-[0.28em] text-lilac">Pricing</p>
-          <h1 className="mt-3 text-balance font-display text-4xl font-semibold tracking-tight sm:text-6xl">
+          <h1 className="mt-3 text-balance font-display text-4xl font-medium tracking-[-0.03em] sm:text-6xl">
             From a simple website to a secure web + app suite.
           </h1>
           <p className="mt-4 text-pretty text-lg text-muted">
@@ -81,7 +81,7 @@ export default async function PricingPage() {
         </div>
 
         <section className="mt-20">
-          <SectionHeading eyebrow="FAQ" title="Pricing questions." clip="bulb" />
+          <SectionHeading eyebrow="FAQ" title="Pricing questions." />
           <div className="mt-10">
             <Faq items={pricingFaqs} />
           </div>

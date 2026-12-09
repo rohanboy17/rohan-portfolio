@@ -34,7 +34,6 @@ export default async function GitHubActivity() {
           eyebrow="Open source"
           title="Latest on GitHub."
           description="Live from the GitHub API — most of my client work lives in private repos."
-          clip="sparkles"
         />
 
         <div className="mt-10 grid gap-4 sm:mt-12 lg:grid-cols-[0.75fr_1.25fr]">

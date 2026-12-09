@@ -32,8 +32,8 @@ export default function Pricing() {
     <section id="pricing">
       <h2 className="sr-only">Plans</h2>
       {offerActive() ? (
-        <p className="mb-4 rounded-2xl border border-peach/30 bg-peach/10 px-4 py-3 text-center text-sm text-white sm:text-left">
-          <span className="font-semibold text-peach">Limited-time offer:</span> {launchOffer.percent}% off every plan, including Care and Fix &amp;
+        <p className="mb-4 rounded-2xl border border-lilac/25 bg-lilac/10 px-4 py-3 text-center text-sm text-white sm:text-left">
+          <span className="font-semibold text-lilac">Limited-time offer:</span> {launchOffer.percent}% off every plan, including Care and Fix &amp;
           Upgrade, until {launchOffer.endsLabel}.
         </p>
       ) : null}
@@ -204,7 +204,7 @@ function PlanCard({ plan: p }: { plan: Plan }) {
       <p className="mt-1.5 text-pretty text-sm leading-relaxed text-muted md:min-h-[4.25rem]">{p.forWho}</p>
       <p className="mt-4 flex items-baseline gap-2">
         {p.from ? <span className="text-sm text-muted">from</span> : null}
-        <span className="font-display text-4xl font-semibold tracking-tight">
+        <span className="font-display text-4xl font-medium tracking-[-0.03em]">
           <Price usd={p.usd} />
         </span>
       </p>
@@ -242,7 +242,7 @@ function SuiteCard({ plan: p }: { plan: Plan }) {
       {/* flex-1 stretches the build panel so the run panels and buttons line up across cards */}
       <div className="mt-5 flex-1 rounded-3xl border border-line bg-white/[0.03] p-4">
         <p className="text-xs font-semibold uppercase tracking-[0.18em] text-lilac">Build · {p.priceNote}</p>
-        <p className="mt-2 font-display text-4xl font-semibold tracking-tight">
+        <p className="mt-2 font-display text-4xl font-medium tracking-[-0.03em]">
           <Price usd={p.usd} />
         </p>
         <OfferBadge className="mt-1.5" />
@@ -354,7 +354,7 @@ function PlanActions({ plan: p }: { plan: Plan }) {
         rel="noreferrer"
         className={clsx(
           "inline-flex items-center justify-center gap-2 rounded-full px-5 py-3 text-sm font-semibold transition",
-          p.popular ? "btn-clay bg-lilac text-ink" : "border border-[#25D366]/40 bg-[#25D366]/15 text-[#5be38f] hover:bg-[#25D366]/25",
+          p.popular ? "btn-primary text-ink" : "border border-[#25D366]/40 bg-[#25D366]/15 text-[#5be38f] hover:bg-[#25D366]/25",
         )}
       >
         <SocialIcon icon="whatsapp" size={16} /> {p.cta}

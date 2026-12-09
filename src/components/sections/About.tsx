@@ -17,14 +17,13 @@ export default function About({ teaser = false }: { teaser?: boolean }) {
   return (
     <section id="about" className="px-4 py-16 sm:px-6 sm:py-24">
       <div className="mx-auto max-w-6xl">
-        <SectionHeading eyebrow="About me" title="Developer who ships, end to end." clip="brain" />
+        <SectionHeading eyebrow="About me" title="Developer who ships, end to end." />
 
         <div className="mt-10 grid gap-4 sm:mt-12 sm:gap-6 lg:grid-cols-[0.8fr_1.2fr]">
           <Reveal>
             <div className="clay relative h-full overflow-hidden rounded-[32px] p-6 sm:p-8">
-              <div aria-hidden className="absolute -right-10 -top-10 h-48 w-48 rounded-full bg-pink/20 blur-3xl" />
-              <div aria-hidden className="absolute -bottom-12 -left-8 h-48 w-48 rounded-full bg-lilac/25 blur-3xl" />
-              <div className="relative mx-auto aspect-square w-full max-w-[240px] rounded-[28px] bg-gradient-to-br from-lilac/60 via-pink/40 to-peach/50 p-1.5">
+              <div aria-hidden className="absolute -top-16 left-1/2 h-48 w-48 -translate-x-1/2 rounded-full bg-lilac/15 blur-3xl" />
+              <div className="relative mx-auto aspect-square w-full max-w-[240px] rounded-[28px] border border-white/10 bg-white/[0.03] p-1.5">
                 {profile.photo ? (
                   <Image
                     src={profile.photo}
@@ -38,8 +37,6 @@ export default function About({ teaser = false }: { teaser?: boolean }) {
                     <Clip3D name="dev" size={200} alt={profile.name} />
                   </div>
                 )}
-                <Clip3D name="coffee" size={64} className="absolute -bottom-4 -left-5 h-14 w-14" />
-                <Clip3D name="sparkles" size={52} className="absolute -right-4 -top-4 h-12 w-12" />
               </div>
               <div className="relative mt-6 text-center">
                 <p className="font-display text-2xl font-semibold">{profile.name}</p>

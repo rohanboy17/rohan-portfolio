@@ -13,14 +13,13 @@ export default function QuoteCta({
 }) {
   return (
     <div className="clay relative mt-16 overflow-hidden rounded-[32px] p-8 text-center sm:p-12">
-      <div aria-hidden className="absolute -left-16 -top-16 h-56 w-56 rounded-full bg-lilac/25 blur-3xl" />
-      <div aria-hidden className="absolute -bottom-20 -right-10 h-56 w-56 rounded-full bg-peach/20 blur-3xl" />
-      <h2 className="relative text-balance font-display text-3xl font-semibold tracking-tight sm:text-4xl">{title}</h2>
+      <div aria-hidden className="absolute -left-16 -top-16 h-56 w-56 rounded-full bg-lilac/15 blur-3xl" />
+      <h2 className="relative text-balance font-display text-3xl font-medium tracking-[-0.03em] sm:text-4xl">{title}</h2>
       <p className="relative mx-auto mt-3 max-w-lg text-pretty text-muted sm:text-lg">{body}</p>
       <div className="relative mt-7 flex flex-col items-center justify-center gap-3 sm:flex-row">
         <Link
           href="/contact"
-          className="btn-clay inline-flex items-center gap-2 rounded-full bg-lilac px-6 py-3.5 font-semibold text-ink"
+          className="btn-primary inline-flex items-center gap-2 rounded-full px-6 py-3.5 font-semibold text-ink"
         >
           Get a free quote <ArrowRight size={18} />
         </Link>

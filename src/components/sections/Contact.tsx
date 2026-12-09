@@ -1,5 +1,4 @@
 import { profile } from "@/content/profile";
-import Clip3D from "@/components/ui/Clip3D";
 import SocialIcon from "@/components/ui/SocialIcon";
 import SocialRow from "@/components/ui/SocialRow";
 import ContactForm from "@/components/site/ContactForm";
@@ -12,8 +11,7 @@ export default function Contact({ inPage = false }: { inPage?: boolean }) {
     <section id="contact" className={inPage ? "px-4 pb-16 pt-8 sm:px-6 sm:pb-24 sm:pt-12" : "px-4 py-16 sm:px-6 sm:py-24"}>
       <div className="mx-auto max-w-6xl">
         <div className="clay relative overflow-hidden rounded-[32px] p-5 sm:rounded-[40px] sm:p-10 lg:p-14">
-          <div aria-hidden className="absolute -left-20 -top-20 h-72 w-72 rounded-full bg-lilac/25 blur-3xl" />
-          <div aria-hidden className="absolute -bottom-24 right-0 h-72 w-72 rounded-full bg-peach/20 blur-3xl" />
+          <div aria-hidden className="absolute -left-20 -top-20 h-72 w-72 rounded-full bg-lilac/15 blur-3xl" />
 
           {/* grid-cols-1 + min-w-0 keep long content (email, buttons) from widening the column on phones */}
           <div className="relative grid grid-cols-1 gap-8 lg:grid-cols-2 lg:gap-10">
@@ -25,12 +23,8 @@ export default function Contact({ inPage = false }: { inPage?: boolean }) {
                   </h2>
                 ) : (
                   <>
-                    <div className="flex gap-2">
-                      <Clip3D name="mail" size={64} className="h-14 w-14 sm:h-16 sm:w-16" />
-                      <Clip3D name="party" size={56} tilt={10} className="h-12 w-12 sm:h-14 sm:w-14" />
-                    </div>
-                    <p className="mt-5 text-xs font-semibold uppercase tracking-[0.28em] text-lilac">Contact</p>
-                    <h2 className="mt-3 text-balance font-display text-3xl font-semibold tracking-tight sm:text-5xl">
+                    <p className="text-xs font-medium uppercase tracking-[0.24em] text-lilac/90">Contact</p>
+                    <h2 className="mt-3 text-balance font-display text-3xl font-medium tracking-[-0.025em] sm:text-5xl">
                       Let&apos;s build something <span className="text-gradient">great</span> together.
                     </h2>
                   </>

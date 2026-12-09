@@ -21,9 +21,9 @@ export default function FloatingContact() {
         <a
           href={profile.phoneHref}
           aria-label={`Call ${profile.firstName}: ${profile.phone}`}
-          className={`${pill} bg-lilac text-ink shadow-[0_14px_34px_-10px_rgb(196_181_253/0.55),inset_0_-4px_0_rgb(0_0_0/0.15),inset_0_2px_0_rgb(255_255_255/0.45)]`}
+          className={`${pill} clay solid-surface text-white`}
         >
-          <Phone size={22} strokeWidth={2.4} className="m-0.5" aria-hidden />
+          <Phone size={20} strokeWidth={2} className="m-0.5" aria-hidden />
           <span className={label}>Call {profile.phone}</span>
         </a>
       ) : null}
@@ -33,9 +33,8 @@ export default function FloatingContact() {
           target="_blank"
           rel="noreferrer"
           aria-label={`Chat with ${profile.firstName} on WhatsApp`}
-          className={`${pill} relative bg-[#25D366] text-white shadow-[0_14px_34px_-10px_rgb(37_211_102/0.7),inset_0_-4px_0_rgb(0_0_0/0.15),inset_0_2px_0_rgb(255_255_255/0.45)]`}
+          className={`${pill} relative bg-[#25D366] text-white shadow-[0_10px_24px_-12px_rgb(0_0_0/0.8),inset_0_1px_0_rgb(255_255_255/0.3)]`}
         >
-          <span aria-hidden className="absolute inset-0 -z-10 animate-ping rounded-full bg-[#25D366]/40 [animation-duration:2.4s] motion-reduce:hidden" />
           <BrandIcon slug="whatsapp" size={26} />
           <span className={label}>Chat on WhatsApp</span>
         </a>

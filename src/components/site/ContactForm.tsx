@@ -139,7 +139,7 @@ export default function ContactForm({ email }: { email: string }) {
         <button
           type="submit"
           disabled={state === "submitting"}
-          className="btn-clay inline-flex w-full items-center justify-center gap-2 rounded-full bg-lilac px-7 py-3.5 font-semibold text-ink disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto"
+          className="btn-primary inline-flex w-full items-center justify-center gap-2 rounded-full px-7 py-3.5 font-semibold text-ink disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto"
         >
           {state === "submitting" ? "Sending…" : "Send message"} <Send size={16} />
         </button>

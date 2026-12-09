@@ -45,10 +45,10 @@ export default function AboutPage() {
             <ArrowLeft size={16} /> Back to home
           </Link>
           <header className="mt-6 flex flex-col items-center gap-5 text-center sm:flex-row-reverse sm:items-end sm:justify-between sm:text-left">
-            <Clip3D name="dev" size={120} eager className="h-20 w-20 shrink-0 sm:h-28 sm:w-28" />
+            <Clip3D name="dev" size={120} className="h-14 w-14 sm:h-16 sm:w-16" />
             <div className="max-w-3xl">
               <p className="text-xs font-semibold uppercase tracking-[0.28em] text-lilac">About</p>
-              <h1 className="mt-3 text-balance font-display text-4xl font-semibold tracking-tight sm:text-6xl">
+              <h1 className="mt-3 text-balance font-display text-4xl font-medium tracking-[-0.03em] sm:text-6xl">
                 The developer who builds it, start to finish.
               </h1>
               <p className="mx-auto mt-4 max-w-xl text-pretty text-lg text-muted sm:mx-0">
@@ -59,7 +59,7 @@ export default function AboutPage() {
                 <Link
                   prefetch={false}
                   href="/contact"
-                  className="btn-clay inline-flex min-h-11 items-center gap-2 rounded-full bg-lilac px-6 py-3 font-semibold text-ink"
+                  className="btn-primary inline-flex min-h-11 items-center gap-2 rounded-full px-6 py-3 font-semibold text-ink"
                 >
                   Hire me for your project <ArrowRight size={18} />
                 </Link>

@@ -38,7 +38,7 @@ export default function BlogIndex() {
 
         <header className="mx-auto mt-8 max-w-2xl text-center sm:mx-0 sm:text-left">
           <p className="text-xs font-semibold uppercase tracking-[0.28em] text-lilac">Blog</p>
-          <h1 className="mt-3 text-balance font-display text-4xl font-semibold tracking-tight sm:text-6xl">Build stories.</h1>
+          <h1 className="mt-3 text-balance font-display text-4xl font-medium tracking-[-0.03em] sm:text-6xl">Build stories.</h1>
           <p className="mt-4 text-pretty text-lg text-muted">
             Real client projects, told plainly: what the business needed, how I built it and what it does now. Find a
             project like yours, see how it was solved, then get a fixed quote for your own.
@@ -67,7 +67,7 @@ export default function BlogIndex() {
             const poster = posterOf(a.project);
             return (
               <Item key={a.slug} className="h-full">
-                <Link prefetch={false} href={`/blog/${a.slug}`} className="clay group flex h-full items-center gap-3 overflow-hidden rounded-3xl p-3 transition hover:-translate-y-1 sm:flex-col sm:items-stretch sm:gap-0 sm:rounded-[28px]">
+                <Link prefetch={false} href={`/blog/${a.slug}`} className="clay group flex h-full items-center gap-3 overflow-hidden rounded-3xl p-3 transition hover:-translate-y-0.5 sm:flex-col sm:items-stretch sm:gap-0 sm:rounded-[28px]">
                   {poster ? (
                     <div className="relative aspect-square w-24 shrink-0 overflow-hidden rounded-2xl border border-line sm:aspect-[16/9] sm:w-auto sm:rounded-[22px]">
                       <Image src={poster} alt="" fill priority={i < 2 && g === groups[0]} sizes="(min-width: 640px) 560px, 96px" className="object-cover object-top transition duration-500 group-hover:scale-[1.02]" />

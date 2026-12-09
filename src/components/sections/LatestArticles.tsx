@@ -18,7 +18,6 @@ export default function LatestArticles() {
           eyebrow="From the blog"
           title="How real projects get built."
           description="Short build stories: the problem, the architecture and the trade-offs, from projects you can see live."
-          clip="bulb"
         />
         <Stagger className="swipe-md mt-10 grid gap-4 sm:mt-12 md:grid-cols-3">
           {latest.map((a) => {
@@ -28,7 +27,7 @@ export default function LatestArticles() {
                 <Link
                   prefetch={false}
                   href={`/blog/${a.slug}`}
-                  className="clay group flex h-full flex-col overflow-hidden rounded-[28px] p-3 transition hover:-translate-y-1"
+                  className="clay group flex h-full flex-col overflow-hidden rounded-[28px] p-3 transition hover:-translate-y-0.5"
                 >
                   {poster ? (
                     <div className="relative aspect-[16/9] overflow-hidden rounded-[20px] border border-line">

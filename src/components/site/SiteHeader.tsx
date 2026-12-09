@@ -81,7 +81,7 @@ export default function SiteHeader({
   return (
     <header className="fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-6">
       {/* Scroll progress: pure CSS scroll-driven animation, hidden where unsupported */}
-      <div aria-hidden className="scroll-progress fixed inset-x-0 top-0 h-[3px] bg-gradient-to-r from-lilac via-pink to-peach" />
+      <div aria-hidden className="scroll-progress fixed inset-x-0 top-0 h-[3px] bg-lilac/80" />
       <div
         className={clsx(
           "mx-auto flex h-14 max-w-6xl items-center justify-between rounded-full pl-4 pr-2 transition-[background-color,border-color,box-shadow] duration-300 sm:pl-5",
@@ -145,7 +145,7 @@ export default function SiteHeader({
           <SearchLauncher />
           <Link prefetch={false}
             href="/contact"
-            className="btn-clay hidden rounded-full bg-lilac px-5 py-2 text-sm font-semibold text-ink sm:inline-flex"
+            className="btn-primary hidden rounded-full px-5 py-2 text-sm font-semibold text-ink sm:inline-flex"
           >
             Get a quote
           </Link>
@@ -246,7 +246,7 @@ export default function SiteHeader({
             href="/contact"
             onClick={closeAll}
             tabIndex={open ? 0 : -1}
-            className="btn-clay flex justify-center rounded-full bg-lilac px-6 py-4 font-semibold text-ink"
+            className="btn-primary flex justify-center rounded-full px-6 py-4 font-semibold text-ink"
           >
             Get a quote
           </Link>

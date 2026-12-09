@@ -36,10 +36,10 @@ export default function ServicesPage() {
 
         {/* Centered on mobile (clip above title), left-aligned from sm up — matches the homepage sections */}
         <header className="mt-8 flex flex-col items-center gap-5 text-center sm:flex-row-reverse sm:items-end sm:justify-between sm:text-left">
-          <Clip3D name="briefcase" size={120} eager className="h-20 w-20 shrink-0 sm:h-28 sm:w-28" />
+          <Clip3D name="briefcase" size={120} className="h-14 w-14 sm:h-16 sm:w-16" />
           <div className="max-w-3xl">
             <p className="text-xs font-semibold uppercase tracking-[0.28em] text-lilac">Services</p>
-            <h1 className="mt-3 text-balance font-display text-4xl font-semibold tracking-tight sm:text-6xl">
+            <h1 className="mt-3 text-balance font-display text-4xl font-medium tracking-[-0.03em] sm:text-6xl">
               Web &amp; mobile app development services
             </h1>
             <p className="mx-auto mt-4 max-w-xl text-pretty text-lg text-muted sm:mx-0">
@@ -56,10 +56,9 @@ export default function ServicesPage() {
               <Item key={s.slug} className="h-full">
                 <Link prefetch={false}
                   href={`/services/${s.slug}`}
-                  className="clay group relative flex h-full flex-col overflow-hidden rounded-[28px] p-6 transition hover:-translate-y-1"
+                  className="clay group relative flex h-full flex-col overflow-hidden rounded-[28px] p-6 transition hover:-translate-y-0.5"
                 >
-                  <div aria-hidden className={clsx("absolute -right-14 -top-14 h-40 w-40 rounded-full opacity-25 blur-3xl transition group-hover:opacity-50", a.bg)} />
-                  <Clip3D name={s.clip} size={60} className="relative h-12 w-12 transition duration-500 group-hover:-rotate-6 group-hover:scale-110" />
+                  <Clip3D name={s.clip} size={60} className="relative h-12 w-12 transition-colors duration-200 group-hover:border-lilac/40 group-hover:text-white" />
                   <h2 className="relative mt-4 font-display text-xl font-semibold">{s.title}</h2>
                   <p className="relative mt-2 text-pretty text-sm leading-relaxed text-muted">{s.tagline}</p>
                   <p className={clsx("relative mt-auto flex items-center gap-1.5 pt-5 text-sm font-semibold", a.text)}>
@@ -77,7 +76,7 @@ export default function ServicesPage() {
         </p>
 
         <section className="mt-20">
-          <SectionHeading eyebrow="Why work with me" title="One developer, start to finish." clip="star" />
+          <SectionHeading eyebrow="Why work with me" title="One developer, start to finish." />
           <Stagger className="swipe-sm mt-10 grid gap-3 sm:grid-cols-2 sm:gap-4">
             {whyHire.map((w) => (
               <Item key={w.title} className="h-full">
@@ -91,14 +90,14 @@ export default function ServicesPage() {
         </section>
 
         <section className="mt-20">
-          <SectionHeading eyebrow="How it works" title="From first call to launch." clip="target" />
+          <SectionHeading eyebrow="How it works" title="From first call to launch." />
           <div className="mt-10">
             <ProcessSteps />
           </div>
         </section>
 
         <section className="mt-20">
-          <SectionHeading eyebrow="FAQ" title="Questions clients ask." clip="bulb" />
+          <SectionHeading eyebrow="FAQ" title="Questions clients ask." />
           <div className="mt-10">
             <Faq items={generalFaqs} />
           </div>

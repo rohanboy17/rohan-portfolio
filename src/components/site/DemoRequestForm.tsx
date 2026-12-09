@@ -119,7 +119,7 @@ export default function DemoRequestForm({ business, email }: { business: string;
         <button
           type="submit"
           disabled={state === "submitting"}
-          className="btn-clay inline-flex items-center justify-center gap-2 rounded-full bg-lilac px-6 py-3 font-semibold text-ink disabled:opacity-60"
+          className="btn-primary inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-semibold text-ink disabled:opacity-60"
         >
           {state === "submitting" ? "Sending…" : "Send my demo request"} <Send size={16} />
         </button>

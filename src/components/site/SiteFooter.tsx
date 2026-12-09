@@ -2,7 +2,6 @@ import Link from "next/link";
 import { ArrowUp, ArrowUpRight, Download, MapPin } from "lucide-react";
 import { profile } from "@/content/profile";
 import SocialIcon from "@/components/ui/SocialIcon";
-import Clip3D from "@/components/ui/Clip3D";
 import Logo from "@/components/ui/Logo";
 import SocialRow from "@/components/ui/SocialRow";
 import { siteNav, type NavLink } from "@/lib/nav";
@@ -47,7 +46,7 @@ export default function SiteFooter() {
               </p>
             ) : null}
             <div className="mt-6 flex flex-wrap justify-center gap-2 sm:justify-start">
-              <Link prefetch={false} href="/contact" className="btn-clay inline-flex items-center gap-1.5 rounded-full bg-lilac px-5 py-2.5 text-sm font-semibold text-ink">
+              <Link prefetch={false} href="/contact" className="btn-primary inline-flex items-center gap-1.5 rounded-full px-5 py-2.5 text-sm font-semibold text-ink">
                 Get a quote <ArrowUpRight size={15} />
               </Link>
               {profile.resumeUrl ? (
@@ -112,20 +111,14 @@ export default function SiteFooter() {
             {profile.firstName.toUpperCase()}
           </p>
           <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-ink to-transparent" />
-          <Clip3D name="rocket" size={96} tilt={12} className="absolute right-[6%] top-0 h-14 w-14 sm:h-24 sm:w-24" />
-          <Clip3D name="sparkles" size={72} className="absolute left-[8%] top-1/4 h-10 w-10 sm:h-16 sm:w-16" />
         </div>
 
         <div className="relative flex flex-col items-center gap-4 border-t border-line pb-24 pt-6 text-center sm:pb-6 text-xs text-muted sm:flex-row sm:justify-between sm:text-left">
           <p>
-            © {year} {profile.name}. Built with Next.js & Three.js.
+            © {year} {profile.name}. Built with Next.js.
             <span className="block sm:inline">
               {" "}
-              3D art:{" "}
-              <a href="https://github.com/microsoft/fluentui-emoji" className="underline underline-offset-2 hover:text-white">
-                Fluent Emoji
-              </a>{" "}
-              · Icons:{" "}
+              Brand icons:{" "}
               <a href="https://simpleicons.org" className="underline underline-offset-2 hover:text-white">
                 Simple Icons
               </a>

@@ -89,7 +89,7 @@ export default async function ArticlePage({ params }: Params) {
 
         <header className="mt-8">
           <p className="text-xs font-semibold uppercase tracking-[0.24em] text-lilac">{a.tags.slice(0, 3).join(" · ")}</p>
-          <h1 className="mt-3 text-balance font-display text-3xl font-semibold leading-tight tracking-tight sm:text-5xl">{a.title}</h1>
+          <h1 className="mt-3 text-balance font-display text-3xl font-medium leading-tight tracking-[-0.03em] sm:text-5xl">{a.title}</h1>
           <p className="mt-4 text-sm text-muted">
             By{" "}
             <Link prefetch={false} href="/about" className="text-white/85 hover:underline">

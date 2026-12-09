@@ -93,7 +93,7 @@ export default async function ProjectPage({ params }: Params) {
 
         {/* Centered on mobile (clip above title), left-aligned from sm up — matches the homepage sections */}
         <header className="mt-8 flex flex-col items-center gap-6 text-center sm:flex-row-reverse sm:items-end sm:justify-between sm:text-left">
-          <Clip3D name={project.clip} size={120} eager className="h-20 w-20 shrink-0 sm:h-28 sm:w-28" />
+          <Clip3D name={project.clip} size={120} className="h-14 w-14 sm:h-16 sm:w-16" />
           <div>
             <p className={clsx("text-xs font-semibold uppercase tracking-[0.28em]", a.text)}>{project.category}</p>
             {/* Industry badge: links to the industry page when there is one */}
@@ -108,7 +108,7 @@ export default async function ProjectPage({ params }: Params) {
               {" · "}
               {sectorOf(project).title}
             </p>
-            <h1 className="mt-3 text-balance font-display text-4xl font-semibold tracking-tight sm:text-6xl">{project.title}</h1>
+            <h1 className="mt-3 text-balance font-display text-4xl font-medium tracking-[-0.03em] sm:text-6xl">{project.title}</h1>
             <p className="mx-auto mt-3 max-w-xl text-lg text-white/85 sm:mx-0 sm:max-w-2xl sm:text-xl">{project.tagline}</p>
           </div>
         </header>
@@ -119,7 +119,7 @@ export default async function ProjectPage({ params }: Params) {
               href={project.liveUrl}
               target="_blank"
               rel="noreferrer"
-              className="btn-clay inline-flex items-center gap-2 rounded-full bg-lilac px-5 py-2.5 font-semibold text-ink"
+              className="btn-primary inline-flex items-center gap-2 rounded-full px-5 py-2.5 font-semibold text-ink"
             >
               Visit live site <ExternalLink size={16} />
             </a>
@@ -225,7 +225,7 @@ export default async function ProjectPage({ params }: Params) {
             <p className="text-xs font-semibold uppercase tracking-[0.28em] text-muted">Next project</p>
             <p className="mt-2 font-display text-2xl font-semibold sm:text-3xl">{next.title}</p>
           </div>
-          <Clip3D name={next.clip} size={80} className="transition duration-500 group-hover:-rotate-6 group-hover:scale-110" />
+          <Clip3D name={next.clip} size={80} className="transition-colors duration-200 group-hover:border-lilac/40 group-hover:text-white" />
         </Link>
       </div>
     </article>

@@ -52,9 +52,9 @@ export default function ProjectMedia({ project, priority = false }: { project: M
       onPointerLeave={hoverable ? stop : undefined}
     >
       <div className="flex items-center gap-2 border-b border-line bg-white/[0.03] px-4 py-2.5">
-        <span className="h-2.5 w-2.5 rounded-full bg-pink/80" />
-        <span className="h-2.5 w-2.5 rounded-full bg-butter/80" />
-        <span className="h-2.5 w-2.5 rounded-full bg-mint/80" />
+        <span className="h-2.5 w-2.5 rounded-full bg-white/15" />
+        <span className="h-2.5 w-2.5 rounded-full bg-white/15" />
+        <span className="h-2.5 w-2.5 rounded-full bg-white/15" />
         <span className="ml-3 truncate rounded-full bg-white/5 px-3 py-0.5 text-xs text-muted">{host}</span>
       </div>
       <div className="relative aspect-[16/10] overflow-hidden">
