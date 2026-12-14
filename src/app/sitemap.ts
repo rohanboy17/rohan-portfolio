@@ -6,7 +6,7 @@ import { articles } from "@/content/articles";
  * The date the site's content last changed. Bump it whenever pages change, so `lastmod` stays
  * honest: Google ignores lastmod values that change on every build.
  */
-const CONTENT_UPDATED = new Date("2026-12-08");
+const CONTENT_UPDATED = new Date("2026-12-09");
 
 /** Newest date of the build stories about a project, else the site date. */
 function projectUpdated(slug: string): Date {
