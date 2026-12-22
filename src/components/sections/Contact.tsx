@@ -25,12 +25,12 @@ export default function Contact({ inPage = false }: { inPage?: boolean }) {
                   <>
                     <p className="text-xs font-medium uppercase tracking-[0.24em] text-lilac/90">Contact</p>
                     <h2 className="mt-3 text-balance font-display text-3xl font-medium tracking-[-0.025em] sm:text-5xl">
-                      Let&apos;s build something <span className="text-gradient">great</span> together.
+                      Tell me what you need. <span className="text-gradient">I&apos;ll reply within 24 hours.</span>
                     </h2>
                   </>
                 )}
                 <p className="mt-4 max-w-md text-pretty text-muted sm:text-lg">
-                  Need a website, online store or mobile app? Tell me about it and get a free quote. I usually reply within a day. Hiring for a full-time role? I&apos;d love to hear from you too.
+                  Reply to my email, send a WhatsApp or use the form. Ask for a free mockup of your homepage or store, or send one small task to start with.
                 </p>
                 <div className="mt-7 w-full max-w-md">
                   <CopyEmail email={profile.email} />

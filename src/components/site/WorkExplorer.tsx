@@ -307,7 +307,7 @@ function ChipRow({
             aria-pressed={value === o.value}
             onClick={() => onChange(value === o.value ? "" : o.value)}
             className={chip(value === o.value, o.count === 0)}
-            title={o.count === 0 ? "No project yet — get a free demo" : undefined}
+            title={o.count === 0 ? "No project yet — get a free mockup" : undefined}
           >
             {o.label} <span className="text-xs opacity-70">{o.count}</span>
           </button>

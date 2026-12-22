@@ -8,7 +8,7 @@ import { Reveal } from "@/components/site/MotionPrimitives";
 
 const VALUES = [
   { clip: "bolt", title: "Fast by default", body: "Performance budgets, lean bundles, great Core Web Vitals." },
-  { clip: "target", title: "Product-minded", body: "I build for the business goal, not just the ticket." },
+  { clip: "target", title: "Stays responsible", body: "Updates, fixes and the next improvement after launch. No hand-off." },
   { clip: "shield", title: "Built to last", body: "Typed end-to-end, validated inputs, clean data models." },
 ] as const;
 
@@ -17,7 +17,7 @@ export default function About({ teaser = false }: { teaser?: boolean }) {
   return (
     <section id="about" className="px-4 py-16 sm:px-6 sm:py-24">
       <div className="mx-auto max-w-6xl">
-        <SectionHeading eyebrow="About me" title="Developer who ships, end to end." />
+        <SectionHeading eyebrow="About me" title="A partner who stays after launch." />
 
         <div className="mt-10 grid gap-4 sm:mt-12 sm:gap-6 lg:grid-cols-[0.8fr_1.2fr]">
           <Reveal>

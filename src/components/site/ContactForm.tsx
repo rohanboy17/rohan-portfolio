@@ -7,11 +7,14 @@ type FormState = "idle" | "submitting" | "success" | "error";
 
 const REASONS = [
   "Website",
-  "Mobile app",
   "Online store / e-commerce",
+  "Free mockup",
+  "Agency: white-label work",
   "Web app / SaaS",
+  "Mobile app",
   "WordPress",
-  "Full-time role",
+  "SEO",
+  "Automation / AI",
   "Something else",
 ];
 

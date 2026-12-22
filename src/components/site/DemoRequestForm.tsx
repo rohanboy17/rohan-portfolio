@@ -54,7 +54,7 @@ export default function DemoRequestForm({ business, email }: { business: string;
   if (state === "success") {
     return (
       <p role="status" className="mt-6 rounded-2xl border border-mint/30 bg-mint/10 px-4 py-3 text-mint">
-        Thanks! Your request is in. I&apos;ll send your free {business} demo as promised.
+        Thanks! Your request is in. I&apos;ll send your free {business} mockup as promised.
       </p>
     );
   }
@@ -122,7 +122,7 @@ export default function DemoRequestForm({ business, email }: { business: string;
           disabled={state === "submitting"}
           className="btn-primary inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-semibold text-ink disabled:opacity-60"
         >
-          {state === "submitting" ? "Sending…" : "Send my demo request"} <Send size={16} />
+          {state === "submitting" ? "Sending…" : "Send my mockup request"} <Send size={16} />
         </button>
         {error ? (
           <p role="alert" className="text-sm text-pink">

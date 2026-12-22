@@ -41,7 +41,7 @@ export default function DemoRequest({
       <div aria-hidden className="absolute -right-16 -top-16 h-48 w-48 rounded-full bg-lilac/25 blur-3xl" />
       <div className="relative">
         <p className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.24em] text-lilac">
-          <Sparkles size={14} /> Free demo
+          <Sparkles size={14} /> Free mockup
         </p>
         <h2 id="demo-title" className="mt-3 text-balance font-display text-2xl font-semibold sm:text-3xl">
           {fill(offer.title)}
@@ -56,7 +56,7 @@ export default function DemoRequest({
               onClick={() => setOpen(true)}
               className="btn-primary inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-semibold text-ink"
             >
-              Request free demo
+              Request free mockup
             </button>
             <a
               href={whatsapp}

@@ -26,30 +26,30 @@ export default function Hero() {
             </p>
           ) : null}
 
-          <h1 className="mt-6 font-display text-[2.6rem] font-medium leading-[1.04] tracking-[-0.03em] sm:text-6xl lg:text-7xl">
+          <h1 className="mt-6 font-display text-[2.6rem] font-medium leading-[1.04] tracking-[-0.03em] sm:text-6xl lg:text-[3.9rem]">
             <span className="block">Hi, I&apos;m {profile.firstName}.</span>
-            <span className="text-gradient mt-1 block">Freelance {profile.heroTitle}</span>
+            <span className="text-gradient mt-1 block">Your development partner.</span>
           </h1>
 
           <p className="mt-5 max-w-xl text-balance text-lg leading-relaxed text-white/85 sm:text-xl">{profile.headline}</p>
           <p className="mt-3 max-w-xl text-pretty leading-relaxed text-muted">{profile.intro}</p>
 
-          {/* Sales first: the quote is the main action; the resume lives on /about. */}
+          {/* Sales first: the two offers from my outreach. The resume lives on /about. */}
           <div className="mt-8 grid w-full max-w-sm grid-cols-2 gap-3 sm:flex sm:w-auto sm:max-w-none">
             <Link
               prefetch={false}
               href="/contact"
               className="btn-primary inline-flex min-h-12 items-center justify-center gap-2 whitespace-nowrap rounded-full px-5 py-3.5 font-semibold text-ink sm:px-6"
             >
-              <span className="sm:hidden">Free quote</span>
-              <span className="hidden sm:inline">Get a free quote</span>
+              <span className="sm:hidden">Free mockup</span>
+              <span className="hidden sm:inline">Get a free mockup</span>
               <ArrowRight size={18} />
             </Link>
             <Link
-              href="/#projects"
+              href="/#agencies"
               className="clay inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-5 py-3.5 font-semibold transition hover:bg-white/10 sm:px-6"
             >
-              View work
+              For agencies
             </Link>
           </div>
 

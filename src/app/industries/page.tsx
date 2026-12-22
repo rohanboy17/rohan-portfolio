@@ -71,7 +71,7 @@ export default function IndustriesHub() {
 
         <DemoRequest
           business="business"
-          offer={{ ...profile.demoOffer, title: "Don't see your industry? Get a free homepage demo in 3–4 hours" }}
+          offer={{ ...profile.demoOffer, title: "Don't see your industry? Get a free mockup in 3–4 working hours" }}
           whatsappNumber={whatsappNumber}
           email={profile.email}
           className="mt-16"

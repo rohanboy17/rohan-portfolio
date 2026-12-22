@@ -6,7 +6,7 @@ import { getStats, profile } from "@/content/profile";
 
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
-export const alt = `${profile.name} — Freelance ${profile.heroTitle}`;
+export const alt = `${profile.name} — ${profile.heroTitle}`;
 
 async function dataUri(path: string, type: string) {
   const data = await readFile(join(process.cwd(), "public", path));
@@ -81,7 +81,7 @@ export default async function OpenGraphImage() {
           </div>
 
           <div style={{ display: "flex", flexDirection: "column" }}>
-            <div style={{ fontSize: 64, fontWeight: 600, letterSpacing: -2, lineHeight: 1.05 }}>Freelance Web &amp;</div>
+            <div style={{ fontSize: 64, fontWeight: 600, letterSpacing: -2, lineHeight: 1.05 }}>Web &amp; App</div>
             <div
               style={{
                 fontSize: 64,
@@ -93,7 +93,7 @@ export default async function OpenGraphImage() {
                 color: "transparent",
               }}
             >
-              App Developer
+              Development Partner
             </div>
             <div style={{ marginTop: 22, fontSize: 26, lineHeight: 1.4, color: "rgba(244,244,251,0.72)", maxWidth: 520 }}>
               {profile.headline}

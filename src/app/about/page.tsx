@@ -14,8 +14,8 @@ import { shareMetadata } from "@/lib/seo";
 // Re-render at most once a day so the GitHub activity stays current.
 export const revalidate = 86400;
 
-const title = `About ${profile.name}: Freelance Web & App Developer`;
-const description = `Hire ${profile.name}, a full-stack developer with ${projectsShipped} sites and apps shipped for clients in the US, UK, Germany and beyond. Skills, experience and live GitHub.`;
+const title = `About ${profile.name}: Web & App Development Partner`;
+const description = `${profile.name}, a development partner in Kolkata, India, with ${projectsShipped} sites and apps shipped for clients in the US, UK, Germany and beyond. How I work, skills and experience.`;
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -49,11 +49,12 @@ export default function AboutPage() {
             <div className="max-w-3xl">
               <p className="text-xs font-semibold uppercase tracking-[0.28em] text-lilac">About</p>
               <h1 className="mt-3 text-balance font-display text-4xl font-medium tracking-[-0.03em] sm:text-6xl">
-                The developer who builds it, start to finish.
+                A development partner who stays responsible.
               </h1>
               <p className="mx-auto mt-4 max-w-xl text-pretty text-lg text-muted sm:mx-0">
-                I&apos;m {profile.name}, a freelance full-stack developer in {profile.location}. You talk to me from the first
-                call to launch, with no account managers and no hand-offs.
+                I&apos;m {profile.name}, a full-stack developer in {profile.location}. Agencies use me as an extra developer
+                under their brand, and businesses use me as their go-to person for their website, store or app. You talk to
+                me from the first message to long after launch.
               </p>
               <div className="mt-6 flex flex-col items-center gap-3 sm:flex-row">
                 <Link
@@ -61,7 +62,7 @@ export default function AboutPage() {
                   href="/contact"
                   className="btn-primary inline-flex min-h-11 items-center gap-2 rounded-full px-6 py-3 font-semibold text-ink"
                 >
-                  Hire me for your project <ArrowRight size={18} />
+                  Start with a small task or free mockup <ArrowRight size={18} />
                 </Link>
                 {profile.resumeUrl ? (
                   <a

@@ -80,8 +80,8 @@ export const profile = {
   firstName: "Rohan",
   role: "Full-Stack Developer",
   /** Big gradient line in the hero heading — phrased the way clients search. */
-  heroTitle: "Web & App Developer",
-  location: "West Bengal, India",
+  heroTitle: "Web & App Development Partner",
+  location: "Kolkata, India",
   timezone: "IST (UTC+05:30)",
   openToWork: true,
   /** Shown in the hero and footer badges while `openToWork` is true. */
@@ -108,10 +108,10 @@ export const profile = {
   ],
   /** Offer shown when a search finds no project for a visitor's industry. `{business}` is replaced with their search, e.g. "hotel". */
   demoOffer: {
-    title: "Get a free {business} homepage demo in 3–4 hours",
-    body: "Tell me about your business and I'll design a homepage demo for you, free and with no obligation, so you can see it before you decide.",
+    title: "Get a free {business} mockup in 3–4 working hours",
+    body: "Tell me about your business and I'll design a mockup of your homepage or online store, using your own products or content. Free, with no obligation, so you can see it before you decide.",
     smallPrint: "Mon–Sat, 10 AM–8 PM IST (04:30–14:30 UTC) · no obligation",
-    whatsapp: "Hi Rohan, I'd like a free {business} website demo.",
+    whatsapp: "Hi Rohan, I'd like a free {business} mockup.",
   },
   email: "rohanmondalpc@gmail.com",
   phone: "+91 96744 78909",
@@ -125,17 +125,20 @@ export const profile = {
   photo: "/3d/me.png",
   spokenLanguages: ["English", "Hindi", "Bengali"],
 
-  headline: "I design and build websites and mobile apps that win you customers.",
+  headline: "Websites, online stores, apps, software, SEO and automation. One partner who takes the work off your plate and stays responsible for it.",
   intro:
-    "Freelance full-stack developer in Kolkata, India, working with businesses worldwide — fast business websites, online stores, custom web apps and Android/iOS apps, taken from idea to launch.",
+    "Based in Kolkata, India. I work with agencies under their brand and with businesses directly, per project (fixed price) or weekly (stop any week).",
 
   /** Search-engine title and description for the homepage. */
   seo: {
-    title: "Freelance Web Developer in India (Kolkata) | Rohan Mondal",
+    title: "Web & App Development Partner in Kolkata | Rohan Mondal",
     description:
-      "Freelance web developer in Kolkata, India: business websites, Shopify & WooCommerce stores, web apps and Android/iOS apps for clients worldwide. Free demo.",
+      "Development partner in Kolkata, India for agencies and businesses: websites, online stores, apps, software, SEO and automation. Per project or weekly.",
     keywords: [
-      "freelance web developer",
+      "web development partner",
+      "white label web development",
+      "white label developer for agencies",
+      "outsource web development India",
       "hire web developer",
       "website development services",
       "mobile app developer",
@@ -147,7 +150,9 @@ export const profile = {
       "web developer India",
       "web developer Kolkata",
       "website designer Kolkata",
-      "freelance web developer India",
+      "online store development",
+      "SEO services India",
+      "business automation",
       "Shopify developer India",
       "WooCommerce developer",
       "website development cost India",
@@ -158,9 +163,9 @@ export const profile = {
   },
 
   about: [
-    "I'm a Computer Science graduate (B.Sc, 2023) and GATE 2023 CS qualifier from West Bengal, India. Since then I've shipped {projectsShipped} production websites and web apps for startups, B2B brands and e-commerce businesses.",
-    "I work end-to-end: Next.js and React on the front, Node, Prisma and PostgreSQL on the back, and Vercel, Docker and CI to ship it. I care about speed, accessibility and the small details that make software feel premium.",
-    "I work directly with founders and businesses in the US, the UK, Germany, Canada, the UAE, the rest of Europe, Africa, Asia and India — one developer from first call to launch, no agency hand-offs. I'm also open to full-time roles on product teams.",
+    "I'm a Computer Science graduate (B.Sc, 2023) and GATE 2023 CS qualifier based in Kolkata, India. Since then I've shipped {projectsShipped} production websites, online stores and apps for startups, B2B brands, agencies and online sellers.",
+    "I work as a development partner, not a one-off hire. I take a problem off your plate, build the solution and stay responsible for it after launch: updates, fixes and the next improvement. Websites, stores, web apps, mobile apps, SEO and automation all come from the same person, so nothing gets lost between people.",
+    "Agencies use me as an extra developer under their brand. Businesses use me as their go-to person for their website, store or app. Either way, you choose per project (a fixed price agreed upfront) or weekly (stop any week, no contract). I work with clients in the US, the UK, Germany, Canada, the UAE, the rest of Europe, Asia and India, in English, Hindi and Bengali.",
   ],
 
   /** `primary` ones also appear in the hero; every account appears in Contact and the footer. */
@@ -1675,13 +1680,13 @@ export const profile = {
 
   experience: [
     {
-      title: "Freelance Full-Stack Developer",
+      title: "Full-Stack Developer & Development Partner",
       org: "Self-employed",
       period: "2023 — Present",
       location: "Remote · India",
       clip: "rocket",
       points: [
-        "Shipped {projectsShipped} websites, storefronts and web apps for startups, B2B manufacturers and e-commerce brands.",
+        "Shipped {projectsShipped} websites, storefronts and web apps for startups, B2B manufacturers, agencies and e-commerce brands, per project or weekly.",
         "Built payment flows with Razorpay, role-based auth, and PostgreSQL/Prisma data models.",
         "Delivered on Next.js, React, Shopify and WooCommerce, deployed on Vercel with CI.",
       ],
@@ -2237,9 +2242,9 @@ export const services: Service[] = [
     slug: "website-development",
     title: "Website Development",
     heading: "Website design & development for businesses",
-    metaTitle: "Website Design & Development Services in India — Freelance",
+    metaTitle: "Website Design & Development Services in India",
     metaDescription:
-      "Website design and development services from a freelance developer in India: fast, SEO-ready business sites for companies worldwide. Free homepage demo.",
+      "Website design and development from a development partner in India: fast, SEO-ready business sites, per project or weekly. Free homepage mockup.",
     tagline: "Fast, premium websites that turn visitors into enquiries.",
     clip: "globe",
     accent: "peach",
@@ -2267,11 +2272,11 @@ export const services: Service[] = [
     faqs: [
       {
         q: "How long does a business website take?",
-        a: "A Launch site (up to 5 pages) is live in 2–3 days and a Business site (up to 15 pages) in 4–5 days, after you approve the free homepage demo. Larger custom builds take 2–4 weeks.",
+        a: "A Launch site (up to 5 pages) is live in 2–3 days and a Business site (up to 15 pages) in 4–5 days, after you approve the free homepage mockup. Larger custom builds take 2–4 weeks.",
       },
       {
         q: "How much does a website cost?",
-        a: "Every website gets a fixed, one-time quote, sent within 24 hours of you telling me about your pages, features and deadline. It includes a free domain and hosting for the first year, and you see a free homepage demo before you pay anything.",
+        a: "Every website gets a fixed, one-time quote, sent within 24 hours of you telling me about your pages, features and deadline. It includes a free domain and hosting for the first year, and you see a free homepage mockup before you pay anything.",
       },
       {
         q: "Will my website show up on Google?",
@@ -2288,72 +2293,19 @@ export const services: Service[] = [
     ],
   },
   {
-    slug: "mobile-app-development",
-    title: "Mobile App Development",
-    heading: "Mobile app development for Android & iOS",
-    metaTitle: "Hire a Mobile App Developer in India — Android & iOS Apps",
-    metaDescription:
-      "Hire a freelance mobile app developer for Android and iOS: cross-platform React Native apps with backends, push notifications and admin panels. Free quote.",
-    tagline: "Cross-platform apps with the backend and admin panel to run them.",
-    clip: "phone",
-    accent: "lilac",
-    intro: [
-      "I build mobile apps with React Native (Expo), so one codebase runs on both Android and iOS, which saves you time and budget compared with two separate native apps.",
-      "Because I'm a full-stack developer, you get the whole product: the app, the API and database behind it, and the web dashboard your team uses to manage it. I've shipped apps to Google Play, including a helpdesk app with push notifications and a VoIP testing suite that also runs as an Android app.",
-    ],
-    idealFor: [
-      "Startups launching an MVP on Android and iOS",
-      "Businesses turning an internal process into an app for staff",
-      "Companies that already have a website or web app and need a mobile version",
-      "Service businesses that need bookings, tickets or notifications",
-    ],
-    deliverables: [
-      { title: "Android & iOS app", body: "One React Native codebase, tested on real devices and published to the app stores." },
-      { title: "Backend & API", body: "Secure APIs, authentication, roles and a database designed for your data." },
-      { title: "Admin dashboard", body: "A web panel to manage users, content, orders or tickets." },
-      { title: "Push notifications", body: "Timely alerts that bring users back into the app." },
-      { title: "Web-to-app", body: "Turn an existing web app into an installable Android/iOS app with Capacitor." },
-      { title: "Store release", body: "Google Play and App Store listings, builds and updates handled for you." },
-    ],
-    stack: ["React Native", "Expo", "TypeScript", "Capacitor", "Node.js", "PHP", "PostgreSQL", "MySQL"],
-    projects: ["organisedesk", "routequire", "freeearnhub", "game-arena"],
-    plans: ["app", "secure-starter", "secure-business", "secure-enterprise"],
-    faqs: [
-      {
-        q: "Do you build for both Android and iOS?",
-        a: "Yes. I use React Native with Expo, so one codebase produces both an Android and an iOS app. That usually costs far less than building two native apps.",
-      },
-      {
-        q: "Can you also build the backend and admin panel?",
-        a: "Yes, that's my strength as a full-stack developer. I build the API, database and web admin dashboard alongside the app, so everything works together.",
-      },
-      {
-        q: "Will you publish the app to Google Play and the App Store?",
-        a: "Yes. I prepare the store listings and builds and handle the submission process. The developer accounts stay in your name, so you own the app.",
-      },
-      {
-        q: "I already have a website. Can it become an app?",
-        a: "Often, yes. A web app can be wrapped as a native Android/iOS app with Capacitor, or I can build a dedicated React Native app that shares your existing backend.",
-      },
-      {
-        q: "How much does an app cost?",
-        a: "Apps are quoted after a free scoping call, where we agree the screens, features, backend and admin panel. You get a fixed price and timeline before any work starts, and you pay in parts as each milestone is delivered.",
-      },
-    ],
-  },
-  {
     slug: "ecommerce-development",
     title: "E-commerce Development",
     heading: "E-commerce website development: Shopify, WooCommerce & custom stores",
     metaTitle: "Shopify & WooCommerce Developer in India — Online Stores",
     metaDescription:
-      "Freelance Shopify and WooCommerce developer in India: online stores, custom Next.js marketplaces, payments, B2B checkout and redesigns. Get a free quote.",
-    tagline: "Online stores built to sell, on Shopify, WooCommerce or a custom stack.",
+      "Shopify, WooCommerce and custom online stores, built and then looked after: payments, notifications, stock and SEO. Free store mockup with your products.",
+    tagline: "Your online store, built and then looked after, on Shopify, WooCommerce or custom.",
     clip: "cart",
     accent: "mint",
     intro: [
       "I build online stores that are fast, easy to browse on a phone and simple to check out from, because every extra second and every extra step costs sales.",
       "I've built Shopify themes, WooCommerce stores with custom plugins for B2B checkout and freight estimates, and a full multi-vendor marketplace in Next.js with seller onboarding and admin operations, for sellers in India, the US and Europe.",
+      "After launch I stay on as your go-to person: payments, WhatsApp and email notifications, stock, updates and getting found on Google. Not sure yet? I'll make a free mockup of your store with your own products in 3–4 working hours.",
     ],
     idealFor: [
       "Brands launching their first online store",
@@ -2396,12 +2348,58 @@ export const services: Service[] = [
     ],
   },
   {
+    slug: "wordpress-development",
+    title: "WordPress Development",
+    heading: "WordPress development: custom themes & plugins",
+    metaTitle: "WordPress Developer in India — Custom Themes & Plugins",
+    metaDescription:
+      "WordPress development in India: custom themes, plugins, WooCommerce, speed fixes and redesigns, per project or weekly. White-label work for agencies.",
+    tagline: "Custom themes and plugins your team can edit without breaking anything.",
+    clip: "tools",
+    accent: "butter",
+    intro: [
+      "WordPress is ideal when your team wants to publish and edit content without a developer. I build custom block themes and plugins instead of stacking page builders, so the site stays fast, secure and easy to edit.",
+      "I've built a full job-board plugin, a B2B commerce suite for WooCommerce, editable corporate themes and news sites.",
+    ],
+    idealFor: [
+      "Businesses that update their content often",
+      "Slow or broken WordPress sites that need fixing",
+      "Projects that need a custom feature no plugin offers",
+      "Publishers, job boards and membership sites",
+    ],
+    deliverables: [
+      { title: "Custom block themes", body: "Lightweight themes designed for your brand, editable in the block editor." },
+      { title: "Custom plugins", body: "Job boards, B2B checkout, booking and other features built to spec." },
+      { title: "WooCommerce", body: "Stores with custom product logic, shipping and checkout." },
+      { title: "Speed & security", body: "Fix slow pages, clean up plugins and harden the install." },
+      { title: "Redesigns & fixes", body: "Mobile fixes, redesigns and migrations without losing content." },
+      { title: "Training & handover", body: "A short walkthrough so your team can manage the site confidently." },
+    ],
+    stack: ["WordPress", "PHP", "WooCommerce", "Block themes", "Elementor", "MySQL"],
+    projects: ["cockroach-jobs", "book-spa", "pushkey", "euro-agro-fertilizers", "hype-associates", "xinke-tea"],
+    plans: ["business", "care", "fix-upgrade"],
+    faqs: [
+      {
+        q: "Can you fix or speed up my existing WordPress site?",
+        a: `Yes. I audit slow pages, remove heavy plugins, optimise images and caching, and fix mobile layout problems. One-off fixes on a site another developer built are billed by the hour, and I quote the hours before starting; sites I built are covered by free support, then Care.`,
+      },
+      {
+        q: "Do you use page builders?",
+        a: "Only when a client already relies on one, such as Elementor. For new builds I prefer custom block themes, which are faster and easier to maintain.",
+      },
+      {
+        q: "Can you build a custom plugin?",
+        a: "Yes. I've built custom plugins for job boards, B2B checkout, freight estimates and editable content blocks.",
+      },
+    ],
+  },
+  {
     slug: "web-app-development",
     title: "Web App & SaaS Development",
     heading: "Custom web app & SaaS development",
     metaTitle: "Custom Web App & SaaS Development — Hire a Next.js Developer",
     metaDescription:
-      "Custom web apps, SaaS platforms, dashboards and portals built end to end: auth, payments, APIs and databases. Hire a freelance full-stack developer.",
+      "Custom web apps, SaaS platforms, dashboards, portals and APIs built end to end by a development partner in India. Per project or weekly.",
     tagline: "Custom software for the work spreadsheets and off-the-shelf tools can't handle.",
     clip: "rocket",
     accent: "sky",
@@ -2450,76 +2448,215 @@ export const services: Service[] = [
     ],
   },
   {
-    slug: "wordpress-development",
-    title: "WordPress Development",
-    heading: "WordPress development: custom themes & plugins",
-    metaTitle: "Freelance WordPress Developer in India — Themes & Plugins",
+    slug: "mobile-app-development",
+    title: "Mobile App Development",
+    heading: "Mobile app development for Android & iOS",
+    metaTitle: "Hire a Mobile App Developer in India — Android & iOS Apps",
     metaDescription:
-      "Freelance WordPress developer in India for custom themes, plugins, WooCommerce, speed fixes and redesigns. Sites your team can edit safely. Free quote.",
-    tagline: "Custom themes and plugins your team can edit without breaking anything.",
-    clip: "tools",
-    accent: "butter",
+      "Android and iOS apps from a development partner in India: React Native apps with the backend, push notifications and admin panel. Per project or weekly.",
+    tagline: "Cross-platform apps with the backend and admin panel to run them.",
+    clip: "phone",
+    accent: "lilac",
     intro: [
-      "WordPress is ideal when your team wants to publish and edit content without a developer. I build custom block themes and plugins instead of stacking page builders, so the site stays fast, secure and easy to edit.",
-      "I've built a full job-board plugin, a B2B commerce suite for WooCommerce, editable corporate themes and news sites.",
+      "I build mobile apps with React Native (Expo), so one codebase runs on both Android and iOS, which saves you time and budget compared with two separate native apps.",
+      "Because I'm a full-stack developer, you get the whole product: the app, the API and database behind it, and the web dashboard your team uses to manage it. I've shipped apps to Google Play, including a helpdesk app with push notifications and a VoIP testing suite that also runs as an Android app.",
     ],
     idealFor: [
-      "Businesses that update their content often",
-      "Slow or broken WordPress sites that need fixing",
-      "Projects that need a custom feature no plugin offers",
-      "Publishers, job boards and membership sites",
+      "Startups launching an MVP on Android and iOS",
+      "Businesses turning an internal process into an app for staff",
+      "Companies that already have a website or web app and need a mobile version",
+      "Service businesses that need bookings, tickets or notifications",
     ],
     deliverables: [
-      { title: "Custom block themes", body: "Lightweight themes designed for your brand, editable in the block editor." },
-      { title: "Custom plugins", body: "Job boards, B2B checkout, booking and other features built to spec." },
-      { title: "WooCommerce", body: "Stores with custom product logic, shipping and checkout." },
-      { title: "Speed & security", body: "Fix slow pages, clean up plugins and harden the install." },
-      { title: "Redesigns & fixes", body: "Mobile fixes, redesigns and migrations without losing content." },
-      { title: "Training & handover", body: "A short walkthrough so your team can manage the site confidently." },
+      { title: "Android & iOS app", body: "One React Native codebase, tested on real devices and published to the app stores." },
+      { title: "Backend & API", body: "Secure APIs, authentication, roles and a database designed for your data." },
+      { title: "Admin dashboard", body: "A web panel to manage users, content, orders or tickets." },
+      { title: "Push notifications", body: "Timely alerts that bring users back into the app." },
+      { title: "Web-to-app", body: "Turn an existing web app into an installable Android/iOS app with Capacitor." },
+      { title: "Store release", body: "Google Play and App Store listings, builds and updates handled for you." },
     ],
-    stack: ["WordPress", "PHP", "WooCommerce", "Block themes", "Elementor", "MySQL"],
-    projects: ["cockroach-jobs", "book-spa", "pushkey", "euro-agro-fertilizers", "hype-associates", "xinke-tea"],
-    plans: ["business", "care", "fix-upgrade"],
+    stack: ["React Native", "Expo", "TypeScript", "Capacitor", "Node.js", "PHP", "PostgreSQL", "MySQL"],
+    projects: ["organisedesk", "routequire", "freeearnhub", "game-arena"],
+    plans: ["app", "secure-starter", "secure-business", "secure-enterprise"],
     faqs: [
       {
-        q: "Can you fix or speed up my existing WordPress site?",
-        a: `Yes. I audit slow pages, remove heavy plugins, optimise images and caching, and fix mobile layout problems. One-off fixes on a site another developer built are billed by the hour, and I quote the hours before starting; sites I built are covered by free support, then Care.`,
+        q: "Do you build for both Android and iOS?",
+        a: "Yes. I use React Native with Expo, so one codebase produces both an Android and an iOS app. That usually costs far less than building two native apps.",
       },
       {
-        q: "Do you use page builders?",
-        a: "Only when a client already relies on one, such as Elementor. For new builds I prefer custom block themes, which are faster and easier to maintain.",
+        q: "Can you also build the backend and admin panel?",
+        a: "Yes, that's my strength as a full-stack developer. I build the API, database and web admin dashboard alongside the app, so everything works together.",
       },
       {
-        q: "Can you build a custom plugin?",
-        a: "Yes. I've built custom plugins for job boards, B2B checkout, freight estimates and editable content blocks.",
+        q: "Will you publish the app to Google Play and the App Store?",
+        a: "Yes. I prepare the store listings and builds and handle the submission process. The developer accounts stay in your name, so you own the app.",
+      },
+      {
+        q: "I already have a website. Can it become an app?",
+        a: "Often, yes. A web app can be wrapped as a native Android/iOS app with Capacitor, or I can build a dedicated React Native app that shares your existing backend.",
+      },
+      {
+        q: "How much does an app cost?",
+        a: "Apps are quoted after a free scoping call, where we agree the screens, features, backend and admin panel. You get a fixed price and timeline before any work starts, and you pay in parts as each milestone is delivered.",
+      },
+    ],
+  },
+  {
+    slug: "seo-services",
+    title: "SEO",
+    heading: "SEO services: technical, on-page and local SEO",
+    metaTitle: "SEO Services in India: Technical, On-Page & Local SEO",
+    metaDescription:
+      "Technical, on-page and local SEO from a development partner in India: speed, Search Console, Google Business Profile and map listings. Per project or weekly.",
+    tagline: "Get found on Google: technical, on-page and local SEO.",
+    clip: "chart",
+    accent: "pink",
+    intro: [
+      "SEO works best when the person fixing it can also change the code. I fix what stops Google from crawling and ranking your pages, then keep the basics right every month.",
+      "I've fixed speed, security and accessibility problems on a business news site, audited 462 links on an online pharmacy's information pages and removed 72 dead ones, and I set up Search Console, Google Business Profile and map listings on the sites I build.",
+    ],
+    idealFor: [
+      "Sites that load slowly or don't show up on Google",
+      "Local businesses that want to appear on Google Maps",
+      "Agencies that need technical SEO done for their clients",
+      "Sites that lost traffic after a redesign or move",
+    ],
+    deliverables: [
+      { title: "Technical SEO", body: "Speed, Core Web Vitals, crawling and indexing fixes, sitemaps and structured data." },
+      { title: "On-page SEO", body: "Titles, descriptions, headings, internal links and broken links, page by page." },
+      { title: "Local SEO", body: "Google Business Profile, Bing Places and Apple Maps listings, kept up to date." },
+      { title: "Search Console", body: "Set up, pages submitted for indexing and errors fixed as Google reports them." },
+      { title: "Redesign protection", body: "Redirects and checks so a new site keeps the rankings the old one earned." },
+      { title: "Monthly check", body: "A short report on what changed, what I fixed and what to do next." },
+    ],
+    stack: ["Google Search Console", "Google Business Profile", "Bing Webmaster Tools", "PageSpeed Insights", "Schema.org", "IndexNow"],
+    projects: ["business-review-live", "mediplus-berlin", "toyco-india"],
+    plans: ["fix-upgrade", "care"],
+    faqs: [
+      {
+        q: "How long does SEO take to work?",
+        a: "Technical fixes count as soon as Google crawls your pages again, often within days or weeks. Ranking for competitive searches usually takes a few months. I won't promise a number one position, because nobody honest can.",
+      },
+      {
+        q: "Can you do SEO for our agency's clients?",
+        a: "Yes, under your brand. I can take on technical and on-page fixes per project, or ongoing SEO work weekly.",
+      },
+      {
+        q: "How is SEO priced?",
+        a: "Per project (a fixed price for a clear list of fixes) or weekly for ongoing work. You get the price before any work starts.",
+      },
+    ],
+  },
+  {
+    slug: "automation-ai-integrations",
+    title: "Automation & AI",
+    heading: "Business automation & AI integrations",
+    metaTitle: "Business Automation & AI Integration Services (n8n, APIs)",
+    metaDescription:
+      "Workflow automation, scripts and AI integrations that remove manual work: n8n, APIs, OpenAI and Google Sheets, from a development partner in India.",
+    tagline: "Workflows, scripts and AI that take repetitive work off your team.",
+    clip: "bolt",
+    accent: "butter",
+    intro: [
+      "If your team copies data between tools, sends the same messages by hand or builds the same report every week, that work can usually run by itself.",
+      "I've built an n8n workflow that finds Instagram influencers by hashtag, filters them and sorts them with OpenAI, and a Python service with a C++ plugin that brings live market data from a broker's API into AmiBroker.",
+    ],
+    idealFor: [
+      "Teams doing the same manual task every day or week",
+      "Businesses whose tools don't talk to each other",
+      "Agencies that need automations built for their clients",
+      "Businesses that want to use AI in a real process",
+    ],
+    deliverables: [
+      { title: "Workflow automation", body: "n8n workflows or custom code that move data between your apps on a schedule or trigger." },
+      { title: "Scripts & tools", body: "Python and Node.js scripts for imports, exports, reports and clean-ups." },
+      { title: "API integrations", body: "Connect your store, CRM, payments, sheets and other tools through their APIs and webhooks." },
+      { title: "AI integrations", body: "OpenAI for sorting, summarising, tagging and drafting, inside the tools you already use." },
+      { title: "Alerts", body: "WhatsApp or email messages when an order, lead or error needs attention." },
+      { title: "Handover", body: "Clear notes on how each automation works, so it doesn't depend on one person." },
+    ],
+    stack: ["n8n", "Python", "Node.js", "OpenAI", "Apify", "Google Sheets", "REST APIs", "Webhooks"],
+    projects: ["instagram-influencer-automation", "kotak-amibroker-bridge"],
+    plans: [],
+    faqs: [
+      {
+        q: "What can be automated?",
+        a: "Most work that follows the same steps every time: copying data between tools, sending order or lead notifications, building reports, tagging or sorting records, and moving files.",
+      },
+      {
+        q: "Do I need to buy new software?",
+        a: "Usually not. I connect the tools you already use. n8n can run on a small server in your own account, so you don't pay per task.",
+      },
+      {
+        q: "How is automation priced?",
+        a: "Per project (a fixed price for a clear workflow) or weekly when you have a list of things to automate. You get the price before any work starts.",
       },
     ],
   },
 ];
 
-/** How every project runs, shown on the services pages. */
+/** How every project runs, shown on the homepage, services and contact pages. */
 export const workProcess = [
-  { title: "Free discovery call", body: "We talk through your goals, audience and timeline. No cost, no obligation." },
-  { title: "Proposal & fixed quote", body: "You get a clear scope, timeline and price in writing before any work starts." },
-  { title: "Design", body: "I design the key screens and refine them with you until they're right." },
-  { title: "Build with live previews", body: "You follow progress on a live preview link, with regular updates." },
-  { title: "Launch", body: "Testing on real devices, analytics and a smooth go-live, with SEO setup and Google listings from the Business plan up." },
-  { title: "Support", body: "Free support after launch, from 30 days to 12 months depending on the plan, then optional Care or Suite Care." },
+  { title: "Tell me what you need", body: "Reply to my email, send a WhatsApp or use the form. I reply within 24 hours." },
+  { title: "Start small", body: "Get a free mockup of your homepage or store in 3–4 working hours, or give me one small paid task." },
+  { title: "Agree the price", body: "Per project (a fixed price) or weekly (stop any week). Agreed in writing before any work starts." },
+  { title: "I build it and stay on", body: "You follow progress on a live preview link. After launch I stay your go-to person for updates, fixes and growth." },
 ];
 
-/** Reasons to hire, shown on the services hub. */
+/** Reasons to work together, shown on the services hub. */
 export const whyHire = [
-  { title: "Work directly with the developer", body: "No account managers or hand-offs. You talk to the person building your product." },
-  { title: "Clients worldwide", body: "Projects delivered for businesses in the US, the UK, Germany, Canada, the UAE, the Netherlands, Morocco, China and India." },
-  { title: "Your time zone", body: "Based in India (IST), with overlap for UK/EU working hours and async updates for the US and Australia." },
+  { title: "One partner instead of several freelancers", body: "Websites, stores, apps, software, SEO and automation from one person who knows your whole setup." },
+  { title: "Works under your brand", body: "Agencies get white-label work: your brand, your client, and I stay in the background." },
+  { title: "Per project or weekly", body: "A fixed price agreed upfront, or weekly help you can stop any week. No contract." },
+  { title: "Stays after launch", body: "I stay responsible for what I build: updates, fixes and the next improvement." },
   { title: "You own everything", body: "Code, domains and hosting stay in your accounts. No lock-in." },
+  { title: "Your time zone", body: "Based in India (IST), with overlap for UK/EU working hours and async updates for the US and Australia." },
 ];
+
+/** The two offers my outreach makes: agencies (white-label) and product businesses (online store). */
+export const partnerOffers = [
+  {
+    id: "agencies",
+    eyebrow: "For agencies",
+    title: "An extra developer on your team, under your brand.",
+    body: "For software, IT, web, SEO and marketing agencies. I work on your client projects like a member of your team.",
+    points: [
+      "White-label: your brand, your client. I stay in the background.",
+      "One partner instead of several freelancers: web, apps, software, SEO and automation.",
+      "Pay per project (a fixed price agreed upfront) or weekly. Stop any week, no contract.",
+      "Start with one small paid task from your backlog, so you can judge my quality and speed.",
+    ],
+    cta: "Send me a small task",
+    whatsapp: "Hi Rohan, I run an agency and have a small task we could start with.",
+  },
+  {
+    id: "businesses",
+    eyebrow: "For businesses",
+    title: "Your online store, and someone to look after it.",
+    body: "For shops, makers and wholesalers that sell products but don't sell online yet.",
+    points: [
+      "I build your online store on Shopify, WooCommerce or a custom stack.",
+      "I stay on as your go-to person: payments, WhatsApp and email notifications, stock, updates and getting found on Google.",
+      "A free mockup of your store with your own products, in 3–4 working hours. No obligation.",
+      "The price is fixed and agreed before any work starts. Ongoing help can be weekly.",
+    ],
+    cta: "Get a free store mockup",
+    whatsapp: "Hi Rohan, I'd like a free mockup of my online store.",
+  },
+];
+
+/** "How we can work together", shown on the homepage and services hub. */
+export const workModels = [
+  { clip: "target", title: "Per project", body: "A fixed price, agreed upfront, for a clear scope. You pay in parts as the work is delivered." },
+  { clip: "coffee", title: "Weekly", body: "A set amount of my time each week for ongoing work. Stop any week, no contract." },
+  { clip: "sparkles", title: "Start small", body: "Not sure yet? Start with one small paid task, or a free mockup of your homepage or store in 3–4 working hours. Then decide." },
+] as const;
 
 /** General questions, shown on the services hub. */
 export const generalFaqs = [
   {
     q: "How much does a website or app cost?",
-    a: "Every project gets a fixed quote, sent within 24 hours of you telling me what you need. The price depends on the pages, features and integrations, and it's agreed before any work starts. You can pay in parts as the work is delivered, and websites come with a free homepage demo before you pay anything.",
+    a: "You choose per project or weekly. Per project, you get a fixed price within 24 hours of telling me what you need, agreed before any work starts and paid in parts as the work is delivered. Weekly, you get a set amount of my time each week and can stop any week, with no contract. You can also see a free mockup of your homepage or store first.",
   },
   {
     q: "Do you work with international clients?",
@@ -2527,15 +2664,19 @@ export const generalFaqs = [
   },
   {
     q: "How do payments work?",
-    a: "Launch and Business sites: 50% after you approve the free demo and 50% at launch. Online stores, apps and Web + App Suites: 30% to start, 40% after design approval and 30% at launch. I accept PayPal, Binance, bank transfer and UPI, so paying from anywhere in the world is easy.",
+    a: "Per project: websites are 50% after you approve the mockup and 50% at launch; online stores, apps and larger builds are 30% to start, 40% after design approval and 30% at launch. Weekly: paid at the start of each week. I accept PayPal, Binance, bank transfer and UPI, so paying from anywhere in the world is easy.",
   },
   {
     q: "Do you offer support after launch?",
     a: `Yes. Every plan includes free support after launch: ${plan("launch").freeSupport} for Launch, ${plan("business").freeSupport} for Business, ${plan("store").freeSupport} for Online Store and ${plan("app").freeSupport} for apps and web apps. After that, the optional Care plan covers updates, backups, monitoring, security scans, SEO, Google Business Profile, listings and social profile upkeep, and up to 3 hours of changes every month. The Web + App Suites include ${plan("secure-starter").freeSupport?.replace(" months", "")}–${plan("secure-enterprise").freeSupport} of free support, then optional Suite Care. Both are month to month, so you can stop any time.`
   },
   {
-    q: "Are you available for full-time roles too?",
-    a: "Yes. Alongside freelance projects, I'm open to full-time roles on product teams. Get in touch through the contact form.",
+    q: "Do you work with agencies under their brand?",
+    a: "Yes. I work white-label on your client projects, like a member of your team: your brand, your client, and I stay in the background. The easiest start is one small paid task from your backlog.",
+  },
+  {
+    q: "Can we start with something small?",
+    a: "Yes. Agencies can start with one small paid task. Businesses can ask for a free mockup of their homepage or online store, using their own products, in 3–4 working hours.",
   },
 ];
 

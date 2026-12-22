@@ -24,7 +24,7 @@ export function shareMetadata({
 }): Pick<Metadata, "openGraph" | "twitter"> {
   const images = image
     ? [{ url: image, width: 1280, height: 800, alt: imageAlt ?? title }]
-    : [{ url: "/opengraph-image", width: 1200, height: 630, alt: `${profile.name} — Freelance ${profile.heroTitle}` }];
+    : [{ url: "/opengraph-image", width: 1200, height: 630, alt: `${profile.name} — ${profile.heroTitle}` }];
   return {
     openGraph: { title, description, url: path, siteName: profile.name, type: "website", locale: "en_US", images },
     twitter: { card: "summary_large_image", title, description, creator: "@rohan_boy_17", images: images.map((i) => i.url) },

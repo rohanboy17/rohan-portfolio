@@ -101,10 +101,10 @@ export async function POST(req: Request) {
   }
 
   const subject = isDemo
-    ? `Free demo request: ${industry} ${(body.reason || "website").toLowerCase()} — ${name}`
+    ? `Free mockup request: ${industry} ${(body.reason || "website").toLowerCase()} — ${name}`
     : `Portfolio: ${body.reason || "New message"} from ${name}`;
   const text = [
-    isDemo ? "FREE DEMO REQUEST (promised within 3–4 working hours)" : "",
+    isDemo ? "FREE MOCKUP REQUEST (promised within 3–4 working hours)" : "",
     `Name: ${name}`,
     `Email: ${email}`,
     body.phone ? `WhatsApp / phone: ${body.phone}` : "",

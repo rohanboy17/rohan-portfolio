@@ -98,7 +98,7 @@ export default async function IndustryPage({ params }: Params) {
                   s.count ? clsx(a.border, a.soft, "text-white/90 hover:text-white") : "border-line bg-white/5 text-muted hover:text-white",
                 )}
               >
-                {s.title} <span className="text-xs opacity-70">{s.count || "· free demo"}</span>
+                {s.title} <span className="text-xs opacity-70">{s.count || "· free mockup"}</span>
               </Link>
             ))}
           </nav>

@@ -51,7 +51,7 @@ export default function WorkHub() {
             {total} projects. Find yours.
           </h1>
           <p className="mt-4 text-pretty text-lg text-muted">
-            Search by your industry or what you need. No match yet? I&apos;ll build you a free demo.
+            Search by your industry or what you need. No match yet? I&apos;ll make you a free mockup.
           </p>
         </header>
 

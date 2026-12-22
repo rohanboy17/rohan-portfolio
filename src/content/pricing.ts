@@ -92,8 +92,8 @@ export const plans: Plan[] = [
       "2 rounds of changes",
     ],
     instead: { when: "Need Google SEO and listings, more pages or to edit the site yourself?", slug: "business" },
-    cta: "Get my free demo",
-    whatsapp: "Hi Rohan, I'm interested in the Launch website plan. Can I get the free homepage demo?",
+    cta: "Get my free mockup",
+    whatsapp: "Hi Rohan, I'm interested in the Launch website plan. Can I get the free homepage mockup?",
   },
   {
     slug: "business",
@@ -120,8 +120,8 @@ export const plans: Plan[] = [
       "3 rounds of changes",
     ],
     instead: { when: "Want customers to pay and order on the site?", slug: "store" },
-    cta: "Get my free demo",
-    whatsapp: "Hi Rohan, I'm interested in the Business website plan. Can I get the free homepage demo?",
+    cta: "Get my free mockup",
+    whatsapp: "Hi Rohan, I'm interested in the Business website plan. Can I get the free homepage mockup?",
   },
   {
     slug: "store",
@@ -150,7 +150,7 @@ export const plans: Plan[] = [
     ],
     note: "Shopify plan, hosting and payment-gateway fees are paid to those providers directly, in your name.",
     instead: { when: "Need bookings, customer accounts or a mobile app?", slug: "app" },
-    cta: "Get my free demo",
+    cta: "Get my free mockup",
     whatsapp: "Hi Rohan, I'm interested in the Online Store plan. Can we talk about my store?",
   },
   {
@@ -411,8 +411,8 @@ export const planGuide: { business: string; plan: string; why: string }[] = [
 /** Promises that apply to every plan. */
 export const everyPlan = [
   {
-    title: "Free demo first",
-    body: "See your homepage designed in 3–4 hours before you pay anything. Apps and suites start with a free scoping call and a fixed quote.",
+    title: "Free mockup first",
+    body: "See your homepage or store designed in 3–4 working hours before you pay anything. Apps and suites start with a free scoping call and a fixed quote.",
   },
   {
     title: "Pay in parts",
@@ -432,7 +432,7 @@ export const comparison: { label: string; them: string; me?: string; plan?: stri
   { label: "App MVP", them: "$15k–40k from a freelancer; $40k–100k from an agency", plan: "app", prefix: "From " },
   { label: "Web app + iOS + Android", them: "$30k–70k cross-platform; outside security test extra", plan: "secure-starter", prefix: "From " },
   { label: "Delivery", them: "Weeks to months", me: "Websites in days" },
-  { label: "See it before you pay", them: "Rarely", me: "Free homepage demo in 3–4 hours" },
+  { label: "See it before you pay", them: "Rarely", me: "Free mockup in 3–4 working hours" },
   { label: "Design", them: "Often a premium theme", me: "Custom-designed and hand-coded" },
   { label: "Monthly care", them: "$50–150/month for WordPress care", plan: "care", suffix: " a month, including 3 hours of changes" },
   { label: "Fixing someone else's site", them: "$14–45/hr on Upwork, $80–120/hr on Codeable", plan: "fix-upgrade", suffix: " an hour" },

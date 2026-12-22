@@ -16,9 +16,9 @@ import { shareMetadata } from "@/lib/seo";
 // Local landing page for "web developer / website designer in Kolkata" searches.
 // Only real Kolkata and India work is listed; nothing here claims an office address.
 const path = "/web-developer-kolkata";
-const title = "Freelance Web Developer & Website Designer in Kolkata";
+const title = "Web Developer & Website Designer in Kolkata";
 const description =
-  "Website designer and developer for Kolkata businesses: fast business sites, Shopify & WooCommerce stores and apps, with fixed quotes in rupees. Free homepage demo.";
+  "Web development partner for Kolkata businesses: websites, Shopify & WooCommerce stores, apps and SEO, fixed prices in rupees. Free mockup in 3–4 hours.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -43,7 +43,7 @@ export default function KolkataPage() {
   const faqs = [
     {
       q: "How much does a website cost in Kolkata?",
-      a: "It depends on the pages and features you need, so every project gets a fixed, one-time quote in rupees within 24 hours. Websites include a free domain and hosting for the first year, and you see a free homepage demo before you pay anything.",
+      a: "It depends on the pages and features you need, so every project gets a fixed, one-time quote in rupees within 24 hours. Websites include a free domain and hosting for the first year, and you see a free homepage mockup before you pay anything.",
     },
     {
       q: "Have you built websites for Kolkata businesses?",
@@ -55,7 +55,7 @@ export default function KolkataPage() {
     },
     {
       q: "How fast can my website go live?",
-      a: "A Launch site is live in 2–3 days and a Business site in 4–5 days after you approve the free homepage demo. Online stores and apps take longer, and you get a fixed timeline with the quote.",
+      a: "A Launch site is live in 2–3 days and a Business site in 4–5 days after you approve the free homepage mockup. Online stores and apps take longer, and you get a fixed timeline with the quote.",
     },
     {
       q: "Will my business show up on Google Maps and local search?",
@@ -96,12 +96,12 @@ export default function KolkataPage() {
           <div className="max-w-3xl">
             <p className="text-xs font-semibold uppercase tracking-[0.28em] text-lilac">Kolkata · West Bengal</p>
             <h1 className="mt-3 text-balance font-display text-4xl font-medium tracking-[-0.03em] sm:text-6xl">
-              Freelance web developer in Kolkata
+              Web developer &amp; development partner in Kolkata
             </h1>
             <p className="mx-auto mt-4 max-w-xl text-pretty text-lg text-muted sm:mx-0">
-              I&apos;m {profile.name}, a website designer and full-stack developer from West Bengal. I build fast business
-              websites, Shopify and WooCommerce stores, web apps and Android/iOS apps for Kolkata businesses, quoted in
-              rupees, with one developer from the first call to launch.
+              I&apos;m {profile.name}, a website designer and full-stack developer in Kolkata. I build fast business
+              websites, Shopify and WooCommerce stores, web apps and Android/iOS apps for Kolkata businesses, with fixed
+              prices in rupees, and I stay on as your go-to person after launch.
             </p>
             <div className="mt-7 flex flex-col items-center gap-3 sm:flex-row">
               <Link
@@ -109,7 +109,7 @@ export default function KolkataPage() {
                 href="/contact"
                 className="btn-primary inline-flex min-h-12 items-center gap-2 rounded-full px-6 py-3.5 font-semibold text-ink"
               >
-                Get a free homepage demo <ArrowRight size={18} />
+                Get a free mockup <ArrowRight size={18} />
               </Link>
               <a
                 href={profile.whatsapp}
@@ -155,7 +155,7 @@ export default function KolkataPage() {
           <SectionHeading
             eyebrow="Packages"
             title="Websites for Kolkata businesses."
-            description="Tell me what you need and get a fixed quote in rupees within 24 hours, with a free homepage demo before you pay."
+            description="Tell me what you need and get a fixed price in rupees within 24 hours, with a free mockup before you pay."
           />
           <Stagger className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {planSlugs.map((slug) => {
@@ -222,7 +222,7 @@ export default function KolkataPage() {
 
         <QuoteCta
           title="Planning a website in Kolkata?"
-          body="Tell me about your business on WhatsApp or the contact form. Within 24 hours you get a free homepage demo idea and a fixed quote in rupees."
+          body="Tell me about your business on WhatsApp or the contact form. You get a free mockup in 3–4 working hours and a fixed price in rupees within 24 hours."
         />
       </div>
     </div>

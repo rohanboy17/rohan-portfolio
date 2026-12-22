@@ -183,8 +183,8 @@ export default function SearchPalette({ onClose }: { onClose: () => void }) {
                 <button type="button" onClick={() => go(workUrl({ q: q.trim() }, "#demo"))} className={clsx(rowClass("demo"), "mt-1 border border-lilac/30 bg-lilac/10")}>
                   <Sparkles size={18} className="shrink-0 text-lilac" />
                   <span className="min-w-0">
-                    <span className="block font-semibold text-white">No {label} project yet? Get a free demo in 3–4 hours</span>
-                    <span className="block text-xs text-muted">Free homepage demo · no obligation</span>
+                    <span className="block font-semibold text-white">No {label} project yet? Get a free mockup in 3–4 working hours</span>
+                    <span className="block text-xs text-muted">Free homepage or store mockup · no obligation</span>
                   </span>
                 </button>
               ) : null}

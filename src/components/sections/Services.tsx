@@ -13,11 +13,11 @@ export default function Services() {
       <div className="mx-auto max-w-6xl">
         <SectionHeading
           eyebrow="Services"
-          title="What I can build for your business."
-          description="Websites, online stores, web apps and mobile apps — designed, built and launched by one developer, for clients anywhere in the world."
+          title="One partner for everything you need built."
+          description="Websites, online stores, web apps, mobile apps, SEO and automation. You deal with one person who knows your whole setup, per project or weekly."
         />
 
-        <Stagger className="swipe-sm mt-10 grid gap-3 sm:mt-12 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
+        <Stagger className="swipe-sm mt-10 grid gap-3 sm:mt-12 sm:grid-cols-2 sm:gap-4 lg:grid-cols-4">
           {services.map((s) => {
             const a = accentStyles[s.accent];
             return (
@@ -44,9 +44,9 @@ export default function Services() {
               className="group flex h-full flex-col items-center justify-center gap-3 rounded-[28px] border border-dashed border-lilac/40 bg-lilac/5 p-6 text-center transition hover:bg-lilac/10"
             >
               <p className="font-display text-lg font-semibold sm:text-xl">Have something else in mind?</p>
-              <p className="text-sm text-muted">Tell me about it — free quote within 24 hours.</p>
+              <p className="text-sm text-muted">Tell me about it. I reply within 24 hours.</p>
               <span className="btn-primary mt-1 inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold text-ink">
-                Get a free quote <ArrowRight size={16} />
+                Tell me what you need <ArrowRight size={16} />
               </span>
             </Link>
           </Item>
@@ -58,7 +58,7 @@ export default function Services() {
               See all services, process &amp; FAQs →
             </Link>
             <Link prefetch={false} href="/contact" className="font-semibold text-lilac hover:underline">
-              Get a free quote within 24 hours →
+              Get a free mockup or quote within 24 hours →
             </Link>
           </p>
         </Reveal>

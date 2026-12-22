@@ -1,10 +1,10 @@
 import { workProcess } from "@/content/profile";
 import { Item, Stagger } from "@/components/site/MotionPrimitives";
 
-/** The six-step way every client project runs. */
+/** The four steps every piece of work follows. */
 export default function ProcessSteps() {
   return (
-    <Stagger className="swipe-sm grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
+    <Stagger className="swipe-sm grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-4">
       {workProcess.map((step, i) => (
         <Item key={step.title} className="h-full">
           <div className="clay h-full rounded-3xl p-5 sm:p-6">

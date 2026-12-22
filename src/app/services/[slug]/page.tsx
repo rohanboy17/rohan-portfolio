@@ -146,11 +146,12 @@ export default async function ServicePage({ params }: Params) {
           </Reveal>
         </section>
 
+        {plans.length ? (
         <section id="plans" className="mt-20 scroll-mt-28">
           <SectionHeading
             eyebrow="Packages"
             title="Ways to start."
-            description="Every project gets a fixed quote within 24 hours, with free support after launch on every build."
+            description="Per project (a fixed price agreed upfront) or weekly (stop any week). Quoted within 24 hours, with free support after launch on every build."
           />
           <Stagger className={clsx("mt-8 grid gap-3 sm:grid-cols-2 sm:gap-4", plans.length >= 4 ? "lg:grid-cols-4" : "lg:grid-cols-3")}>
             {plans.map((p) => (
@@ -177,6 +178,7 @@ export default async function ServicePage({ params }: Params) {
             ))}
           </Stagger>
         </section>
+        ) : null}
 
         <section id="work" className="mt-20 scroll-mt-28">
           <SectionHeading

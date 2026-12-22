@@ -10,9 +10,9 @@ import Clip3D from "@/components/ui/Clip3D";
 import JsonLd, { breadcrumbs, faqPage } from "@/components/site/JsonLd";
 import { shareMetadata } from "@/lib/seo";
 
-const title = `Contact ${profile.name}: Free Website & App Quote in 24h`;
+const title = `Contact ${profile.name}: Free Mockup or Quote in 24h`;
 const description =
-  "Tell me about your website, online store or app and get a free, fixed quote within 24 hours. Email, call or WhatsApp. Free homepage demo on request.";
+  "Tell me what you need: a website, online store, app, SEO or automation. Free mockup in 3–4 working hours or one small task to start. Reply in 24 hours.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -32,11 +32,11 @@ const contactFaqs = [
   },
   {
     q: "Is the quote free?",
-    a: "Yes. The discovery call and the quote are free, with no obligation. I can also design a free homepage demo for your business, so you can see the quality before you decide.",
+    a: "Yes. The call and the quote are free, with no obligation. I can also make a free mockup of your homepage or online store, using your own products, in 3–4 working hours, so you can see the quality before you decide.",
   },
   {
     q: "What should I put in my message?",
-    a: "What you want to build, who it's for, the features you need, your deadline and links to sites you like. A rough budget helps me suggest the right plan, but it's optional.",
+    a: "What you want to build, who it's for, the features you need, your deadline and links to sites you like. A rough budget helps me suggest per project or weekly, but it's optional.",
   },
   ...(timeZone ? [{ q: "Which time zones do you work with?", a: timeZone }] : []),
   ...(payments ? [payments] : []),
@@ -68,11 +68,11 @@ export default function ContactPage() {
             <div className="max-w-3xl">
               <p className="text-xs font-semibold uppercase tracking-[0.28em] text-lilac">Contact</p>
               <h1 className="mt-3 text-balance font-display text-4xl font-medium tracking-[-0.03em] sm:text-6xl">
-                Get a free quote for your website or app.
+                Tell me what you need. Start small.
               </h1>
               <p className="mx-auto mt-4 max-w-xl text-pretty text-lg text-muted sm:mx-0">
-                Share a few details and within 24 hours you&apos;ll get ideas, a timeline and a fixed price. No cost, no
-                obligation.
+                Within 24 hours you get ideas, a timeline and a price: per project or weekly. Ask for a free mockup of your
+                homepage or store, or send one small task to start with.
               </p>
             </div>
           </header>
@@ -84,7 +84,7 @@ export default function ContactPage() {
       <div className="px-4 pb-24 sm:px-6">
         <div className="mx-auto max-w-6xl">
           <section>
-            <SectionHeading eyebrow="What happens next" title="From first message to launch." />
+            <SectionHeading eyebrow="What happens next" title="Four simple steps." />
             <div className="mt-10">
               <ProcessSteps />
             </div>

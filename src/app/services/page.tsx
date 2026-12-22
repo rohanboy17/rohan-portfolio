@@ -14,7 +14,7 @@ import JsonLd, { breadcrumbs, faqPage } from "@/components/site/JsonLd";
 import { shareMetadata } from "@/lib/seo";
 
 const title = "Website & App Development Services in India";
-const description = `Hire ${profile.name}, a freelance full-stack developer, for websites, mobile apps, e-commerce stores, web apps and WordPress, worldwide. Free quote.`;
+const description = "Websites, online stores, web apps, mobile apps, SEO and automation from one development partner in India. Per project or weekly. Free mockup.";
 
 export const metadata: Metadata = {
   title,
@@ -41,8 +41,8 @@ export default function ServicesPage() {
               Web &amp; mobile app development services
             </h1>
             <p className="mx-auto mt-4 max-w-xl text-pretty text-lg text-muted sm:mx-0">
-              I&apos;m {profile.name}, a freelance full-stack developer. I design, build and launch websites, online stores,
-              web apps and mobile apps for businesses around the world.
+              I&apos;m {profile.name}, a development partner in Kolkata, India. One person covers your websites, online
+              stores, web apps, mobile apps, SEO and automation, per project or weekly.
             </p>
           </div>
         </header>
@@ -69,12 +69,12 @@ export default function ServicesPage() {
         </Stagger>
         <p className="mt-6 text-center text-sm sm:text-left">
           <Link prefetch={false} href="/contact" className="font-semibold text-lilac hover:underline">
-            Get a free quote within 24 hours →
+            Get a free mockup or quote within 24 hours →
           </Link>
         </p>
 
         <section className="mt-20">
-          <SectionHeading eyebrow="Why work with me" title="One developer, start to finish." />
+          <SectionHeading eyebrow="Why work with me" title="One partner, start to finish." />
           <Stagger className="swipe-sm mt-10 grid gap-3 sm:grid-cols-2 sm:gap-4">
             {whyHire.map((w) => (
               <Item key={w.title} className="h-full">
@@ -88,7 +88,7 @@ export default function ServicesPage() {
         </section>
 
         <section className="mt-20">
-          <SectionHeading eyebrow="How it works" title="From first call to launch." />
+          <SectionHeading eyebrow="How it works" title="From first message to launch, and after." />
           <div className="mt-10">
             <ProcessSteps />
           </div>
