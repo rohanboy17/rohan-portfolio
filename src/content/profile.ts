@@ -127,7 +127,7 @@ export const profile = {
 
   headline: "Websites, online stores, apps, software, SEO and automation. One partner who takes the work off your plate and stays responsible for it.",
   intro:
-    "Based in Kolkata, India. I work with agencies under their brand and with businesses directly, per project (fixed price) or weekly (stop any week).",
+    "Based in Kolkata, India. I work with agencies under their brand and with businesses directly: per project, weekly, on a monthly care plan or as your dedicated developer.",
 
   /** Search-engine title and description for the homepage. */
   seo: {
@@ -2608,7 +2608,7 @@ export const workProcess = [
 export const whyHire = [
   { title: "One partner instead of several freelancers", body: "Websites, stores, apps, software, SEO and automation from one person who knows your whole setup." },
   { title: "Works under your brand", body: "Agencies get white-label work: your brand, your client, and I stay in the background." },
-  { title: "Per project or weekly", body: "A fixed price agreed upfront, or weekly help you can stop any week. No contract." },
+  { title: "Work the way that suits you", body: "A fixed-price project, weekly help, a monthly care plan or a dedicated developer. No long contracts." },
   { title: "Stays after launch", body: "I stay responsible for what I build: updates, fixes and the next improvement." },
   { title: "You own everything", body: "Code, domains and hosting stay in your accounts. No lock-in." },
   { title: "Your time zone", body: "Based in India (IST), with overlap for UK/EU working hours and async updates for the US and Australia." },
@@ -2624,7 +2624,7 @@ export const partnerOffers = [
     points: [
       "White-label: your brand, your client. I stay in the background.",
       "One partner instead of several freelancers: web, apps, software, SEO and automation.",
-      "Pay per project (a fixed price agreed upfront) or weekly. Stop any week, no contract.",
+      "Pay per project (a fixed price agreed upfront) or weekly (stop any week), or keep me on as a dedicated developer.",
       "Start with one small paid task from your backlog, so you can judge my quality and speed.",
     ],
     cta: "Send me a small task",
@@ -2639,7 +2639,7 @@ export const partnerOffers = [
       "I build your online store on Shopify, WooCommerce or a custom stack.",
       "I stay on as your go-to person: payments, WhatsApp and email notifications, stock, updates and getting found on Google.",
       "A free mockup of your store with your own products, in 3–4 working hours. No obligation.",
-      "The price is fixed and agreed before any work starts. Ongoing help can be weekly.",
+      "The price is fixed and agreed before any work starts. After launch, a monthly care plan keeps the store updated and safe.",
     ],
     cta: "Get a free store mockup",
     whatsapp: "Hi Rohan, I'd like a free mockup of my online store.",
@@ -2650,6 +2650,8 @@ export const partnerOffers = [
 export const workModels = [
   { clip: "target", title: "Per project", body: "A fixed price, agreed upfront, for a clear scope. You pay in parts as the work is delivered." },
   { clip: "coffee", title: "Weekly", body: "A set amount of my time each week for ongoing work. Stop any week, no contract." },
+  { clip: "shield", title: "Monthly care plan", body: "After launch I keep your site, store or app updated, backed up, secure and online, with a few hours of changes every month. Cancel anytime." },
+  { clip: "briefcase", title: "Dedicated developer", body: "Need someone on your team regularly? I work as your dedicated developer on an agreed schedule, across your websites, apps and tools." },
   { clip: "sparkles", title: "Start small", body: "Not sure yet? Start with one small paid task, or a free mockup of your homepage or store in 3–4 working hours. Then decide." },
 ] as const;
 
@@ -2657,7 +2659,7 @@ export const workModels = [
 export const generalFaqs = [
   {
     q: "How much does a website or app cost?",
-    a: "You choose per project or weekly. Per project, you get a fixed price within 24 hours of telling me what you need, agreed before any work starts and paid in parts as the work is delivered. Weekly, you get a set amount of my time each week and can stop any week, with no contract. You can also see a free mockup of your homepage or store first.",
+    a: "You choose per project or weekly. Per project, you get a fixed price within 24 hours of telling me what you need, agreed before any work starts and paid in parts as the work is delivered. Weekly, you get a set amount of my time each week and can stop any week, with no contract. After launch you can keep me on a monthly care plan, or hire me as a dedicated developer for your team. You can also see a free mockup of your homepage or store first.",
   },
   {
     q: "Do you work with international clients?",
@@ -2674,6 +2676,10 @@ export const generalFaqs = [
   {
     q: "Do you work with agencies under their brand?",
     a: "Yes. I work white-label on your client projects, like a member of your team: your brand, your client, and I stay in the background. The easiest start is one small paid task from your backlog.",
+  },
+  {
+    q: "Can I hire you as a dedicated developer?",
+    a: "Yes. If you need someone on your team regularly, I can work as your dedicated developer on an agreed schedule, on your websites, apps and tools. Tell me how much help you need and we agree the details and the price before we start.",
   },
   {
     q: "Can we start with something small?",
