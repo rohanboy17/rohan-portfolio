@@ -28,7 +28,7 @@ export default function Hero() {
 
           <h1 className="mt-6 font-display text-[2.6rem] font-medium leading-[1.04] tracking-[-0.03em] sm:text-6xl lg:text-[3.9rem]">
             <span className="block">Hi, I&apos;m {profile.firstName}.</span>
-            <span className="text-gradient mt-1 block">Your development partner.</span>
+            <span className="text-gradient mt-1 block">Your tech partner.</span>
           </h1>
 
           <p className="mt-5 max-w-xl text-balance text-lg leading-relaxed text-white/85 sm:text-xl">{profile.headline}</p>

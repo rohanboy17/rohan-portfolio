@@ -14,7 +14,7 @@ import JsonLd, { breadcrumbs, faqPage } from "@/components/site/JsonLd";
 import { shareMetadata } from "@/lib/seo";
 
 const title = "Website & App Development Services in India";
-const description = "Websites, online stores, web apps, mobile apps, SEO and automation from one development partner in India. Per project or weekly. Free mockup.";
+const description = "Websites, online stores, web apps, mobile apps, SEO and automation from one tech partner in India. Per project or weekly. Free mockup.";
 
 export const metadata: Metadata = {
   title,
@@ -41,7 +41,7 @@ export default function ServicesPage() {
               Web &amp; mobile app development services
             </h1>
             <p className="mx-auto mt-4 max-w-xl text-pretty text-lg text-muted sm:mx-0">
-              I&apos;m {profile.name}, a development partner in Kolkata, India. One person covers your websites, online
+              I&apos;m {profile.name}, a tech partner in Kolkata, India. One person covers your websites, online
               stores, web apps, mobile apps, SEO and automation, per project or weekly.
             </p>
           </div>

@@ -10,9 +10,9 @@ import Clip3D from "@/components/ui/Clip3D";
 import JsonLd, { breadcrumbs, faqPage } from "@/components/site/JsonLd";
 import { shareMetadata } from "@/lib/seo";
 
-const title = `Contact ${profile.name}: Free Mockup or Quote in 24h`;
+const title = `Contact ${profile.name}: Free Mockup, Reply in 4 Hours`;
 const description =
-  "Tell me what you need: a website, online store, app, SEO or automation. Free mockup in 3–4 working hours or one small task to start. Reply in 24 hours.";
+  "Tell me what you need: a website, online store, app, SEO, automation. Free mockup in 3–4 working hours or a small task to start. Reply in 4 working hours.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -28,7 +28,7 @@ const payments = generalFaqs.find((f) => f.q === "How do payments work?");
 const contactFaqs = [
   {
     q: "How quickly will you reply?",
-    a: `Usually within a day, and you get a fixed quote within 24 hours of sharing your project details. I'm available ${hours}.`,
+    a: `Within 4 working hours, and you get a fixed quote within 24 hours of sharing your project details. I'm available ${hours}.`,
   },
   {
     q: "Is the quote free?",
@@ -71,7 +71,7 @@ export default function ContactPage() {
                 Tell me what you need. Start small.
               </h1>
               <p className="mx-auto mt-4 max-w-xl text-pretty text-lg text-muted sm:mx-0">
-                Within 24 hours you get ideas, a timeline and a price: per project or weekly. Ask for a free mockup of your
+                I reply within 4 working hours, and within 24 hours you get ideas, a timeline and a price: per project or weekly. Ask for a free mockup of your
                 homepage or store, or send one small task to start with.
               </p>
             </div>

@@ -14,8 +14,8 @@ import { shareMetadata } from "@/lib/seo";
 // Re-render at most once a day so the GitHub activity stays current.
 export const revalidate = 86400;
 
-const title = `About ${profile.name}: Web & App Development Partner`;
-const description = `${profile.name}, a development partner in Kolkata, India, with ${projectsShipped} sites and apps shipped for clients in the US, UK, Germany and beyond. How I work, skills and experience.`;
+const title = `About ${profile.name}: Web & App Tech Partner`;
+const description = `${profile.name}, a tech partner in Kolkata, India, with ${projectsShipped} sites and apps shipped for clients in the US, UK, Germany and beyond. How I work, skills and experience.`;
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -49,7 +49,7 @@ export default function AboutPage() {
             <div className="max-w-3xl">
               <p className="text-xs font-semibold uppercase tracking-[0.28em] text-lilac">About</p>
               <h1 className="mt-3 text-balance font-display text-4xl font-medium tracking-[-0.03em] sm:text-6xl">
-                A development partner who stays responsible.
+                A tech partner who stays responsible.
               </h1>
               <p className="mx-auto mt-4 max-w-xl text-pretty text-lg text-muted sm:mx-0">
                 I&apos;m {profile.name}, a full-stack developer in {profile.location}. Agencies use me as an extra developer

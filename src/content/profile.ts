@@ -80,7 +80,7 @@ export const profile = {
   firstName: "Rohan",
   role: "Full-Stack Developer",
   /** Big gradient line in the hero heading — phrased the way clients search. */
-  heroTitle: "Web & App Development Partner",
+  heroTitle: "Web & App Tech Partner",
   location: "Kolkata, India",
   timezone: "IST (UTC+05:30)",
   openToWork: true,
@@ -131,11 +131,12 @@ export const profile = {
 
   /** Search-engine title and description for the homepage. */
   seo: {
-    title: "Web & App Development Partner in Kolkata | Rohan Mondal",
+    title: "Web & App Tech Partner in Kolkata | Rohan Mondal",
     description:
-      "Development partner in Kolkata, India for agencies and businesses: websites, online stores, apps, software, SEO and automation. Per project or weekly.",
+      "Tech partner in Kolkata, India for agencies and businesses: websites, online stores, apps, software, SEO and automation. Reply in 4 working hours.",
     keywords: [
-      "web development partner",
+      "tech partner for small business",
+      "technical partner for startups",
       "white label web development",
       "white label developer for agencies",
       "outsource web development India",
@@ -164,7 +165,7 @@ export const profile = {
 
   about: [
     "I'm a Computer Science graduate (B.Sc, 2023) and GATE 2023 CS qualifier based in Kolkata, India. Since then I've shipped {projectsShipped} production websites, online stores and apps for startups, B2B brands, agencies and online sellers.",
-    "I work as a development partner, not a one-off hire. I take a problem off your plate, build the solution and stay responsible for it after launch: updates, fixes and the next improvement. Websites, stores, web apps, mobile apps, SEO and automation all come from the same person, so nothing gets lost between people.",
+    "I work as a tech partner, not a one-off hire. I take a problem off your plate, build the solution and stay responsible for it after launch: updates, fixes and the next improvement. Websites, stores, web apps, mobile apps, SEO and automation all come from the same person, so nothing gets lost between people.",
     "Agencies use me as an extra developer under their brand. Businesses use me as their go-to person for their website, store or app. Either way, you choose per project (a fixed price agreed upfront) or weekly (stop any week, no contract). I work with clients in the US, the UK, Germany, Canada, the UAE, the rest of Europe, Asia and India, in English, Hindi and Bengali.",
   ],
 
@@ -1680,7 +1681,7 @@ export const profile = {
 
   experience: [
     {
-      title: "Full-Stack Developer & Development Partner",
+      title: "Full-Stack Developer & Tech Partner",
       org: "Self-employed",
       period: "2023 — Present",
       location: "Remote · India",
@@ -2244,7 +2245,7 @@ export const services: Service[] = [
     heading: "Website design & development for businesses",
     metaTitle: "Website Design & Development Services in India",
     metaDescription:
-      "Website design and development from a development partner in India: fast, SEO-ready business sites, per project or weekly. Free homepage mockup.",
+      "Website design and development from a tech partner in India: fast, SEO-ready business sites, per project or weekly. Free homepage mockup.",
     tagline: "Fast, premium websites that turn visitors into enquiries.",
     clip: "globe",
     accent: "peach",
@@ -2399,7 +2400,7 @@ export const services: Service[] = [
     heading: "Custom web app & SaaS development",
     metaTitle: "Custom Web App & SaaS Development — Hire a Next.js Developer",
     metaDescription:
-      "Custom web apps, SaaS platforms, dashboards, portals and APIs built end to end by a development partner in India. Per project or weekly.",
+      "Custom web apps, SaaS platforms, dashboards, portals and APIs built end to end by a tech partner in India. Per project or weekly.",
     tagline: "Custom software for the work spreadsheets and off-the-shelf tools can't handle.",
     clip: "rocket",
     accent: "sky",
@@ -2453,7 +2454,7 @@ export const services: Service[] = [
     heading: "Mobile app development for Android & iOS",
     metaTitle: "Hire a Mobile App Developer in India — Android & iOS Apps",
     metaDescription:
-      "Android and iOS apps from a development partner in India: React Native apps with the backend, push notifications and admin panel. Per project or weekly.",
+      "Android and iOS apps from a tech partner in India: React Native apps with the backend, push notifications and admin panel. Per project or weekly.",
     tagline: "Cross-platform apps with the backend and admin panel to run them.",
     clip: "phone",
     accent: "lilac",
@@ -2507,7 +2508,7 @@ export const services: Service[] = [
     heading: "SEO services: technical, on-page and local SEO",
     metaTitle: "SEO Services in India: Technical, On-Page & Local SEO",
     metaDescription:
-      "Technical, on-page and local SEO from a development partner in India: speed, Search Console, Google Business Profile and map listings. Per project or weekly.",
+      "Technical, on-page and local SEO from a tech partner in India: speed, Search Console, Google Business Profile and map listings. Per project or weekly.",
     tagline: "Get found on Google: technical, on-page and local SEO.",
     clip: "chart",
     accent: "pink",
@@ -2553,7 +2554,7 @@ export const services: Service[] = [
     heading: "Business automation & AI integrations",
     metaTitle: "Business Automation & AI Integration Services (n8n, APIs)",
     metaDescription:
-      "Workflow automation, scripts and AI integrations that remove manual work: n8n, APIs, OpenAI and Google Sheets, from a development partner in India.",
+      "Workflow automation, scripts and AI integrations that remove manual work: n8n, APIs, OpenAI and Google Sheets, from a tech partner in India.",
     tagline: "Workflows, scripts and AI that take repetitive work off your team.",
     clip: "bolt",
     accent: "butter",
@@ -2597,7 +2598,7 @@ export const services: Service[] = [
 
 /** How every project runs, shown on the homepage, services and contact pages. */
 export const workProcess = [
-  { title: "Tell me what you need", body: "Reply to my email, send a WhatsApp or use the form. I reply within 24 hours." },
+  { title: "Tell me what you need", body: "Reply to my email, send a WhatsApp or use the form. I reply within 4 working hours." },
   { title: "Start small", body: "Get a free mockup of your homepage or store in 3–4 working hours, or give me one small paid task." },
   { title: "Agree the price", body: "Per project (a fixed price) or weekly (stop any week). Agreed in writing before any work starts." },
   { title: "I build it and stay on", body: "You follow progress on a live preview link. After launch I stay your go-to person for updates, fixes and growth." },

@@ -15,7 +15,7 @@ export default function PartnerOffers() {
       <div className="mx-auto max-w-6xl">
         <SectionHeading
           eyebrow="Who I work with"
-          title="A development partner for agencies and businesses."
+          title="A tech partner for agencies and businesses."
           description="Not a one-off hire. I take the work off your plate and stay responsible for it."
         />
 

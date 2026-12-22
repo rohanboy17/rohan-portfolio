@@ -93,7 +93,7 @@ export default async function OpenGraphImage() {
                 color: "transparent",
               }}
             >
-              Development Partner
+              Tech Partner
             </div>
             <div style={{ marginTop: 22, fontSize: 26, lineHeight: 1.4, color: "rgba(244,244,251,0.72)", maxWidth: 520 }}>
               {profile.headline}

@@ -18,7 +18,7 @@ import { shareMetadata } from "@/lib/seo";
 const path = "/web-developer-kolkata";
 const title = "Web Developer & Website Designer in Kolkata";
 const description =
-  "Web development partner for Kolkata businesses: websites, Shopify & WooCommerce stores, apps and SEO, fixed prices in rupees. Free mockup in 3–4 hours.";
+  "Web developer & tech partner for Kolkata businesses: websites, Shopify & WooCommerce stores, apps and SEO, fixed rupee prices. Free mockup in 3–4 hours.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -96,7 +96,7 @@ export default function KolkataPage() {
           <div className="max-w-3xl">
             <p className="text-xs font-semibold uppercase tracking-[0.28em] text-lilac">Kolkata · West Bengal</p>
             <h1 className="mt-3 text-balance font-display text-4xl font-medium tracking-[-0.03em] sm:text-6xl">
-              Web developer &amp; development partner in Kolkata
+              Web developer &amp; tech partner in Kolkata
             </h1>
             <p className="mx-auto mt-4 max-w-xl text-pretty text-lg text-muted sm:mx-0">
               I&apos;m {profile.name}, a website designer and full-stack developer in Kolkata. I build fast business

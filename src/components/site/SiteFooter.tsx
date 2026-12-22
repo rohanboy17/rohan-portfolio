@@ -38,7 +38,7 @@ export default function SiteFooter() {
               {profile.name}
             </Link>
             <p className="mt-4 max-w-sm text-pretty text-muted">
-              Web &amp; app development partner for agencies and businesses: websites, stores, apps, software, SEO and automation.
+              Web &amp; app tech partner for agencies and businesses: websites, stores, apps, software, SEO and automation.
             </p>
             {profile.openToWork ? (
               <p className="mt-5 inline-flex items-center gap-2 rounded-full border border-mint/25 bg-mint/10 px-3.5 py-1.5 text-sm text-mint">

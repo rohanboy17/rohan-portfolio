@@ -13,7 +13,7 @@ import WorkTogether from "@/components/sections/WorkTogether";
 export const revalidate = 86400;
 
 /**
- * The sales landing page. It says what my outreach promises: a development partner for agencies
+ * The sales landing page. It says what my outreach promises: a tech partner for agencies
  * (white-label) and businesses (online store), per project or weekly, starting small. Then proof,
  * services, how we work together, a short intro and the contact form.
  * Skills, experience and GitHub activity live on /about; the full form and FAQ on /contact.
